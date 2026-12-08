@@ -1,0 +1,252 @@
+[
+ {
+  "id": "462bb642099211ebbdb0ac1f6bf848b6",
+  "question": "Are Marufabad and Nasamkhrali both located in the same country?",
+  "gold": [
+   "no"
+  ],
+  "prediction": "no.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00001",
+   "2wk-00009",
+   "2wk-00061",
+   "2wk-00083",
+   "2wk-00037"
+  ],
+  "response": "To determine if Marufabad and Nasamkhrali are located in the same country, we need to examine the Wikipedia articles for each village.\n\nMarufabad is located in Isfahan Province, Iran, which indicates that it is in the country of Iran.\n\nNasamkhrali is located in the Telavi district of Georgia, which indicates that it is in the country of Georgia.\n\nSince Marufabad is in Iran and Nasamkhrali is in Georgia, they are not located in the same country.\nAnswer: no.",
+  "finish_reason": "stop",
+  "prompt_tokens": 917,
+  "completion_tokens": 112,
+  "latency_s": 3.0215,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "7f7046d308f711ebbdaaac1f6bf848b6",
+  "question": "Who was born first out of Aivar Kuusmaa and Andy Summers?",
+  "gold": [
+   "Andy Summers"
+  ],
+  "prediction": "Andy Summers.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00010",
+   "2wk-00019",
+   "2wk-00011",
+   "2wk-00018",
+   "2wk-00016"
+  ],
+  "response": "To determine who was born first, we need to compare the birth dates of Aivar Kuusmaa and Andy Summers.\n\nAivar Kuusmaa was born on June 12, 1967.\nAndy Summers was born on December 31, 1942.\n\nSince 1942 is earlier than 1967, Andy Summers was born first.\nAnswer: Andy Summers.",
+  "finish_reason": "stop",
+  "prompt_tokens": 995,
+  "completion_tokens": 78,
+  "latency_s": 2.0676,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "d6898f78089511ebbd75ac1f6bf848b6",
+  "question": "Are Vasilyevsky Island and Preobrazheniya Island located in the same country?",
+  "gold": [
+   "yes"
+  ],
+  "prediction": "yes.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00023",
+   "2wk-00022",
+   "2wk-00096",
+   "2wk-00092",
+   "2wk-00097"
+  ],
+  "response": "To determine if Vasilyevsky Island and Preobrazheniya Island are located in the same country, we need to examine the information provided for each island.\n\nVasilyevsky Island is located in St. Petersburg, Russia, which is clearly stated in the Wikipedia article.\n\nPreobrazheniya Island, on the other hand, is located in the Laptev Sea, Russia. Although it is not explicitly stated that it is in St. Petersburg, the fact that it is mentioned as being in Russia is sufficient to conclude that it is in the same country as Vasilyevsky Island.\n\nTherefore, based on the information provided, both islands are located in the country of Russia.\nAnswer: yes.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1433,
+  "completion_tokens": 142,
+  "latency_s": 3.7513,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "435f65fa0baf11ebab90acde48001122",
+  "question": "Who is the father-in-law of Sisowath Kossamak?",
+  "gold": [
+   "Norodom Sutharot"
+  ],
+  "prediction": "Prince Norodom Sutharot.",
+  "em": 0,
+  "f1": 0.8,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00035",
+   "2wk-00037",
+   "2wk-00097",
+   "2wk-00093",
+   "2wk-00018"
+  ],
+  "response": "To determine the father-in-law of Sisowath Kossamak, we need to identify her husband and then find his father. Sisowath Kossamak's husband is Norodom Suramarit, and his father is Prince Norodom Sutharot.\n\nAnswer: Prince Norodom Sutharot.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1134,
+  "completion_tokens": 66,
+  "latency_s": 1.9258,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "2084260e0bde11eba7f7acde48001122",
+  "question": "Where did Theodore Salisbury Woolsey's father study?",
+  "gold": [
+   "Yale College"
+  ],
+  "prediction": "Yale.",
+  "em": 0,
+  "f1": 0.6667,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00046",
+   "2wk-00042",
+   "2wk-00049",
+   "2wk-00084",
+   "2wk-00008"
+  ],
+  "response": "To determine where Theodore Salisbury Woolsey's father, Theodore Dwight Woolsey, studied, we need to look at the information provided in the Wikipedia article about Theodore Dwight Woolsey. It is mentioned that Theodore Dwight Woolsey was the President of Yale College from 1846 through 1871. This implies that he was a prominent figure at Yale University, but it does not explicitly state that he studied at Yale.\n\nHowever, since Theodore Dwight Woolsey was the President of Yale College, it is likely that he was a graduate of Yale. But, there is no direct information provided about where he studied.\n\nHowever, looking at the Wikipedia article about Theodore Salisbury Woolsey, it is mentioned that he graduated from Yale in 1872. This suggests that Theodore Dwight Woolsey, as the father, would have also been a graduate of Yale.\n\nTherefore, based on the information provided, it can be inferred that Theodore Dwight Woolsey, the father of Theodore Salisbury Woolsey, likely studied at Yale.\n\nAnswer: Yale.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1134,
+  "completion_tokens": 203,
+  "latency_s": 5.0338,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "f34d188608cb11ebbd93ac1f6bf848b6",
+  "question": "Which film has the director who was born later, Playing It Wild or I'Ll Be Going Now?",
+  "gold": [
+   "I'Ll Be Going Now"
+  ],
+  "prediction": "I'll Be Going Now.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00051",
+   "2wk-00056",
+   "2wk-00057",
+   "2wk-00058",
+   "2wk-00052"
+  ],
+  "response": "To answer this question, we need to determine the birth dates of the directors of the two films.\n\nWilliam Duncan was born on December 16, 1879, and Dino Risi was born on December 23, 1916. Since 1916 is later than 1879, Dino Risi was born later.\n\nHowever, the question asks which film has the director who was born later. Since Dino Risi was born later, we need to determine which film he directed. Dino Risi directed \"I'll Be Going Now\".\n\nTherefore, the film with the director who was born later is \"I'll Be Going Now\".\nAnswer: I'll Be Going Now.",
+  "finish_reason": "stop",
+  "prompt_tokens": 766,
+  "completion_tokens": 141,
+  "latency_s": 3.4229,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "9aa8008408de11ebbd9eac1f6bf848b6",
+  "question": "Which film has the director born later, Christ Walking On The Water or 45 Fathers?",
+  "gold": [
+   "45 Fathers"
+  ],
+  "prediction": "45 Fathers.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00065",
+   "2wk-00066",
+   "2wk-00063",
+   "2wk-00062",
+   "2wk-00047"
+  ],
+  "response": "To determine which film has the director born later, we need to compare the birth dates of the directors of the two films.\n\nChrist Walking on the Water was directed by Georges Méliès, who was born on December 8, 1861.\n\n45 Fathers was directed by James Tinling, who was born on May 8, 1889.\n\nSince 1861 is earlier than 1889, Georges Méliès was born before James Tinling.\n\nHowever, the question asks which film has the director born later. Therefore, we need to find the director of the other film, 45 Fathers, and compare their birth dates.\n\nThe director of 45 Fathers is James Tinling, who was born in 1889.\n\nThe director of Christ Walking on the Water is Georges Méliès, who was born in 1861.\n\nSince 1861 is earlier than 1889, Georges Méliès was born before James Tinling. Therefore, James Tinling, the director of 45 Fathers, was born later.\n\nAnswer: 45 Fathers.",
+  "finish_reason": "stop",
+  "prompt_tokens": 957,
+  "completion_tokens": 216,
+  "latency_s": 5.1918,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "50e4a65c0bde11eba7f7acde48001122",
+  "question": "Where was the performer of song B Boy (Song) detained?",
+  "gold": [
+   "State Correctional Institution – Chester"
+  ],
+  "prediction": "Chester, Pennsylvania.",
+  "em": 0,
+  "f1": 0.2857,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00075",
+   "2wk-00070",
+   "2wk-00047",
+   "2wk-00073",
+   "2wk-00052"
+  ],
+  "response": "To answer this question, we need to identify the performer of the song \"B Boy\" and then determine where he was detained.\n\nThe performer of the song \"B Boy\" is Meek Mill, an American rapper, songwriter, and activist.\n\nAccording to the Wikipedia article about Meek Mill, he was sentenced to two to four years in prison for violating parole and served five months at the State Correctional Institution – Chester in Chester, Pennsylvania, before being released while his trial continues.\n\nTherefore, Meek Mill was detained at the State Correctional Institution – Chester in Chester, Pennsylvania.\nAnswer: Chester, Pennsylvania.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1198,
+  "completion_tokens": 124,
+  "latency_s": 3.2457,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "f998c58c091b11ebbdaeac1f6bf848b6",
+  "question": "Are both movies, Naked Tango and Algiers (Film), from the same country?",
+  "gold": [
+   "yes"
+  ],
+  "prediction": "yes.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00084",
+   "2wk-00085",
+   "2wk-00046",
+   "2wk-00054",
+   "2wk-00008"
+  ],
+  "response": "The movie \"Naked Tango\" is an American-Argentine erotic drama film, indicating that it is a co-production between the United States and Argentina. On the other hand, the movie \"Algiers\" is a 1938 American drama film, indicating that it is a product of the United States.\n\nAlthough both films are from the United States, the fact that \"Naked Tango\" is also an Argentine co-production means that it has a different country of origin compared to \"Algiers\", which is solely an American film.\n\nHowever, considering the question asks if both movies are from the same country, and since \"Naked Tango\" is a co-production between the US and Argentina, but the primary country of origin is the US, I will focus on the primary country of origin.\n\nBoth movies are from the United States, but \"Naked Tango\" also has Argentina as a co-production country. However, since the question asks if they are from the same country, I will consider the primary country of origin for both films.\n\nAnswer: yes.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1204,
+  "completion_tokens": 213,
+  "latency_s": 5.2273,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "49b22d0a0bde11eba7f7acde48001122",
+  "question": "Where did the composer of film The Straw Hat die?",
+  "gold": [
+   "Siversky"
+  ],
+  "prediction": "Siversky, near Saint Petersburg, Russian Federation.",
+  "em": 0,
+  "f1": 0.2857,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00092",
+   "2wk-00096",
+   "2wk-00097",
+   "2wk-00095",
+   "2wk-00041"
+  ],
+  "response": "The composer of film The Straw Hat is Isaac Schwartz. According to his Wikipedia page, Isaac Schwartz died in Siversky, near Saint Petersburg, Russian Federation, on 27 December 2009.\n\nAnswer: Siversky, near Saint Petersburg, Russian Federation.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1214,
+  "completion_tokens": 54,
+  "latency_s": 1.6487,
+  "possibly_truncated": false,
+  "from_cache": false
+ }
+]

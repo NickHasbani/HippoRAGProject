@@ -1,0 +1,64 @@
+{
+ "corpus_name": "musique_s10",
+ "n_passages": 194,
+ "steps": {
+  "openie": {
+   "wall_s": 6.409,
+   "exit_code": 0,
+   "gpu_idle_mib": 1454,
+   "gpu_peak_mib": 1558,
+   "gpu_peak_minus_idle_mib": 103
+  },
+  "qner": {
+   "wall_s": 2.407,
+   "exit_code": 0,
+   "gpu_idle_mib": 1443,
+   "gpu_peak_mib": 1443,
+   "gpu_peak_minus_idle_mib": 0
+  },
+  "graph1": {
+   "wall_s": 1.405,
+   "exit_code": 0,
+   "gpu_idle_mib": 1443,
+   "gpu_peak_mib": 1443,
+   "gpu_peak_minus_idle_mib": 0
+  },
+  "knn_query_to_kb": {
+   "wall_s": 4.427,
+   "exit_code": 0,
+   "gpu_idle_mib": 1443,
+   "gpu_peak_mib": 1443,
+   "gpu_peak_minus_idle_mib": 0
+  },
+  "knn_kb_to_kb": {
+   "wall_s": 6.444,
+   "exit_code": 0,
+   "gpu_idle_mib": 1443,
+   "gpu_peak_mib": 1443,
+   "gpu_peak_minus_idle_mib": 0
+  },
+  "knn_rel_kb_to_kb": {
+   "wall_s": 4.226,
+   "exit_code": 0,
+   "gpu_idle_mib": 1443,
+   "gpu_peak_mib": 1443,
+   "gpu_peak_minus_idle_mib": 0
+  },
+  "graph2": {
+   "wall_s": 2.009,
+   "exit_code": 0,
+   "gpu_idle_mib": 1443,
+   "gpu_peak_mib": 1443,
+   "gpu_peak_minus_idle_mib": 0
+  }
+ },
+ "llm_calls_this_run": {
+  "reloads": {
+   "count": 0,
+   "total_s": 0.0
+  },
+  "fallback_empty": 0
+ },
+ "note": "LLM numbers count only calls made in this run (cached answers cost nothing now). qner = query NER: legacy runs it during indexing, but it is a per-query cost and is reported as such. Model reloads are inside the openie/qner wall times and listed under llm_calls_this_run.reloads.",
+ "index_disk_bytes": 65189277
+}

@@ -1,0 +1,2828 @@
+[
+ {
+  "id": "2hop__170823_120171",
+  "source_index": 3,
+  "question": "What year did the publisher of Labyrinth end?",
+  "answers": [
+   "1986"
+  ],
+  "gold_passage_ids": [
+   "msq-00002",
+   "msq-00007"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__94201_642284_131926_89261",
+  "source_index": 6,
+  "question": "Where does the body of water by the city where the Southeast Library designer died empty into the Gulf of Mexico?",
+  "answers": [
+   "the Mississippi River Delta",
+   "Mississippi River Delta"
+  ],
+  "gold_passage_ids": [
+   "msq-00020",
+   "msq-00021",
+   "msq-00025",
+   "msq-00034"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "4hop3__754156_88460_30152_20999",
+  "source_index": 11,
+  "question": "How were the people from whom new coins were a proclamation of independence by the Somali Muslim Ajuran Empire expelled from the country between Thailand and A Lim's country?",
+  "answers": [
+   "The dynasty regrouped and defeated the Portuguese"
+  ],
+  "gold_passage_ids": [
+   "msq-00040",
+   "msq-00043",
+   "msq-00048",
+   "msq-00058"
+  ],
+  "type": "4hop3"
+ },
+ {
+  "id": "2hop__693444_220151",
+  "source_index": 25,
+  "question": "Who is the spouse of Young Man Luther's author?",
+  "answers": [
+   "Joan Erikson"
+  ],
+  "gold_passage_ids": [
+   "msq-00072",
+   "msq-00079"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__347686_127399",
+  "source_index": 27,
+  "question": "In what year was the group who performed Attics To Eden formed?",
+  "answers": [
+   "2005"
+  ],
+  "gold_passage_ids": [
+   "msq-00083",
+   "msq-00094"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop3__524186_219173_638950_72134",
+  "source_index": 30,
+  "question": "When did the city where Greenwood Laboratory School is located become capitol of the state where the screenwriter of The Poor Boob was born?",
+  "answers": [
+   "1839"
+  ],
+  "gold_passage_ids": [
+   "msq-00110",
+   "msq-00112",
+   "msq-00114",
+   "msq-00116"
+  ],
+  "type": "4hop3"
+ },
+ {
+  "id": "3hop1__639955_834494_34099",
+  "source_index": 32,
+  "question": "How long are the council terms of the city that shares a county with Helvetia?",
+  "answers": [
+   "four-year"
+  ],
+  "gold_passage_ids": [
+   "msq-00123",
+   "msq-00125",
+   "msq-00133"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__78401_158262",
+  "source_index": 44,
+  "question": "When did the person chosen to be president of the confederacy end his fight in the Mexican-American war?",
+  "answers": [
+   "1848"
+  ],
+  "gold_passage_ids": [
+   "msq-00135",
+   "msq-00151"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__105837_160713_77246",
+  "source_index": 46,
+  "question": "what is meaning of the word that is a majority religion of the area that became India when the country origin of Mizraab was created in Arabic dictionary?",
+  "answers": [
+   "the country of India",
+   "IND",
+   "IN",
+   "India",
+   "in",
+   "Republic of India"
+  ],
+  "gold_passage_ids": [
+   "msq-00155",
+   "msq-00158",
+   "msq-00166"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop2__87184_90327_76291",
+  "source_index": 48,
+  "question": "When did the majority party in the House of Representatives gain control of the body which approves members of the Cabinet?",
+  "answers": [
+   "January 2015"
+  ],
+  "gold_passage_ids": [
+   "msq-00182",
+   "msq-00185",
+   "msq-00190"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "3hop1__409517_547811_80702",
+  "source_index": 57,
+  "question": "What is the name of the famous bridge in the birth city of the composer of Scanderbeg?",
+  "answers": [
+   "Rialto Bridge",
+   "Ponte di Rialto"
+  ],
+  "gold_passage_ids": [
+   "msq-00202",
+   "msq-00208",
+   "msq-00209"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__81268_85407",
+  "source_index": 65,
+  "question": "What was the 2018 population of the Italian city that's underwater?",
+  "answers": [
+   "260,897"
+  ],
+  "gold_passage_ids": [
+   "msq-00218",
+   "msq-00229"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__391873_88622",
+  "source_index": 67,
+  "question": "Who is the head of the agency that created MYSTIC?",
+  "answers": [
+   "ADM Michael S. Rogers",
+   "Michael S. Rogers"
+  ],
+  "gold_passage_ids": [
+   "msq-00242",
+   "msq-00246"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__829358_754719",
+  "source_index": 71,
+  "question": "What administrative territorial entity does Darley Ramon Torres's place of birth located?",
+  "answers": [
+   "Minas Gerais"
+  ],
+  "gold_passage_ids": [
+   "msq-00261",
+   "msq-00262"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__857_846_7702",
+  "source_index": 73,
+  "question": "What is the meaning of the name of the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+  "answers": [
+   "\"Southern Capital\"",
+   "Nanjing",
+   "Nankin",
+   "Nanking"
+  ],
+  "gold_passage_ids": [
+   "msq-00272",
+   "msq-00277",
+   "msq-00285"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop1__208108_547811_80702",
+  "source_index": 80,
+  "question": "What is the name of the famous bridge in the city where the composer of La Silvia was born?",
+  "answers": [
+   "Rialto Bridge",
+   "Ponte di Rialto"
+  ],
+  "gold_passage_ids": [
+   "msq-00209",
+   "msq-00293",
+   "msq-00208"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__68322_510545",
+  "source_index": 81,
+  "question": "Who is the spouse of the actor that plays Jarvis in the Avengers Age of Ultron?",
+  "answers": [
+   "Jennifer Connelly"
+  ],
+  "gold_passage_ids": [
+   "msq-00309",
+   "msq-00314"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__998_25839",
+  "source_index": 89,
+  "question": "What is the maximum load drawn by the 1.0 and 2.0 versions of the device that replaced FireWire in later iPods?",
+  "answers": [
+   "five unit loads"
+  ],
+  "gold_passage_ids": [
+   "msq-00320",
+   "msq-00321"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop2__132957_133264_40768",
+  "source_index": 93,
+  "question": "When did Nissan, the Acura Legend maker and the Scion Fuse manufacturer open US assembly plants?",
+  "answers": [
+   "1981"
+  ],
+  "gold_passage_ids": [
+   "msq-00339",
+   "msq-00347",
+   "msq-00350"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "4hop1__88342_75218_128008_46894",
+  "source_index": 94,
+  "question": "Who had the lowest batting average in the league where the team with the most games in the series after which the MLB MVP is awarded played?",
+  "answers": [
+   "Bill Bergen"
+  ],
+  "gold_passage_ids": [
+   "msq-00359",
+   "msq-00367",
+   "msq-00369",
+   "msq-00375"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__92385_2072",
+  "source_index": 95,
+  "question": "What is the public library system called in the place where the Cosbys live in New York?",
+  "answers": [
+   "Brooklyn Public Library"
+  ],
+  "gold_passage_ids": [
+   "msq-00394",
+   "msq-00395"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__638988_17130_70784_61381",
+  "source_index": 99,
+  "question": "When was the region immediately north of the region where the country in which Aluf can be found is located and the Persian Gulf established?",
+  "answers": [
+   "1932"
+  ],
+  "gold_passage_ids": [
+   "msq-00403",
+   "msq-00407",
+   "msq-00411",
+   "msq-00412"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__494659_5385",
+  "source_index": 103,
+  "question": "How many people work at the school that holds the Julian P. Kanter Political Commercial Archive?",
+  "answers": [
+   "11,900"
+  ],
+  "gold_passage_ids": [
+   "msq-00420",
+   "msq-00436"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__373866_5189_63702",
+  "source_index": 104,
+  "question": "When did the U.S. and the country in effective control of political and military functions of the group the People's Socialist Republic of Albania was a member of become allies?",
+  "answers": [
+   "June 1941"
+  ],
+  "gold_passage_ids": [
+   "msq-00449",
+   "msq-00450",
+   "msq-00451"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop2__161602_426860_88460_63559",
+  "source_index": 112,
+  "question": "When was Burma's name changed to that of the country on the natural boundary between the country that hosted the tournament and the country where That Dam is from?",
+  "answers": [
+   "1235"
+  ],
+  "gold_passage_ids": [
+   "msq-00457",
+   "msq-00458",
+   "msq-00058",
+   "msq-00474"
+  ],
+  "type": "4hop2"
+ },
+ {
+  "id": "3hop2__9951_20335_9331",
+  "source_index": 114,
+  "question": "What dissolved the privileges in Poland of the empire that the British sided with against the Ottomans, the Kingdom that acquired some Thuringian territory in 1815, and the Habsburg Monarchy?",
+  "answers": [
+   "March Constitution of Poland",
+   "PL",
+   "POL",
+   "Poland"
+  ],
+  "gold_passage_ids": [
+   "msq-00479",
+   "msq-00493",
+   "msq-00494"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "4hop1__711773_508773_85832_745702",
+  "source_index": 117,
+  "question": "Who's the son of the Italian navigator who explored the eastern coast of the continent Manuel Balbi was born in?",
+  "answers": [
+   "Sebastian Cabot"
+  ],
+  "gold_passage_ids": [
+   "msq-00495",
+   "msq-00504",
+   "msq-00506",
+   "msq-00511"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__107238_64918",
+  "source_index": 127,
+  "question": "Who was president when congress declared war on the country where Glumpers was filmed?",
+  "answers": [
+   "President McKinley"
+  ],
+  "gold_passage_ids": [
+   "msq-00518",
+   "msq-00522"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__103440_443779_52195",
+  "source_index": 141,
+  "question": "Kiwil's birth country participated in a Commission of Truth and Friendship. Who is the president of the other country that participated?",
+  "answers": [
+   "Francisco Guterres"
+  ],
+  "gold_passage_ids": [
+   "msq-00535",
+   "msq-00540",
+   "msq-00552"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__73717_653666",
+  "source_index": 142,
+  "question": "Who was the mother of the person who found the sacred writings that became the Book of Mormon?",
+  "answers": [
+   "Lucy Mack Smith"
+  ],
+  "gold_passage_ids": [
+   "msq-00568",
+   "msq-00571"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__567737_141375_458768_33677",
+  "source_index": 146,
+  "question": "When was the most recent Bicycle Friendly Community Award given to the city where the company Study in Brown's record label is part of is headquartered?",
+  "answers": [
+   "2013"
+  ],
+  "gold_passage_ids": [
+   "msq-00575",
+   "msq-00579",
+   "msq-00582",
+   "msq-00585"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop2__304722_330033_63959",
+  "source_index": 156,
+  "question": "When was the last time Tony Richard's team beat the 1894-95 FA Cup Winner?",
+  "answers": [
+   "1 December 2010"
+  ],
+  "gold_passage_ids": [
+   "msq-00596",
+   "msq-00598",
+   "msq-00602"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "3hop1__169494_42197_18397",
+  "source_index": 159,
+  "question": "Where did the arguer that Dmitry Okhotsimsky's country of citizenship had become an imperialist power declare he would intervene in the Korean conflict?",
+  "answers": [
+   "the Politburo",
+   "Politburo"
+  ],
+  "gold_passage_ids": [
+   "msq-00614",
+   "msq-00616",
+   "msq-00621"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__156700_73244",
+  "source_index": 161,
+  "question": "Where is the origin of the river that Kraai River is a tributary of?",
+  "answers": [
+   "Thaba Putsoa"
+  ],
+  "gold_passage_ids": [
+   "msq-00648",
+   "msq-00651"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__24648_192417",
+  "source_index": 163,
+  "question": "What is the league of the Carolina Panthers an example of?",
+  "answers": [
+   "sports league",
+   "Sports league",
+   "league"
+  ],
+  "gold_passage_ids": [
+   "msq-00667",
+   "msq-00668"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__353661_629431_64412",
+  "source_index": 166,
+  "question": "When did the city where the author of Sacerdotii Nostri Primordia died become its own country?",
+  "answers": [
+   "11 February 1929"
+  ],
+  "gold_passage_ids": [
+   "msq-00685",
+   "msq-00687",
+   "msq-00693"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__819974_129669",
+  "source_index": 167,
+  "question": "In which state is Póvoa de Santa Iria's municipality located?",
+  "answers": [
+   "Lisbon District",
+   "Lisbon"
+  ],
+  "gold_passage_ids": [
+   "msq-00705",
+   "msq-00709"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__813171_153080_33897_81096",
+  "source_index": 175,
+  "question": "Who won the indy car race in the largest populated city in the state that the performer of Changes Two is from?",
+  "answers": [
+   "Mario Andretti"
+  ],
+  "gold_passage_ids": [
+   "msq-00714",
+   "msq-00715",
+   "msq-00724",
+   "msq-00727"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop1__275261_443779_52195",
+  "source_index": 196,
+  "question": "Who is the president of the newly declared independent country that formed the Timor Leste Commission of Truth and Friendship with the country where Pantar is found?",
+  "answers": [
+   "Francisco Guterres"
+  ],
+  "gold_passage_ids": [
+   "msq-00540",
+   "msq-00732",
+   "msq-00552"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__88372_83837",
+  "source_index": 203,
+  "question": "Who sings home alone tonight with the singer of you can crash my party anytime?",
+  "answers": [
+   "Karen Fairchild"
+  ],
+  "gold_passage_ids": [
+   "msq-00747",
+   "msq-00752"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__603598_25719",
+  "source_index": 214,
+  "question": "At the end of what year did the tribes from the place where the Rossen culture is located invade the Roman Empire?",
+  "answers": [
+   "406"
+  ],
+  "gold_passage_ids": [
+   "msq-00763",
+   "msq-00775"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__46376_158105",
+  "source_index": 216,
+  "question": "Which two features were played up by the highest paid person in the world?",
+  "answers": [
+   "ease of use and enhanced support for Plug and Play"
+  ],
+  "gold_passage_ids": [
+   "msq-00779",
+   "msq-00792"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__801799_547811_41132",
+  "source_index": 217,
+  "question": "How many times did plague occur in the birth city of the composer of La fida ninfa?",
+  "answers": [
+   "22"
+  ],
+  "gold_passage_ids": [
+   "msq-00803",
+   "msq-00209",
+   "msq-00809"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop1__178366_229349_66759_75165",
+  "source_index": 220,
+  "question": "There is a state A where Storm of the Century was filmed based on the book by the author who wrote a short story featuring the author of This Is My God. What is the population of state A?",
+  "answers": [
+   "1,335,907"
+  ],
+  "gold_passage_ids": [
+   "msq-00827",
+   "msq-00830",
+   "msq-00832",
+   "msq-00833"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop1__857_846_7791",
+  "source_index": 223,
+  "question": "How many parties rule the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+  "answers": [
+   "one-party"
+  ],
+  "gold_passage_ids": [
+   "msq-00285",
+   "msq-00277",
+   "msq-00836"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__511176_22458",
+  "source_index": 224,
+  "question": "What does the acronym of the organization Danish Football Union is part of stand for?",
+  "answers": [
+   "International Federation of Association Football",
+   "FIFA"
+  ],
+  "gold_passage_ids": [
+   "msq-00850",
+   "msq-00852"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__61318_362941",
+  "source_index": 225,
+  "question": "What is the place of birth of the person who submitted the first version of the equal rights amendment to congress in 1923?",
+  "answers": [
+   "Mount Laurel Township"
+  ],
+  "gold_passage_ids": [
+   "msq-00862",
+   "msq-00880"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__617062_127905_86588",
+  "source_index": 228,
+  "question": "What is the longest home run in the history of the league that Jim Wilson's team is a part of?",
+  "answers": [
+   "582 feet (177 m)"
+  ],
+  "gold_passage_ids": [
+   "msq-00887",
+   "msq-00891",
+   "msq-00892"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__487706_40502",
+  "source_index": 233,
+  "question": "What was the population of the republic that participated in The Battle of the Kentish Knock before this emigration?",
+  "answers": [
+   "2 million"
+  ],
+  "gold_passage_ids": [
+   "msq-00909",
+   "msq-00920"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__85463_54688",
+  "source_index": 234,
+  "question": "What type of government did North Korea have during the conflict when UN troops approached the Yalu River?",
+  "answers": [
+   "a communist government"
+  ],
+  "gold_passage_ids": [
+   "msq-00927",
+   "msq-00928"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__363216_787353",
+  "source_index": 238,
+  "question": "Where is the headquarters of the 1st Combat Communication Squadron located?",
+  "answers": [
+   "Ramstein-Miesenbach"
+  ],
+  "gold_passage_ids": [
+   "msq-00947",
+   "msq-00951"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__102087_214799_259594",
+  "source_index": 250,
+  "question": "What is the three letter abbreviation for the country, which maintains border troops, that claims Bernd Baumgart as a citizen?",
+  "answers": [
+   "GDR",
+   "German Democratic Republic",
+   "East Germany"
+  ],
+  "gold_passage_ids": [
+   "msq-00958",
+   "msq-00960",
+   "msq-00961"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop1__307152_400692_51423",
+  "source_index": 252,
+  "question": "What is the name of the castle in the city where the performer of Fall was born?",
+  "answers": [
+   "Casa Loma"
+  ],
+  "gold_passage_ids": [
+   "msq-00978",
+   "msq-00987",
+   "msq-00990"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__530579_13529",
+  "source_index": 257,
+  "question": "When was the father of Diego Sinagra signed by Barcelona?",
+  "answers": [
+   "June 1982"
+  ],
+  "gold_passage_ids": [
+   "msq-00993",
+   "msq-01009"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__58323_375563_161848_44231",
+  "source_index": 269,
+  "question": "During WW2, who was the leader of the country near the country of citizenship of the writer of The Book Thief?",
+  "answers": [
+   "Michael Joseph Savage"
+  ],
+  "gold_passage_ids": [
+   "msq-01019",
+   "msq-01024",
+   "msq-01027",
+   "msq-01030"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__31124_31093",
+  "source_index": 270,
+  "question": "What nationality was the notable subjective idealist?",
+  "answers": [
+   "Irish"
+  ],
+  "gold_passage_ids": [
+   "msq-01033",
+   "msq-01047"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__267938_92763",
+  "source_index": 271,
+  "question": "What is the enrollment at Jack Clay's employer?",
+  "answers": [
+   "16,801"
+  ],
+  "gold_passage_ids": [
+   "msq-01051",
+   "msq-01052"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__140345_2053_52946",
+  "source_index": 273,
+  "question": "When is Celebrity Big Brother coming to the network which, along with ABC and the network which aired Law of the Plainsman, is the other major broadcaster based in NY?",
+  "answers": [
+   "February 7, 2018"
+  ],
+  "gold_passage_ids": [
+   "msq-01076",
+   "msq-01081",
+   "msq-01086"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop1__475351_160713_77246",
+  "source_index": 274,
+  "question": "In the Arabic dictionary, what's the meaning of the word for the majority religion in the area of British India that became India when Dourkhan's country was created?",
+  "answers": [
+   "the country of India",
+   "IND",
+   "IN",
+   "India",
+   "in",
+   "Republic of India"
+  ],
+  "gold_passage_ids": [
+   "msq-01091",
+   "msq-00158",
+   "msq-00166"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop1__88342_49853_128008_86588",
+  "source_index": 276,
+  "question": "What's the longest homer in the history of the league where the team with the most titles from the event after which they give out the MLB MVP award plays?",
+  "answers": [
+   "582 feet (177 m)"
+  ],
+  "gold_passage_ids": [
+   "msq-00892",
+   "msq-00359",
+   "msq-01100",
+   "msq-00369"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop2__30152_105395_20999",
+  "source_index": 281,
+  "question": "How were the people that the Somali Muslim Ajuran Empire made coins to proclaim independence from, expelled from the country where Star Cola is produced?",
+  "answers": [
+   "The dynasty regrouped and defeated the Portuguese"
+  ],
+  "gold_passage_ids": [
+   "msq-00040",
+   "msq-01113",
+   "msq-00048"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "3hop1__146155_131905_41948",
+  "source_index": 284,
+  "question": "Besides the body of water by the city where Nicolaus Schuback died and the Irish Channel, what else was lowered in the last cold phase?",
+  "answers": [
+   "English Channel",
+   "The Channel"
+  ],
+  "gold_passage_ids": [
+   "msq-01122",
+   "msq-01126",
+   "msq-01131"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__347652_47134",
+  "source_index": 296,
+  "question": "What is the mascot of the institution that owns Memorial Union?",
+  "answers": [
+   "Benny Beaver"
+  ],
+  "gold_passage_ids": [
+   "msq-01149",
+   "msq-01153"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__364489_861485",
+  "source_index": 300,
+  "question": "Where is the location of the headquarters of the publisher of Bamboo Among the Oaks?",
+  "answers": [
+   "Minnesota History Center"
+  ],
+  "gold_passage_ids": [
+   "msq-01164",
+   "msq-01168"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__145422_698949_157828_162309",
+  "source_index": 322,
+  "question": "When did the country, that has the original language of the film named after Vladimir Karalić's birthplace as a co-official language, first attend the Olympics as an independent team?",
+  "answers": [
+   "2016"
+  ],
+  "gold_passage_ids": [
+   "msq-01176",
+   "msq-01178",
+   "msq-01188",
+   "msq-01194"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop2__222979_380281_40768",
+  "source_index": 323,
+  "question": "When did the team that John Surtees is a member of, the owner of Scion, and Nissan open US assembly plants?",
+  "answers": [
+   "1981"
+  ],
+  "gold_passage_ids": [
+   "msq-00339",
+   "msq-01203",
+   "msq-01206"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "2hop__35418_22458",
+  "source_index": 332,
+  "question": "What does the acronym of the organization that said there is no historical connection to association football with any other game outside of Europe stand for?",
+  "answers": [
+   "International Federation of Association Football",
+   "FIFA"
+  ],
+  "gold_passage_ids": [
+   "msq-01218",
+   "msq-00850"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__694534_160088_73916",
+  "source_index": 344,
+  "question": "What is the average yearly income for a person of the same nationality as the creator of MacGruder and Loud?",
+  "answers": [
+   "$72,641"
+  ],
+  "gold_passage_ids": [
+   "msq-01232",
+   "msq-01236",
+   "msq-01243"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__16581_16569",
+  "source_index": 348,
+  "question": "What tribe did the wife of the person who first brought postal service to Umayyad lands belong to?",
+  "answers": [
+   "Kalb"
+  ],
+  "gold_passage_ids": [
+   "msq-01251",
+   "msq-01258"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__17455_21567",
+  "source_index": 352,
+  "question": "Who introduced a system of musical notation used in the region the Romans aimed to re-bolster influence in after the Second Punic war in the 14th century?",
+  "answers": [
+   "John Kukuzelis"
+  ],
+  "gold_passage_ids": [
+   "msq-01275",
+   "msq-01283"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__343844_17130_70784_61381",
+  "source_index": 363,
+  "question": "When was the country established that lies immediately north of the Persian Gulf and the region where the country containing Urim is located?",
+  "answers": [
+   "1932"
+  ],
+  "gold_passage_ids": [
+   "msq-00412",
+   "msq-00407",
+   "msq-00411",
+   "msq-01290"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__35686_58556",
+  "source_index": 367,
+  "question": "What is the food safety system of the antibiotic approval agency known as?",
+  "answers": [
+   "Food Safety Modernization Act (FSMA)"
+  ],
+  "gold_passage_ids": [
+   "msq-01292",
+   "msq-01306"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__786067_228453_10972",
+  "source_index": 370,
+  "question": "When did the city that headquarters the manufacturer of McAfee's benchmark elect its first black Mayor?",
+  "answers": [
+   "1970s"
+  ],
+  "gold_passage_ids": [
+   "msq-01323",
+   "msq-01327",
+   "msq-01328"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop1__271272_508773_85832_745702",
+  "source_index": 373,
+  "question": "What is the name of the child of the Italian navigator who sailed for England and explored the east coast of the continent Francisco Vázquez' birthplace is located?",
+  "answers": [
+   "Sebastian Cabot"
+  ],
+  "gold_passage_ids": [
+   "msq-01331",
+   "msq-00511",
+   "msq-00504",
+   "msq-00495"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop2__132957_379231_40768",
+  "source_index": 379,
+  "question": "When did Nissan, the Acura Legend maker and the Scion xD manufacturer open US assembly plants?",
+  "answers": [
+   "1981"
+  ],
+  "gold_passage_ids": [
+   "msq-00350",
+   "msq-00339",
+   "msq-00354"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "2hop__107601_110222",
+  "source_index": 387,
+  "question": "When is the birthday of the creator of Le ruisseau noir?",
+  "answers": [
+   "10 June 1819"
+  ],
+  "gold_passage_ids": [
+   "msq-01350",
+   "msq-01351"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__342858_131850_33952_33939",
+  "source_index": 388,
+  "question": "What was the population in 1900 of the second largest city in the US state having the Library District of the county containing Yuma?",
+  "answers": [
+   "7,531"
+  ],
+  "gold_passage_ids": [
+   "msq-01363",
+   "msq-01369",
+   "msq-01370",
+   "msq-01375"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__12039_11957",
+  "source_index": 389,
+  "question": "What geological event caused the foundations of the land beneath the city where most university graduates stay after acquiring a degree?",
+  "answers": [
+   "erosion of the Rocky Mountains",
+   "Rocky Mountains"
+  ],
+  "gold_passage_ids": [
+   "msq-01381",
+   "msq-01390"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop2__105527_39078_8987_8974",
+  "source_index": 390,
+  "question": "A country's military branch, the equivalent of which in the US helped the Old West's local police, was unprepared for the invasion of the country that developed the ZH-29. The unprepared country was the only communist country to have an embassy where?",
+  "answers": [
+   "Alfredo Stroessner's Paraguay",
+   "Alfredo Stroessner"
+  ],
+  "gold_passage_ids": [
+   "msq-01397",
+   "msq-01404",
+   "msq-01411",
+   "msq-01413"
+  ],
+  "type": "4hop2"
+ },
+ {
+  "id": "2hop__10620_79092",
+  "source_index": 394,
+  "question": "The volcano, named after the legendary King featured in Historia Regum Britanniae, last erupted when?",
+  "answers": [
+   "lava samples have been dated at 341 to 335 million years old"
+  ],
+  "gold_passage_ids": [
+   "msq-01427",
+   "msq-01433"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop2__89854_90327_76291",
+  "source_index": 405,
+  "question": "When did the party that hold the majority in the House of Reps take control of the branch that approves members of the American cabinet?",
+  "answers": [
+   "January 2015"
+  ],
+  "gold_passage_ids": [
+   "msq-00190",
+   "msq-00182",
+   "msq-00185"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "2hop__848156_130869",
+  "source_index": 408,
+  "question": "What state contains the place where Fatata te Miti is displayed?",
+  "answers": [
+   "Washington, D.C.",
+   "Washington",
+   "DC",
+   "Washington, DC",
+   "D.C."
+  ],
+  "gold_passage_ids": [
+   "msq-01445",
+   "msq-01451"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__17192_78396_54865",
+  "source_index": 410,
+  "question": "When were the American colonies lost by the country that owned the region that secured southern Lebanon in 1978, before it achieved country status?",
+  "answers": [
+   "1776"
+  ],
+  "gold_passage_ids": [
+   "msq-01465",
+   "msq-01476",
+   "msq-01478"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop1__662413_42197_18397",
+  "source_index": 429,
+  "question": "Where did the arguer that Kirill Eskov's country of citizenship had become an imperialist power declare he would intervene in the Korean conflict?",
+  "answers": [
+   "the Politburo",
+   "Politburo"
+  ],
+  "gold_passage_ids": [
+   "msq-01486",
+   "msq-00616",
+   "msq-00621"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__821197_368148",
+  "source_index": 432,
+  "question": "In which county is Southern Maryland Electric Cooperative headquartered?",
+  "answers": [
+   "Charles County",
+   "Charles County, Maryland"
+  ],
+  "gold_passage_ids": [
+   "msq-01488",
+   "msq-01492"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__31995_24918_24939",
+  "source_index": 438,
+  "question": "The leader visiting where Steven Spielberg's grandparents are from met with whom on November 22?",
+  "answers": [
+   "Pope John Paul II",
+   "John Paul II"
+  ],
+  "gold_passage_ids": [
+   "msq-01506",
+   "msq-01507",
+   "msq-01514"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__235471_565925",
+  "source_index": 445,
+  "question": "What record label did the performer of The Place and the Time belong to?",
+  "answers": [
+   "Columbia Records"
+  ],
+  "gold_passage_ids": [
+   "msq-01520",
+   "msq-01526"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__52283_75184",
+  "source_index": 459,
+  "question": "Who play's Marty's girlfriend in back to the future?",
+  "answers": [
+   "Claudia Wells"
+  ],
+  "gold_passage_ids": [
+   "msq-01550",
+   "msq-01553"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__10515_21567",
+  "source_index": 464,
+  "question": "Who introduced a system of musical notation in the 14th century that is used in the area where most of the invasion of the eastern Roman Empire took place?",
+  "answers": [
+   "John Kukuzelis"
+  ],
+  "gold_passage_ids": [
+   "msq-01275",
+   "msq-01569"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__59612_50883",
+  "source_index": 469,
+  "question": "The London broil cut comes from a country with an emergency response guidebook with response guides in which section?",
+  "answers": [
+   "The fourth section, with orange page borders",
+   "Fourth"
+  ],
+  "gold_passage_ids": [
+   "msq-01584",
+   "msq-01589"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop3__862_846_613770_7713",
+  "source_index": 470,
+  "question": "How long was the place where the Yongle Emperor greeted who the Ming court thought representatives were sent by the capitol of the city in which Guangling District is located?",
+  "answers": [
+   "about 400 years"
+  ],
+  "gold_passage_ids": [
+   "msq-01592",
+   "msq-01594",
+   "msq-00277",
+   "msq-01603"
+  ],
+  "type": "4hop3"
+ },
+ {
+  "id": "2hop__689472_52835",
+  "source_index": 473,
+  "question": "Who wrote the song turn me on that is performed by performer of Feelin' the Same Way?",
+  "answers": [
+   "John D. Loudermilk"
+  ],
+  "gold_passage_ids": [
+   "msq-01613",
+   "msq-01622"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__575188_342798",
+  "source_index": 479,
+  "question": "Who is the child of Mahmoud Mirza's father?",
+  "answers": [
+   "Ahmad Shah Qajar"
+  ],
+  "gold_passage_ids": [
+   "msq-01632",
+   "msq-01633"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__678516_179720",
+  "source_index": 505,
+  "question": "Who was married to the creator of Ruby Loftus Screwing a Breech Ring?",
+  "answers": [
+   "Harold Knight"
+  ],
+  "gold_passage_ids": [
+   "msq-01654",
+   "msq-01659"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__96414_159054",
+  "source_index": 511,
+  "question": "What was the story of the character from The Bourne Ultimatum based on?",
+  "answers": [
+   "the novel of the same name by Robert Ludlum",
+   "Robert Ludlum"
+  ],
+  "gold_passage_ids": [
+   "msq-01670",
+   "msq-01682"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__9285_5188_63702",
+  "source_index": 517,
+  "question": "When did the country where the top-ranking Warsaw Pact operatives originated, despite its being headquartered in the nation known as the nobilities commonwealth, become allies with the US?",
+  "answers": [
+   "June 1941"
+  ],
+  "gold_passage_ids": [
+   "msq-00450",
+   "msq-01691",
+   "msq-00449"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop1__103180_214799_259594",
+  "source_index": 521,
+  "question": "What is the country of the border troops of the country of the literature of the country Wilfried Grobner was in?",
+  "answers": [
+   "GDR",
+   "German Democratic Republic",
+   "East Germany"
+  ],
+  "gold_passage_ids": [
+   "msq-00960",
+   "msq-01708",
+   "msq-00961"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__817096_15463",
+  "source_index": 541,
+  "question": "What company merged in 2002 with the CEMM developer?",
+  "answers": [
+   "Hewlett Packard",
+   "Hewlett-Packard"
+  ],
+  "gold_passage_ids": [
+   "msq-01709",
+   "msq-01721"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__838590_831637_91775",
+  "source_index": 546,
+  "question": "What does seal stand for in the U.S. military branch that operates a list of destroyer classes and the USS Stag?",
+  "answers": [
+   "Sea, Air, and Land"
+  ],
+  "gold_passage_ids": [
+   "msq-01732",
+   "msq-01735",
+   "msq-01740"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__504464_708278",
+  "source_index": 549,
+  "question": "Who was the company preceding Metalmark Capital named after?",
+  "answers": [
+   "Harold Stanley"
+  ],
+  "gold_passage_ids": [
+   "msq-01752",
+   "msq-01759"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__170914_152093",
+  "source_index": 551,
+  "question": "What label is responsible for the performer of \"Friend Like That\"?",
+  "answers": [
+   "Fair Trade Services"
+  ],
+  "gold_passage_ids": [
+   "msq-01772",
+   "msq-01777"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__242938_18803",
+  "source_index": 558,
+  "question": "What did M. King Hubbert's employer announce it was in the process of doing in April 2010?",
+  "answers": [
+   "trying to find a potential buyer for all of its operations in Finland",
+   "FIN",
+   "fi",
+   "Finland"
+  ],
+  "gold_passage_ids": [
+   "msq-01790",
+   "msq-01799"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__390673_228453_10972",
+  "source_index": 565,
+  "question": "When did the headquarters city of Kentucky Tavern's manufacturer elect its first black mayor?",
+  "answers": [
+   "1970s"
+  ],
+  "gold_passage_ids": [
+   "msq-01800",
+   "msq-01328",
+   "msq-01323"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop2__20335_8533_9331",
+  "source_index": 566,
+  "question": "What dissolved the privileges of the empire using Pan-Slavism as a political tool, the kingdom acquiring some Thuringian territory or Habsburg Monarchy?",
+  "answers": [
+   "March Constitution of Poland",
+   "PL",
+   "POL",
+   "Poland"
+  ],
+  "gold_passage_ids": [
+   "msq-00479",
+   "msq-00494",
+   "msq-00438"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "3hop2__831456_223623_162182",
+  "source_index": 570,
+  "question": "In what region of the country where Sa Thay is located is John Phan's birthplace?",
+  "answers": [
+   "South Central Coast"
+  ],
+  "gold_passage_ids": [
+   "msq-01818",
+   "msq-01820",
+   "msq-01822"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "2hop__586343_83289",
+  "source_index": 574,
+  "question": "Who is the guy in the video of the performer of One Last Time?",
+  "answers": [
+   "Matt Bennett"
+  ],
+  "gold_passage_ids": [
+   "msq-01837",
+   "msq-01838"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop2__797545_14670_8987_8974",
+  "source_index": 580,
+  "question": "A country's military branch, which in the US contains the Air Defense Artillery, was unprepared for the invasion of the country whose ccTLD was \".cs\". The unprepared country was the only communist country to have an embassy where?",
+  "answers": [
+   "Alfredo Stroessner's Paraguay",
+   "Alfredo Stroessner"
+  ],
+  "gold_passage_ids": [
+   "msq-01860",
+   "msq-01411",
+   "msq-01413",
+   "msq-01864"
+  ],
+  "type": "4hop2"
+ },
+ {
+  "id": "2hop__123148_5385",
+  "source_index": 591,
+  "question": "How many people work in Susan Winchester's alma mater?",
+  "answers": [
+   "11,900"
+  ],
+  "gold_passage_ids": [
+   "msq-01874",
+   "msq-00420"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__73069_88165",
+  "source_index": 597,
+  "question": "Who did the person considered the founder of three major monotheistic religions marry after the death of Sarah?",
+  "answers": [
+   "Keturah"
+  ],
+  "gold_passage_ids": [
+   "msq-01893",
+   "msq-01899"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop2__125104_90098_10557",
+  "source_index": 598,
+  "question": "What was where the last name sylvester comes from of who was Rotrude's father's era later known as?",
+  "answers": [
+   "Medieval Latin"
+  ],
+  "gold_passage_ids": [
+   "msq-01903",
+   "msq-01915",
+   "msq-01917"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "2hop__747667_52835",
+  "source_index": 603,
+  "question": "Who wrote Turn Me On by the Thinking About You performer?",
+  "answers": [
+   "John D. Loudermilk"
+  ],
+  "gold_passage_ids": [
+   "msq-01613",
+   "msq-01933"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__145212_443779_52195",
+  "source_index": 604,
+  "question": "Arie Supriyatna's birth country was one participant in a Commission of Truth and Friendship. Who is the president of the other country that participated?",
+  "answers": [
+   "Francisco Guterres"
+  ],
+  "gold_passage_ids": [
+   "msq-00552",
+   "msq-00540",
+   "msq-01943"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop1__847420_720378_15538",
+  "source_index": 610,
+  "question": "When did the state, that contains the county where Elmo is found, reinstate the death penalty?",
+  "answers": [
+   "1984"
+  ],
+  "gold_passage_ids": [
+   "msq-01945",
+   "msq-01947",
+   "msq-01948"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__56806_7298",
+  "source_index": 616,
+  "question": "What pop artist started his career on adult contemporary radio along with the subject of the song The One That Got Away?",
+  "answers": [
+   "Michael Bublé"
+  ],
+  "gold_passage_ids": [
+   "msq-01959",
+   "msq-01962"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__53937_92673",
+  "source_index": 618,
+  "question": "Where is the place where Rudolph the red-nosed reindeer lives on the world map?",
+  "answers": [
+   "latitude 90 ° North"
+  ],
+  "gold_passage_ids": [
+   "msq-01973",
+   "msq-01975"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__39871_314549_131976_56103",
+  "source_index": 623,
+  "question": "When do hurricanes occur in the ocean that borders the state where Williamsburg, Main Street Station and another share a track?",
+  "answers": [
+   "usually in the summer or fall"
+  ],
+  "gold_passage_ids": [
+   "msq-01998",
+   "msq-02001",
+   "msq-02003",
+   "msq-02009"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__5658_25002",
+  "source_index": 633,
+  "question": "How long did the pact last between Kravchuk and the person who signed the decree suspending the Communist Party of the Russian SFSR?",
+  "answers": [
+   "10-year"
+  ],
+  "gold_passage_ids": [
+   "msq-02023",
+   "msq-02027"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__556426_9237",
+  "source_index": 642,
+  "question": "When did the first mosque open where Air Marshall Islands is headquartered?",
+  "answers": [
+   "September 2012",
+   "2012"
+  ],
+  "gold_passage_ids": [
+   "msq-02042",
+   "msq-02048"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__465684_160545_60577",
+  "source_index": 643,
+  "question": "Where did they film The Beach in the country where Bodindecha died?",
+  "answers": [
+   "Ko Phi Phi Leh",
+   "Ko Phi Phi Le"
+  ],
+  "gold_passage_ids": [
+   "msq-02063",
+   "msq-02065",
+   "msq-02068"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__673655_316668",
+  "source_index": 650,
+  "question": "What instrument is played by the person from The Blackout All-Stars?",
+  "answers": [
+   "conga",
+   "Conga"
+  ],
+  "gold_passage_ids": [
+   "msq-02081",
+   "msq-02085"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__390673_228453_86925",
+  "source_index": 654,
+  "question": "What is the manufacturer of the Kentucky Tavern headquarters location saints symbol called?",
+  "answers": [
+   "fleur - de-lis",
+   "Fleur-de-lis",
+   "fleur-de-lis"
+  ],
+  "gold_passage_ids": [
+   "msq-02092",
+   "msq-01323",
+   "msq-01800"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop2__569322_467331_162182",
+  "source_index": 655,
+  "question": "In what region of the country of S-Fone is the location of the administrative territorial entity of Zone 5 Military Museum located?",
+  "answers": [
+   "South Central Coast"
+  ],
+  "gold_passage_ids": [
+   "msq-01818",
+   "msq-02107",
+   "msq-02111"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "3hop1__285585_538202_84283",
+  "source_index": 656,
+  "question": "Who is the owner of the record label of the performer of Groovy Little Summer Song?",
+  "answers": [
+   "Warner Music Group",
+   "Warner Music"
+  ],
+  "gold_passage_ids": [
+   "msq-02127",
+   "msq-02130",
+   "msq-02140"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop1__341777_508773_85832_745702",
+  "source_index": 658,
+  "question": "Who was the child of the Italian navigator who sailed for England, and explored the eastern coast of the continent where the birthplace of Eduardo Cuervo is found?",
+  "answers": [
+   "Sebastian Cabot"
+  ],
+  "gold_passage_ids": [
+   "msq-00504",
+   "msq-02141",
+   "msq-00495",
+   "msq-00511"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop1__104762_24918_24991",
+  "source_index": 663,
+  "question": "What went down after the Soviet president visiting the country of citizenship of Yasyn Khamid while the protests were taking place departed from the Kremlin?",
+  "answers": [
+   "Soviet flag",
+   "USSR",
+   "Soviet Union",
+   "SU",
+   "the Soviet Union"
+  ],
+  "gold_passage_ids": [
+   "msq-01507",
+   "msq-02154",
+   "msq-02157"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__88149_807969",
+  "source_index": 665,
+  "question": "The all time top goal scorer in premier league in one season is a member of what team?",
+  "answers": [
+   "Egypt national football team"
+  ],
+  "gold_passage_ids": [
+   "msq-02161",
+   "msq-02175"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__252311_366220",
+  "source_index": 671,
+  "question": "Who founded the company that distributed the film UHF?",
+  "answers": [
+   "Mike Medavoy"
+  ],
+  "gold_passage_ids": [
+   "msq-02185",
+   "msq-02188"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__280451_84616",
+  "source_index": 677,
+  "question": "What did the spouse of Andrea Dotti win a Tony for?",
+  "answers": [
+   "for Best Performance by a Leading Actress in a Play in Ondine",
+   "leading role",
+   "lead",
+   "leading actress"
+  ],
+  "gold_passage_ids": [
+   "msq-02202",
+   "msq-02216"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__66149_85990",
+  "source_index": 686,
+  "question": "Who were the leaders of the opposition party that was created as a result of the kansas-nebraska act?",
+  "answers": [
+   "anti-slavery activists, modernizers, ex Whigs and ex Free Soilers"
+  ],
+  "gold_passage_ids": [
+   "msq-02232",
+   "msq-02234"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__390947_232243",
+  "source_index": 692,
+  "question": "What is the goal of the group that European Movement Germany is a member of?",
+  "answers": [
+   "European integration"
+  ],
+  "gold_passage_ids": [
+   "msq-02239",
+   "msq-02252"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop2__9988_158279_70784_79935",
+  "source_index": 696,
+  "question": "When was the region that lies to the north of what used to be known as the \"Near East\" and the location of the final destination of exported crops created?",
+  "answers": [
+   "1930"
+  ],
+  "gold_passage_ids": [
+   "msq-00411",
+   "msq-02265",
+   "msq-02272",
+   "msq-02273"
+  ],
+  "type": "4hop2"
+ },
+ {
+  "id": "3hop1__358853_339990_15538",
+  "source_index": 698,
+  "question": "When did the state, that contains the county where Raven Creek is located, reinstate the death penalty?",
+  "answers": [
+   "1984"
+  ],
+  "gold_passage_ids": [
+   "msq-02274",
+   "msq-01948",
+   "msq-02275"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop3__316459_41402_145282_13584",
+  "source_index": 699,
+  "question": "Besides areas of the country that gained control of Florida after the conflict Charles Edmund Nugent participated in, what other differences are there between Paco Godia's birthplace and Real Madrid?",
+  "answers": [
+   "two cities"
+  ],
+  "gold_passage_ids": [
+   "msq-02277",
+   "msq-02285",
+   "msq-02292",
+   "msq-02294"
+  ],
+  "type": "4hop3"
+ },
+ {
+  "id": "2hop__358582_189042",
+  "source_index": 701,
+  "question": "What is the record label of the Thrill of a Lifetime performer?",
+  "answers": [
+   "New Renaissance Records"
+  ],
+  "gold_passage_ids": [
+   "msq-02299",
+   "msq-02301"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop2__71753_648517_70784_61381",
+  "source_index": 704,
+  "question": "When was the region that lies to the north of the region Israel is located and where the Battle of Qurah and Umm al Maradim is took place established?",
+  "answers": [
+   "1932"
+  ],
+  "gold_passage_ids": [
+   "msq-00411",
+   "msq-02305",
+   "msq-00412",
+   "msq-02315"
+  ],
+  "type": "4hop2"
+ },
+ {
+  "id": "4hop1__846600_153080_33897_81096",
+  "source_index": 714,
+  "question": "Who won the Indy car race in the largest populated city in the state where the performer of A Modern Jazz Symposium of Music and Poetry is from?",
+  "answers": [
+   "Mario Andretti"
+  ],
+  "gold_passage_ids": [
+   "msq-00715",
+   "msq-02322",
+   "msq-00727",
+   "msq-00724"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__51760_122023",
+  "source_index": 718,
+  "question": "What is the name of the university that educated the character that Mel Brooks plays in Mr. Peabody and Sherman?",
+  "answers": [
+   "Luitpold Gymnasium"
+  ],
+  "gold_passage_ids": [
+   "msq-02336",
+   "msq-02342"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__576118_25719",
+  "source_index": 721,
+  "question": "At the end of which year did tribes from the area where Linear Pottery culture was found invade the Roman Empire?",
+  "answers": [
+   "406"
+  ],
+  "gold_passage_ids": [
+   "msq-00763",
+   "msq-00775"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__152880_131926_90707",
+  "source_index": 733,
+  "question": "Where does the body of water by the city Astronautalis is from and the Ohio River meet?",
+  "answers": [
+   "at the city of Cairo, Illinois"
+  ],
+  "gold_passage_ids": [
+   "msq-02350",
+   "msq-00025",
+   "msq-02357"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop1__129721_32392_823060_610794",
+  "source_index": 735,
+  "question": "What county is the city that shares a border with the state capital of the state where Zubly Cemetery is located in?",
+  "answers": [
+   "Richland County",
+   "Richland County, South Carolina"
+  ],
+  "gold_passage_ids": [
+   "msq-02366",
+   "msq-02367",
+   "msq-02371",
+   "msq-02377"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "4hop1__89530_624859_355213_203322",
+  "source_index": 736,
+  "question": "What county shares a border with the other county, that contains the city, where the singer of Hungry Eyes in the movie Dirty Dancing, was born?",
+  "answers": [
+   "Cabarrus County"
+  ],
+  "gold_passage_ids": [
+   "msq-02378",
+   "msq-02382",
+   "msq-02384",
+   "msq-02387"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop1__742464_15840_36014",
+  "source_index": 738,
+  "question": "What was Nintendo's limit on games per developer per year on the platform of Robodemons?",
+  "answers": [
+   "five"
+  ],
+  "gold_passage_ids": [
+   "msq-02400",
+   "msq-02401",
+   "msq-02412"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__475070_532404",
+  "source_index": 739,
+  "question": "Where was the spouse of Frances Tupper born?",
+  "answers": [
+   "Amherst"
+  ],
+  "gold_passage_ids": [
+   "msq-02416",
+   "msq-02423"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__860115_798482_131926_90707",
+  "source_index": 746,
+  "question": "Where does the body of water by the city that shares a border with Elizabeth Berg's birthplace and Ohio River meet?",
+  "answers": [
+   "at the city of Cairo, Illinois"
+  ],
+  "gold_passage_ids": [
+   "msq-02430",
+   "msq-02357",
+   "msq-00025",
+   "msq-02437"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__17854_17873",
+  "source_index": 747,
+  "question": "What happened to Buckingham Palace after the first monarch to reside there left?",
+  "answers": [
+   "palace was seldom used, even neglected",
+   "palace",
+   "Palace"
+  ],
+  "gold_passage_ids": [
+   "msq-02441",
+   "msq-02443"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__569582_304416",
+  "source_index": 754,
+  "question": "What record label is the performer of Almost Made Ya signed to?",
+  "answers": [
+   "Derrty Entertainment"
+  ],
+  "gold_passage_ids": [
+   "msq-02461",
+   "msq-02462"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop2__132957_295815_40768",
+  "source_index": 758,
+  "question": "When did the maker of the Acura Legend, the manufacturer of Toyopet Master, and Nissan open US assembly plants?",
+  "answers": [
+   "1981"
+  ],
+  "gold_passage_ids": [
+   "msq-00339",
+   "msq-00350",
+   "msq-02467"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "4hop1__606685_508773_85832_745702",
+  "source_index": 759,
+  "question": "Whose father was a navigator who explored the east coast of the continental region where Sergio Villanueva would later be born?",
+  "answers": [
+   "Sebastian Cabot"
+  ],
+  "gold_passage_ids": [
+   "msq-00495",
+   "msq-00511",
+   "msq-02469",
+   "msq-00504"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__82713_84616",
+  "source_index": 762,
+  "question": "What did the actress in My Fair Lady win a Tony for?",
+  "answers": [
+   "for Best Performance by a Leading Actress in a Play in Ondine",
+   "leading role",
+   "star",
+   "leading actress",
+   "lead"
+  ],
+  "gold_passage_ids": [
+   "msq-02472",
+   "msq-02202"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__731584_700117",
+  "source_index": 764,
+  "question": "In which county is the city to which KKVU is licensed to broadcast?",
+  "answers": [
+   "Berrien County"
+  ],
+  "gold_passage_ids": [
+   "msq-02489",
+   "msq-02495"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__78766_461854",
+  "source_index": 768,
+  "question": "Who is the spouse of the actor who played Scarlet in Gone with the wind?",
+  "answers": [
+   "Laurence Olivier"
+  ],
+  "gold_passage_ids": [
+   "msq-02520",
+   "msq-02477"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__587048_621800",
+  "source_index": 773,
+  "question": "What administrative territorial entity does Heinrich Gross's birth place located?",
+  "answers": [
+   "Senica District"
+  ],
+  "gold_passage_ids": [
+   "msq-02526",
+   "msq-02533"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__401710_456439",
+  "source_index": 777,
+  "question": "Who is the spouse of the producer of Dolores Claiborne?",
+  "answers": [
+   "Helen Mirren"
+  ],
+  "gold_passage_ids": [
+   "msq-02542",
+   "msq-02544"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__20256_74481",
+  "source_index": 781,
+  "question": "The Freddie Mercury film's producer played who in Godfather 2?",
+  "answers": [
+   "Vito Corleone",
+   "Vito Andolini",
+   "Vito Andolini Corleone"
+  ],
+  "gold_passage_ids": [
+   "msq-02558",
+   "msq-02573"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__557743_92763",
+  "source_index": 786,
+  "question": "What is the enrollment at Henry Latimer's alma mater?",
+  "answers": [
+   "16,801"
+  ],
+  "gold_passage_ids": [
+   "msq-02583",
+   "msq-01051"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop2__92991_28727_76291",
+  "source_index": 787,
+  "question": "When did the political party Alaska generally supports take control of the determiner of rules of the US House and US Senate?",
+  "answers": [
+   "January 2015"
+  ],
+  "gold_passage_ids": [
+   "msq-02599",
+   "msq-00182",
+   "msq-02610"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "2hop__9285_42311",
+  "source_index": 791,
+  "question": "What's the largest med school in what was the nobilities commonwealth?",
+  "answers": [
+   "Medical University of Warsaw"
+  ],
+  "gold_passage_ids": [
+   "msq-01691",
+   "msq-02628"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__81379_84616",
+  "source_index": 794,
+  "question": "For what did the singer of the original version of Moon River win a Tony award?",
+  "answers": [
+   "for Best Performance by a Leading Actress in a Play in Ondine",
+   "leading role",
+   "star",
+   "leading actress",
+   "lead"
+  ],
+  "gold_passage_ids": [
+   "msq-02202",
+   "msq-02636"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__517145_367341",
+  "source_index": 811,
+  "question": "Who is the child of the cast member of Green Ice?",
+  "answers": [
+   "Tatum O'Neal"
+  ],
+  "gold_passage_ids": [
+   "msq-02648",
+   "msq-02650"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__776637_87295",
+  "source_index": 824,
+  "question": "Who does the cast member from Julie play in Princess Diaries?",
+  "answers": [
+   "Queen dowager Clarisse Renaldi"
+  ],
+  "gold_passage_ids": [
+   "msq-02680",
+   "msq-02681"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__131820_59747_43101",
+  "source_index": 825,
+  "question": "The Real Housewives series from the largest city of the state where WEKL transmits started when?",
+  "answers": [
+   "October 7, 2008"
+  ],
+  "gold_passage_ids": [
+   "msq-02689",
+   "msq-02690",
+   "msq-02694"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop1__696484_49925_13759_736921",
+  "source_index": 826,
+  "question": "Where is the district that the person who wanted to reform and address Bernhard Lichtenberg's religion preached a sermon on Marian devotion before his death located?",
+  "answers": [
+   "Saxony-Anhalt"
+  ],
+  "gold_passage_ids": [
+   "msq-02704",
+   "msq-02705",
+   "msq-02706",
+   "msq-02710"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop1__857_846_7890",
+  "source_index": 828,
+  "question": "How many places of higher learning are in the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+  "answers": [
+   "75"
+  ],
+  "gold_passage_ids": [
+   "msq-00277",
+   "msq-02723",
+   "msq-00285"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__61714_42553",
+  "source_index": 830,
+  "question": "In The Office, Pam get's together with her husband in which episode?",
+  "answers": [
+   "the season finale, ``The Job, ''"
+  ],
+  "gold_passage_ids": [
+   "msq-02740",
+   "msq-02741"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__39871_314549_131976_44892",
+  "source_index": 841,
+  "question": "A line with Williamsburg, Main Street and another station are in a state that's next to an ocean. When did that ocean start to open up?",
+  "answers": [
+   "around 140 million years ago"
+  ],
+  "gold_passage_ids": [
+   "msq-02001",
+   "msq-01998",
+   "msq-02750",
+   "msq-02009"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop1__140514_2053_5289",
+  "source_index": 849,
+  "question": "What UK label was bought by the company which, along with ABC and the network which hosts Hero High, is the other major broadcaster based in NY?",
+  "answers": [
+   "Oriole Records.",
+   "Oriole Records"
+  ],
+  "gold_passage_ids": [
+   "msq-02761",
+   "msq-02768",
+   "msq-01081"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop2__230_89048_66294",
+  "source_index": 854,
+  "question": "Who played the singer of is She Really Going Out With Him in the movie based on the artist whose concert was the first Beyonce attended?",
+  "answers": [
+   "Lawrence Hilton - Jacobs"
+  ],
+  "gold_passage_ids": [
+   "msq-02771",
+   "msq-02782",
+   "msq-02787"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "3hop2__781093_223623_162182",
+  "source_index": 863,
+  "question": "In what region of the country where Lam Thao is located is John Phan's birthplace?",
+  "answers": [
+   "South Central Coast"
+  ],
+  "gold_passage_ids": [
+   "msq-02790",
+   "msq-01818",
+   "msq-01820"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "3hop2__90098_156850_10557",
+  "source_index": 867,
+  "question": "What was the form of the language that the last name Sylvester comes from, used in the era of Fastrada's spouse, later known as?",
+  "answers": [
+   "Medieval Latin"
+  ],
+  "gold_passage_ids": [
+   "msq-01917",
+   "msq-02807",
+   "msq-01903"
+  ],
+  "type": "3hop2"
+ },
+ {
+  "id": "3hop1__604991_339990_15538",
+  "source_index": 875,
+  "question": "When did the state that Frozen Run is located in reinstate the death penalty?",
+  "answers": [
+   "1984"
+  ],
+  "gold_passage_ids": [
+   "msq-02275",
+   "msq-02810",
+   "msq-01948"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop1__93601_46196_497223_15840",
+  "source_index": 881,
+  "question": "What is the abbreviated name of the exclusive platform of the video game named for the league with a halftime event just before the publishers clearing house sweepstakes drawing.",
+  "answers": [
+   "NES",
+   "Family Computer",
+   "Famicom",
+   "Nintendo Entertainment System"
+  ],
+  "gold_passage_ids": [
+   "msq-02816",
+   "msq-02819",
+   "msq-02401",
+   "msq-02825"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__799936_20273",
+  "source_index": 882,
+  "question": "What year did the author of The First Blast of the Trumpet Against the Monstruous Regiment of Women die?",
+  "answers": [
+   "1572"
+  ],
+  "gold_passage_ids": [
+   "msq-02836",
+   "msq-02847"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__455158_247871",
+  "source_index": 887,
+  "question": "What county is the NRHEG High School located in?",
+  "answers": [
+   "Waseca County",
+   "Waseca County, Minnesota"
+  ],
+  "gold_passage_ids": [
+   "msq-02850",
+   "msq-02851"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__32254_84601",
+  "source_index": 890,
+  "question": "When did the spacecraft that detected storms on Neptune leave our solar system?",
+  "answers": [
+   "August 30, 2007"
+  ],
+  "gold_passage_ids": [
+   "msq-02860",
+   "msq-02862"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__263728_705527",
+  "source_index": 899,
+  "question": "Who is the father of the father of Anwer Ali?",
+  "answers": [
+   "Ahmad Shah Bahadur"
+  ],
+  "gold_passage_ids": [
+   "msq-02872",
+   "msq-02887"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__801799_547811_80702",
+  "source_index": 906,
+  "question": "What is the name of the famous bridge in the place of birth of the composer of La fida ninfa?",
+  "answers": [
+   "Rialto Bridge",
+   "Ponte di Rialto"
+  ],
+  "gold_passage_ids": [
+   "msq-00208",
+   "msq-00809",
+   "msq-00209"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__646573_83769",
+  "source_index": 907,
+  "question": "Who did the creator of Push, Nevada play in Dazed and Confused?",
+  "answers": [
+   "Fred O'Bannion"
+  ],
+  "gold_passage_ids": [
+   "msq-02897",
+   "msq-02901"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__88342_49853_128008_89859",
+  "source_index": 908,
+  "question": "When does the regular season of the league where the team with the most titles from the series after which the MLB MVP award is given out plays?",
+  "answers": [
+   "March 29, 2018"
+  ],
+  "gold_passage_ids": [
+   "msq-00369",
+   "msq-01100",
+   "msq-00359",
+   "msq-02923"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "3hop1__139787_88110_77129",
+  "source_index": 913,
+  "question": "What was the first OS to support Hyper-V from the company the letters MS stands for in the network that broadcasts Buchanan & Press?",
+  "answers": [
+   "Windows 8"
+  ],
+  "gold_passage_ids": [
+   "msq-02926",
+   "msq-02927",
+   "msq-02939"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop1__163763_49925_13759_736921",
+  "source_index": 925,
+  "question": "Where is the district that the person who wanted to reform and address Jesus Varela's religion preached a sermon on Marian devotion before his death located?",
+  "answers": [
+   "Saxony-Anhalt"
+  ],
+  "gold_passage_ids": [
+   "msq-02704",
+   "msq-02706",
+   "msq-02705",
+   "msq-02953"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__744055_408817",
+  "source_index": 930,
+  "question": "Who is the lead singer of the band performing Bang Bang Rock & Roll?",
+  "answers": [
+   "Eddie Argos"
+  ],
+  "gold_passage_ids": [
+   "msq-02956",
+   "msq-02961"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__166824_185403",
+  "source_index": 931,
+  "question": "What league does the team that plays in Stadio Ciro Vigorito play for?",
+  "answers": [
+   "Lega Pro Prima Divisione"
+  ],
+  "gold_passage_ids": [
+   "msq-02983",
+   "msq-02985"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__135963_486257",
+  "source_index": 936,
+  "question": "The scientist that the GHZ experiment is named for is in what field of work?",
+  "answers": [
+   "physic",
+   "physics",
+   "Physics",
+   "Physic"
+  ],
+  "gold_passage_ids": [
+   "msq-02995",
+   "msq-03000"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__813461_31270",
+  "source_index": 947,
+  "question": "How many miles are there between Nashville and the place in Tennessee where Mark Day was born?",
+  "answers": [
+   "45"
+  ],
+  "gold_passage_ids": [
+   "msq-03012",
+   "msq-03027"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__106239_650651_7262",
+  "source_index": 954,
+  "question": "Who was a prominent figure at the radio division of the broadcast company that created the version of The Biggest Loser set in the country where Kelupis originated?",
+  "answers": [
+   "Walter Sabo"
+  ],
+  "gold_passage_ids": [
+   "msq-03042",
+   "msq-03043",
+   "msq-03049"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "3hop1__617062_127905_46894",
+  "source_index": 955,
+  "question": "Who has the lowest batting average in the league that Jim Wilson's team plays for?",
+  "answers": [
+   "Bill Bergen"
+  ],
+  "gold_passage_ids": [
+   "msq-00367",
+   "msq-00887",
+   "msq-00891"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "4hop2__160585_39078_8987_8974",
+  "source_index": 956,
+  "question": "Hana Mandlikova was born in Country A that invaded Country B because the military branch that helped Old West's local police was unprepared. Country B was the only communist country to have an embassy where?",
+  "answers": [
+   "Alfredo Stroessner's Paraguay",
+   "Alfredo Stroessner"
+  ],
+  "gold_passage_ids": [
+   "msq-01404",
+   "msq-01413",
+   "msq-03070",
+   "msq-01411"
+  ],
+  "type": "4hop2"
+ },
+ {
+  "id": "2hop__471509_136043",
+  "source_index": 958,
+  "question": "The Nicole and Natalie album's band is named after who?",
+  "answers": [
+   "Natalie Albino",
+   "Nina Sky"
+  ],
+  "gold_passage_ids": [
+   "msq-03080",
+   "msq-03094"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__13731_801817",
+  "source_index": 963,
+  "question": "Where was Mary's betrothed born?",
+  "answers": [
+   "Nazareth"
+  ],
+  "gold_passage_ids": [
+   "msq-03098",
+   "msq-03104"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__827940_277334",
+  "source_index": 964,
+  "question": "Which child of the author of One More Time helped adapt it into a play?",
+  "answers": [
+   "Carrie Hamilton"
+  ],
+  "gold_passage_ids": [
+   "msq-03116",
+   "msq-03122"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__474885_22402",
+  "source_index": 970,
+  "question": "How many students attend the school that granted Francis Travis a Ph.D.?",
+  "answers": [
+   "nearly 25,000",
+   "University of Zurich"
+  ],
+  "gold_passage_ids": [
+   "msq-03143",
+   "msq-03145"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop1__46196_497223_15840_36014",
+  "source_index": 974,
+  "question": "What was Nintendo's limit on games per developer per year for the platform supporting the video game named after the sports organisation in charge of the Super Bowl halftime show?",
+  "answers": [
+   "five"
+  ],
+  "gold_passage_ids": [
+   "msq-02400",
+   "msq-02825",
+   "msq-02819",
+   "msq-02401"
+  ],
+  "type": "4hop1"
+ },
+ {
+  "id": "2hop__157376_643670",
+  "source_index": 978,
+  "question": "Of which watercourse is the river the Willemsbrug crosses over the mouth?",
+  "answers": [
+   "Het Scheur"
+  ],
+  "gold_passage_ids": [
+   "msq-03160",
+   "msq-03163"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__536283_67465",
+  "source_index": 982,
+  "question": "When did the performer of Watching Movies release Best Day Ever?",
+  "answers": [
+   "March 11, 2011"
+  ],
+  "gold_passage_ids": [
+   "msq-03183",
+   "msq-03192"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "3hop1__462125_538202_84283",
+  "source_index": 983,
+  "question": "Who is the owner of the record label that the performer of Days of Our Lives is on?",
+  "answers": [
+   "Warner Music Group",
+   "Warner Music"
+  ],
+  "gold_passage_ids": [
+   "msq-02130",
+   "msq-02140",
+   "msq-03201"
+  ],
+  "type": "3hop1"
+ },
+ {
+  "id": "2hop__273020_57594",
+  "source_index": 986,
+  "question": "What gun was used by Pollack's director in Westworld?",
+  "answers": [
+   "LeMat revolver",
+   "LeMat Revolver"
+  ],
+  "gold_passage_ids": [
+   "msq-03212",
+   "msq-03226"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__66708_573255",
+  "source_index": 990,
+  "question": "Who was the spouse of the person the Bible says was the first king of Israel?",
+  "answers": [
+   "Ahinoam"
+  ],
+  "gold_passage_ids": [
+   "msq-03233",
+   "msq-03243"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "2hop__95687_577502",
+  "source_index": 992,
+  "question": "Who is the spouse of the leading actor in the film The 6th Day?",
+  "answers": [
+   "Maria Shriver"
+  ],
+  "gold_passage_ids": [
+   "msq-03255",
+   "msq-03258"
+  ],
+  "type": "2hop"
+ },
+ {
+  "id": "4hop3__316459_41402_146281_13584",
+  "source_index": 994,
+  "question": "A country gained control of Florida after the war in which Charles Edmund Nugent saw action. Besides their locations in that country, what other differences are there between Real Madrid and the football team from the city where Aleran died?",
+  "answers": [
+   "two cities"
+  ],
+  "gold_passage_ids": [
+   "msq-03270",
+   "msq-02277",
+   "msq-02294",
+   "msq-02292"
+  ],
+  "type": "4hop3"
+ },
+ {
+  "id": "2hop__159816_37168",
+  "source_index": 998,
+  "question": "According to QS World University Rankings where does the university where Hawass graduated rank?",
+  "answers": [
+   "551-600"
+  ],
+  "gold_passage_ids": [
+   "msq-03279",
+   "msq-03291"
+  ],
+  "type": "2hop"
+ }
+]

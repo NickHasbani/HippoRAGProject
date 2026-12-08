@@ -1,0 +1,13 @@
+{
+ "openie_file": "openie_2wikimultihopqa_s10_results_ner_llama3.1_8b_99.json",
+ "passages": 99,
+ "passages_with_no_entities": 1,
+ "passages_with_no_triples": 0,
+ "triples_total": 723,
+ "triples_not_length_3": 54,
+ "mean_triples_per_passage": 7.303,
+ "mean_entities_per_passage": 5.909,
+ "llm": {
+  "fallback_empty": 0
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "run_name": "sample10",
+ "datasets": [
+  "musique",
+  "2wikimultihopqa"
+ ],
+ "limit": 10,
+ "llm": "llama3.1:8b",
+ "ollama_host": "http://localhost:11434",
+ "context_window": 4096,
+ "unload_every": 10,
+ "retriever": "facebook/contriever",
+ "syn_threshold": 0.8,
+ "stage": "index",
+ "legacy_commit": "b144c46",
+ "legacy_patch": "patches/legacy_ollama_openai.patch",
+ "llm_client": "hippo_ext/ollama_json_chat.py (JSON mode, temperature 0, max 2 retries at temperature 0.5 with seeds 1-2)",
+ "num_processes": 1,
+ "extraction_type": "ner",
+ "cosine_sim_edges": true
+}

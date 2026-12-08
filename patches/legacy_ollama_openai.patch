@@ -1,0 +1,40 @@
+diff --git a/src/RetrievalModule.py b/src/RetrievalModule.py
+index 6cefd13..f0db9be 100644
+--- a/src/RetrievalModule.py
++++ b/src/RetrievalModule.py
+@@ -292,17 +292,9 @@ class RetrievalModule:
+             print('Running Index Part {}'.format(num))
+             index = faiss.IndexFlat(dim, faiss.METRIC_INNER_PRODUCT)  # build the index
+ 
+-            if faiss.get_num_gpus() > 1:
+-                gpu_resources = []
+-
+-                for i in range(faiss.get_num_gpus()):
+-                    res = faiss.StandardGpuResources()
+-                    gpu_resources.append(res)
+-
+-                gpu_index = faiss.index_cpu_to_gpu_multiple_py(gpu_resources, index)
+-            else:
+-                gpu_resources = faiss.StandardGpuResources()
+-                gpu_index = faiss.index_cpu_to_gpu(gpu_resources, 0, index)
++            # faiss-gpu 1.7.2 returns all-zero scores on the RTX 4060; search on CPU instead
++            gpu_resources = None
++            gpu_index = index
+ 
+             print()
+             gpu_index.add(index_chunk)
+diff --git a/src/langchain_util.py b/src/langchain_util.py
+index 4a085b9..d4d2cce 100644
+--- a/src/langchain_util.py
++++ b/src/langchain_util.py
+@@ -36,6 +36,10 @@ def init_langchain_model(llm: str, model_name: str, temperature: float = 0.0, ma
+         # https://python.langchain.com/v0.1/docs/integrations/chat/ollama/
+         from langchain_community.chat_models import ChatOllama
+         return ChatOllama(model=model_name)  # e.g., 'llama3'
++    elif llm == 'ollama_openai':
++        # OpenAI JSON-mode path served by local Ollama (hippo_ext/ollama_json_chat.py)
++        from ollama_json_chat import OllamaJSONChat
++        return OllamaJSONChat(model=model_name, api_key='ollama', temperature=temperature)
+     elif llm == 'llama.cpp':
+         # https://python.langchain.com/v0.2/docs/integrations/chat/llamacpp/
+         from langchain_community.chat_models import ChatLlamaCpp

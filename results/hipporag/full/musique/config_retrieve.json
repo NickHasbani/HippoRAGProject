@@ -1,0 +1,18 @@
+{
+ "run_name": "full",
+ "datasets": [
+  "musique"
+ ],
+ "limit": 0,
+ "top_k": 10,
+ "retriever": "facebook/contriever",
+ "syn_threshold": 0.8,
+ "damping": 0.5,
+ "llm": "llama3.1:8b",
+ "stage": "retrieve",
+ "doc_ensemble": false,
+ "dpr_only": false,
+ "node_specificity": true,
+ "graph_alg": "ppr",
+ "entry_point": "HippoRAG.rank_docs"
+}

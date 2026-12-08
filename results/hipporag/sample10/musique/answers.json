@@ -1,0 +1,258 @@
+[
+ {
+  "id": "2hop__170823_120171",
+  "question": "What year did the publisher of Labyrinth end?",
+  "gold": [
+   "1986"
+  ],
+  "prediction": "1986.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "msq-00007",
+   "msq-00002",
+   "msq-00030",
+   "msq-00061",
+   "msq-00012"
+  ],
+  "response": "The publisher of Labyrinth is Acornsoft. According to the Wikipedia article on Acornsoft, the company ceased to operate as a separate company in January 1986.\nAnswer: 1986.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1252,
+  "completion_tokens": 42,
+  "latency_s": 1.7124,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "4hop1__94201_642284_131926_89261",
+  "question": "Where does the body of water by the city where the Southeast Library designer died empty into the Gulf of Mexico?",
+  "gold": [
+   "the Mississippi River Delta",
+   "Mississippi River Delta"
+  ],
+  "prediction": "The Mississippi River.",
+  "em": 0,
+  "f1": 0.8,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "msq-00034",
+   "msq-00026",
+   "msq-00023",
+   "msq-00020",
+   "msq-00039"
+  ],
+  "response": "The Southeast Library designer is Ralph Rapson, and he designed the Riverside Plaza in Minneapolis, Minnesota. The city where Ralph Rapson died is Minneapolis, Minnesota. The Mississippi River flows through Minneapolis and empties into the Gulf of Mexico.\n\nAnswer: The Mississippi River.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1452,
+  "completion_tokens": 54,
+  "latency_s": 1.5171,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "4hop3__754156_88460_30152_20999",
+  "question": "How were the people from whom new coins were a proclamation of independence by the Somali Muslim Ajuran Empire expelled from the country between Thailand and A Lim's country?",
+  "gold": [
+   "The dynasty regrouped and defeated the Portuguese"
+  ],
+  "prediction": "Portugal.",
+  "em": 0,
+  "f1": 0.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "msq-00043",
+   "msq-00057",
+   "msq-00055",
+   "msq-00040",
+   "msq-00042"
+  ],
+  "response": "The people from whom new coins were a proclamation of independence by the Somali Muslim Ajuran Empire were the Portuguese. The Portuguese were expelled from the country between Thailand and A Lim's country (Laos) by the Christian Reconquista of the peninsula, which occurred in the country of Portugal.\n\nAnswer: Portugal.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1396,
+  "completion_tokens": 63,
+  "latency_s": 1.8988,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "2hop__693444_220151",
+  "question": "Who is the spouse of Young Man Luther's author?",
+  "gold": [
+   "Joan Erikson"
+  ],
+  "prediction": "The author of \"Young Man Luther\" is Erik Erikson. Erik Erikson was married to Joan Erikson. However, the question asks for the spouse of the author of \"Young Man Luther\", which is Erik Erikson. Erik Erikson's spouse is Joan Erikson, but the question does not mention her. The spouse of Erik Erikson is not mentioned in the provided text.\n\nHowever, the text does mention Martin Luther's wife, Katharina von Bora, but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson, but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's work on \"Young Man Luther\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever,",
+  "em": 0,
+  "f1": 0.0063,
+  "parsed_ok": false,
+  "top_k_ids": [
+   "msq-00072",
+   "msq-00183",
+   "msq-00067",
+   "msq-00075",
+   "msq-00079"
+  ],
+  "response": "The author of \"Young Man Luther\" is Erik Erikson. Erik Erikson was married to Joan Erikson. However, the question asks for the spouse of the author of \"Young Man Luther\", which is Erik Erikson. Erik Erikson's spouse is Joan Erikson, but the question does not mention her. The spouse of Erik Erikson is not mentioned in the provided text.\n\nHowever, the text does mention Martin Luther's wife, Katharina von Bora, but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson, but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's work on \"Young Man Luther\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever, the text does mention Erik Erikson's work on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nThe text does mention Erik Erikson's collaboration with Joan Erikson on \"Erikson's stages of psychosocial development\", but it does not mention Erik Erikson's spouse.\n\nHowever,",
+  "finish_reason": "length",
+  "prompt_tokens": 1323,
+  "completion_tokens": 1024,
+  "latency_s": 24.1057,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "2hop__347686_127399",
+  "question": "In what year was the group who performed Attics To Eden formed?",
+  "gold": [
+   "2005"
+  ],
+  "prediction": "2005.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "msq-00083",
+   "msq-00094",
+   "msq-00106",
+   "msq-00127",
+   "msq-00014"
+  ],
+  "response": "To answer this question, we need to find the information about the band Madina Lake, which is mentioned in the provided text. According to the Wikipedia article about Madina Lake, the band was formed in 2005.\n\nAnswer: 2005.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1360,
+  "completion_tokens": 52,
+  "latency_s": 1.6526,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "4hop3__524186_219173_638950_72134",
+  "question": "When did the city where Greenwood Laboratory School is located become capitol of the state where the screenwriter of The Poor Boob was born?",
+  "gold": [
+   "1839"
+  ],
+  "prediction": "To answer this question, we need to identify the city where Greenwood Laboratory School is located, and the state where the screenwriter of The Poor Boob was born.\n\nThe city where Greenwood Laboratory School is located is Springfield, Missouri.\n\nThe screenwriter of The Poor Boob is Margaret Mayo, and according to the Wikipedia article on Margaret Mayo, she was born in Missouri.\n\nHowever, we need to find out when Springfield, Missouri became the capital of the state where Margaret Mayo was born. \n\nThe state where Margaret Mayo was born is Missouri, and Springfield has been the third-largest city in Missouri since the early 20th century. However, the capital of Missouri is Jefferson City, not Springfield.\n\nBut, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo, which does not provide this information. However, we can look at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and",
+  "em": 0,
+  "f1": 0.0,
+  "parsed_ok": false,
+  "top_k_ids": [
+   "msq-00114",
+   "msq-00110",
+   "msq-00113",
+   "msq-00123",
+   "msq-00186"
+  ],
+  "response": "To answer this question, we need to identify the city where Greenwood Laboratory School is located, and the state where the screenwriter of The Poor Boob was born.\n\nThe city where Greenwood Laboratory School is located is Springfield, Missouri.\n\nThe screenwriter of The Poor Boob is Margaret Mayo, and according to the Wikipedia article on Margaret Mayo, she was born in Missouri.\n\nHowever, we need to find out when Springfield, Missouri became the capital of the state where Margaret Mayo was born. \n\nThe state where Margaret Mayo was born is Missouri, and Springfield has been the third-largest city in Missouri since the early 20th century. However, the capital of Missouri is Jefferson City, not Springfield.\n\nBut, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo, which does not provide this information. However, we can look at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and find out when Springfield became the capitol of Missouri.\n\nHowever, according to the Wikipedia article on Margaret Mayo's birthplace, Missouri, the capital of Missouri is Jefferson City, not Springfield. But, we can find out when Springfield became a major city in Missouri.\n\nAccording to the Wikipedia article on Springfield, Missouri, it has been a major city in Missouri since the early 20th century. However, we can find out when Springfield became the capitol of the state where Margaret Mayo was born, by looking at the Wikipedia article on Margaret Mayo's birthplace, which is Missouri, and",
+  "finish_reason": "length",
+  "prompt_tokens": 1256,
+  "completion_tokens": 1024,
+  "latency_s": 23.5797,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "3hop1__639955_834494_34099",
+  "question": "How long are the council terms of the city that shares a county with Helvetia?",
+  "gold": [
+   "four-year"
+  ],
+  "prediction": "4 years.",
+  "em": 0,
+  "f1": 0.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "msq-00125",
+   "msq-00091",
+   "msq-00154",
+   "msq-00123",
+   "msq-00133"
+  ],
+  "response": "The city that shares a county with Helvetia is Tucson, Arizona. According to the Wikipedia article \"Tucson, Arizona\", the council members and the mayor serve four-year terms.\n\nAnswer: 4 years.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1227,
+  "completion_tokens": 44,
+  "latency_s": 1.3764,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "2hop__78401_158262",
+  "question": "When did the person chosen to be president of the confederacy end his fight in the Mexican-American war?",
+  "gold": [
+   "1848"
+  ],
+  "prediction": "1848.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "msq-00151",
+   "msq-00135",
+   "msq-00141",
+   "msq-00136",
+   "msq-00138"
+  ],
+  "response": "The person chosen to be president of the confederacy, Jefferson Davis, was a colonel of a volunteer regiment during the Mexican-American War. The war ended in 1848.\n\nAnswer: 1848.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1545,
+  "completion_tokens": 44,
+  "latency_s": 1.3689,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "3hop1__105837_160713_77246",
+  "question": "what is meaning of the word that is a majority religion of the area that became India when the country origin of Mizraab was created in Arabic dictionary?",
+  "gold": [
+   "the country of India",
+   "IND",
+   "IN",
+   "India",
+   "in",
+   "Republic of India"
+  ],
+  "prediction": "Hinduism.",
+  "em": 0,
+  "f1": 0.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "msq-00155",
+   "msq-00054",
+   "msq-00051",
+   "msq-00156",
+   "msq-00165"
+  ],
+  "response": "The majority religion of the area that became India when the country of origin of Mizraab was created is Hinduism. In Arabic, the word for Hinduism is \"الحندو\" (al-hindu), but the word for Hindu is \"هندوس\" (hindus). However, the word that is a majority religion of the area that became India is \"هندوسية\" (hinduwiya) or more accurately \"الهندوسية\" (al-hinduwiya) which means Hinduism.\n\nAnswer: Hinduism.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1710,
+  "completion_tokens": 115,
+  "latency_s": 3.2332,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "3hop2__87184_90327_76291",
+  "question": "When did the majority party in the House of Representatives gain control of the body which approves members of the Cabinet?",
+  "gold": [
+   "January 2015"
+  ],
+  "prediction": "2014.",
+  "em": 0,
+  "f1": 0.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "msq-00184",
+   "msq-00180",
+   "msq-00185",
+   "msq-00106",
+   "msq-00118"
+  ],
+  "response": "To answer this question, we need to analyze the information provided in the Wikipedia articles about the United States Congress and the 114th United States Congress.\n\nThe question asks when the majority party in the House of Representatives gained control of the body that approves members of the Cabinet. This implies that we are looking for the point in time when the party in control of the House of Representatives also gained control of the Senate, allowing them to appoint members of the Cabinet.\n\nAccording to the article about the 114th United States Congress, the 2014 elections gave the Republicans control of the Senate (and control of both houses of Congress) for the first time since the 109th Congress.\n\nHowever, the article about the Estonia government states that the Prime Minister has the right to appoint a maximum of three ministers, and the cabinet carries out the country's domestic and foreign policy, shaped by parliament. This implies that the approval of Cabinet members is a parliamentary process, rather than a process controlled by the House of Representatives.\n\nGiven this information, it appears that the question is actually asking about the point in time when the Republicans gained control of the Senate, which would allow them to appoint members of the Cabinet. According to the article about the 114th United States Congress, this occurred in 2014.\n\nAnswer: 2014.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1665,
+  "completion_tokens": 265,
+  "latency_s": 6.7007,
+  "possibly_truncated": false,
+  "from_cache": false
+ }
+]

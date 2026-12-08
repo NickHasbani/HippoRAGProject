@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venvs/
+
+# large or generated
+data/raw/
+external/
+indexes/
+cache/
+*.faiss
+*.npy
+*.pt
+*.bin
+
+# logs
+logs/

@@ -1,0 +1,100 @@
+{
+ "corpus_name": "musique_s10",
+ "n_passages": 194,
+ "steps": {
+  "openie": {
+   "wall_s": 1417.73,
+   "exit_code": 0,
+   "gpu_idle_mib": 7044,
+   "gpu_peak_mib": 7072,
+   "gpu_peak_minus_idle_mib": 28
+  },
+  "qner": {
+   "wall_s": 7.635,
+   "exit_code": 0,
+   "gpu_idle_mib": 7036,
+   "gpu_peak_mib": 7036,
+   "gpu_peak_minus_idle_mib": 0
+  },
+  "graph1": {
+   "wall_s": 1.804,
+   "exit_code": 0,
+   "gpu_idle_mib": 7036,
+   "gpu_peak_mib": 7036,
+   "gpu_peak_minus_idle_mib": 0
+  },
+  "knn_query_to_kb": {
+   "wall_s": 659.616,
+   "exit_code": 0,
+   "gpu_idle_mib": 1877,
+   "gpu_peak_mib": 3944,
+   "gpu_peak_minus_idle_mib": 2066
+  },
+  "knn_kb_to_kb": {
+   "wall_s": 7.635,
+   "exit_code": 0,
+   "gpu_idle_mib": 1877,
+   "gpu_peak_mib": 3072,
+   "gpu_peak_minus_idle_mib": 1195
+  },
+  "knn_rel_kb_to_kb": {
+   "wall_s": 8.625,
+   "exit_code": 0,
+   "gpu_idle_mib": 1877,
+   "gpu_peak_mib": 4394,
+   "gpu_peak_minus_idle_mib": 2517
+  },
+  "graph2": {
+   "wall_s": 2.204,
+   "exit_code": 0,
+   "gpu_idle_mib": 1876,
+   "gpu_peak_mib": 1876,
+   "gpu_peak_minus_idle_mib": 0
+  }
+ },
+ "llm_calls_this_run": {
+  "reloads": {
+   "count": 38,
+   "total_s": 109.39
+  },
+  "fallback_empty": 0,
+  "ner_passage": {
+   "calls": 195,
+   "first_attempts": 194,
+   "retries": 1,
+   "invalid": 1,
+   "first_attempt_invalid": 1,
+   "prompt_tokens": 56844,
+   "completion_tokens": 10226,
+   "latency_s": 255.656,
+   "fills_context": 0,
+   "hit_max_tokens": 0
+  },
+  "openie": {
+   "calls": 195,
+   "first_attempts": 194,
+   "retries": 1,
+   "invalid": 1,
+   "first_attempt_invalid": 1,
+   "prompt_tokens": 121575,
+   "completion_tokens": 44848,
+   "latency_s": 1042.895,
+   "fills_context": 1,
+   "hit_max_tokens": 1
+  },
+  "ner_query": {
+   "calls": 10,
+   "first_attempts": 10,
+   "retries": 0,
+   "invalid": 0,
+   "first_attempt_invalid": 0,
+   "prompt_tokens": 1080,
+   "completion_tokens": 160,
+   "latency_s": 4.083,
+   "fills_context": 0,
+   "hit_max_tokens": 0
+  }
+ },
+ "note": "LLM numbers count only calls made in this run (cached answers cost nothing now). qner = query NER: legacy runs it during indexing, but it is a per-query cost and is reported as such. Model reloads are inside the openie/qner wall times and listed under llm_calls_this_run.reloads.",
+ "index_disk_bytes": 63060885
+}

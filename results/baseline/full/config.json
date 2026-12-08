@@ -1,0 +1,39 @@
+{
+ "run_name": "full",
+ "datasets": [
+  "musique",
+  "2wikimultihopqa"
+ ],
+ "limit": 0,
+ "dense_model": "facebook/contriever",
+ "reranker": "BAAI/bge-reranker-v2-m3",
+ "llm": "llama3.1:8b",
+ "ollama_host": "http://localhost:11434",
+ "context_window": 4096,
+ "fusion_depth": 100,
+ "rrf_k": 60,
+ "rerank_depth": 50,
+ "reranker_fp16": 1,
+ "top_k": 5,
+ "num_demo": 1,
+ "max_tokens": 1024,
+ "seed": 0,
+ "unload_every": 10,
+ "temperature": 0.0,
+ "answer_parsing": "text after first 'Answer:' (legacy rule)",
+ "qa_prompt": "HippoRAG legacy qa_reader.py CoT prompt + gold_with_3_distractors demos",
+ "bm25": {
+  "library": "bm25s",
+  "k1": 1.5,
+  "b": 0.75,
+  "stopwords": "en"
+ },
+ "llm_digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+ "versions": {
+  "python": "3.12.3",
+  "torch": "2.15.0+cu132",
+  "transformers": "5.23.0"
+ },
+ "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+ "dense_model_revision": null
+}

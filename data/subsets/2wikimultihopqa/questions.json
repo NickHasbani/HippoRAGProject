@@ -1,0 +1,2690 @@
+[
+ {
+  "id": "462bb642099211ebbdb0ac1f6bf848b6",
+  "source_index": 3,
+  "question": "Are Marufabad and Nasamkhrali both located in the same country?",
+  "answers": [
+   "no"
+  ],
+  "gold_passage_ids": [
+   "2wk-00001",
+   "2wk-00009"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "7f7046d308f711ebbdaaac1f6bf848b6",
+  "source_index": 6,
+  "question": "Who was born first out of Aivar Kuusmaa and Andy Summers?",
+  "answers": [
+   "Andy Summers"
+  ],
+  "gold_passage_ids": [
+   "2wk-00010",
+   "2wk-00019"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "d6898f78089511ebbd75ac1f6bf848b6",
+  "source_index": 11,
+  "question": "Are Vasilyevsky Island and Preobrazheniya Island located in the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-00022",
+   "2wk-00023"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "435f65fa0baf11ebab90acde48001122",
+  "source_index": 25,
+  "question": "Who is the father-in-law of Sisowath Kossamak?",
+  "answers": [
+   "Norodom Sutharot"
+  ],
+  "gold_passage_ids": [
+   "2wk-00035",
+   "2wk-00037"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "2084260e0bde11eba7f7acde48001122",
+  "source_index": 27,
+  "question": "Where did Theodore Salisbury Woolsey's father study?",
+  "answers": [
+   "Yale College"
+  ],
+  "gold_passage_ids": [
+   "2wk-00046",
+   "2wk-00049"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "f34d188608cb11ebbd93ac1f6bf848b6",
+  "source_index": 30,
+  "question": "Which film has the director who was born later, Playing It Wild or I'Ll Be Going Now?",
+  "answers": [
+   "I'Ll Be Going Now"
+  ],
+  "gold_passage_ids": [
+   "2wk-00051",
+   "2wk-00056",
+   "2wk-00057",
+   "2wk-00058"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "9aa8008408de11ebbd9eac1f6bf848b6",
+  "source_index": 32,
+  "question": "Which film has the director born later, Christ Walking On The Water or 45 Fathers?",
+  "answers": [
+   "45 Fathers"
+  ],
+  "gold_passage_ids": [
+   "2wk-00062",
+   "2wk-00063",
+   "2wk-00065",
+   "2wk-00066"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "50e4a65c0bde11eba7f7acde48001122",
+  "source_index": 44,
+  "question": "Where was the performer of song B Boy (Song) detained?",
+  "answers": [
+   "State Correctional Institution – Chester"
+  ],
+  "gold_passage_ids": [
+   "2wk-00070",
+   "2wk-00075"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "f998c58c091b11ebbdaeac1f6bf848b6",
+  "source_index": 46,
+  "question": "Are both movies, Naked Tango and Algiers (Film), from the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-00084",
+   "2wk-00085"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "49b22d0a0bde11eba7f7acde48001122",
+  "source_index": 48,
+  "question": "Where did the composer of film The Straw Hat die?",
+  "answers": [
+   "Siversky"
+  ],
+  "gold_passage_ids": [
+   "2wk-00092",
+   "2wk-00096"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "0dc9691b087911ebbd67ac1f6bf848b6",
+  "source_index": 57,
+  "question": "Which film has the director born later, Arrête Ton Cinéma or Agni (2004 Film)?",
+  "answers": [
+   "Arrête Ton Cinéma"
+  ],
+  "gold_passage_ids": [
+   "2wk-00099",
+   "2wk-00100",
+   "2wk-00102",
+   "2wk-00106"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "b642318c0bdd11eba7f7acde48001122",
+  "source_index": 65,
+  "question": "Where was the place of death of Abdul-Aziz Bin Muhammad's father?",
+  "answers": [
+   "Diriyah"
+  ],
+  "gold_passage_ids": [
+   "2wk-00107",
+   "2wk-00109"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "fcdafe320bdb11eba7f7acde48001122",
+  "source_index": 67,
+  "question": "Where was the director of film The Circus Cyclone born?",
+  "answers": [
+   "Oklahoma City, Oklahoma"
+  ],
+  "gold_passage_ids": [
+   "2wk-00123",
+   "2wk-00125"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "e15d99380bdd11eba7f7acde48001122",
+  "source_index": 71,
+  "question": "Where did the director of film Dancing In The Rain (Film) die?",
+  "answers": [
+   "Ljubljana"
+  ],
+  "gold_passage_ids": [
+   "2wk-00128",
+   "2wk-00129"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "0ce9a92008ed11ebbda7ac1f6bf848b6",
+  "source_index": 73,
+  "question": "Did the movies Inside The Room and Crude Set Drama, originate from the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-00136",
+   "2wk-00139"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "a457e11c0bdb11eba7f7acde48001122",
+  "source_index": 80,
+  "question": "Who is the mother of the director of film Atomised (Film)?",
+  "answers": [
+   "Gisela Elsner"
+  ],
+  "gold_passage_ids": [
+   "2wk-00142",
+   "2wk-00143"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "632fcc82085611ebbd59ac1f6bf848b6",
+  "source_index": 81,
+  "question": "Was Angus Wagner or Juan Carlos Falcón born first?",
+  "answers": [
+   "Juan Carlos Falcón"
+  ],
+  "gold_passage_ids": [
+   "2wk-00151",
+   "2wk-00154"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "3bb9c0740bb011ebab90acde48001122",
+  "source_index": 89,
+  "question": "Who is Sibyl Hathaway's child-in-law?",
+  "answers": [
+   "Mary Lawson"
+  ],
+  "gold_passage_ids": [
+   "2wk-00157",
+   "2wk-00166"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "bb97d66208ba11ebbd88ac1f6bf848b6",
+  "source_index": 93,
+  "question": "Which film has the director who died later, 45 Calibre Echo or Bons Baisers De Hong Kong?",
+  "answers": [
+   "Bons Baisers De Hong Kong"
+  ],
+  "gold_passage_ids": [
+   "2wk-00167",
+   "2wk-00169",
+   "2wk-00172",
+   "2wk-00175"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "f1a794f20bdc11eba7f7acde48001122",
+  "source_index": 94,
+  "question": "What nationality is Lamprocles's father?",
+  "answers": [
+   "Athenian"
+  ],
+  "gold_passage_ids": [
+   "2wk-00181",
+   "2wk-00183"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "47bb70600bde11eba7f7acde48001122",
+  "source_index": 95,
+  "question": "Which country the performer of song I Like Control is from?",
+  "answers": [
+   "American"
+  ],
+  "gold_passage_ids": [
+   "2wk-00189",
+   "2wk-00190"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "421d07aa0bb011ebab90acde48001122",
+  "source_index": 99,
+  "question": "Who is Marianus V Of Arborea's mother?",
+  "answers": [
+   "Eleanor of Arborea"
+  ],
+  "gold_passage_ids": [
+   "2wk-00194",
+   "2wk-00196"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "0f97e1f3096f11ebbdb0ac1f6bf848b6",
+  "source_index": 103,
+  "question": "Which film came out earlier, Two Brides And A Baby or Dinner At The Ritz?",
+  "answers": [
+   "Dinner At The Ritz"
+  ],
+  "gold_passage_ids": [
+   "2wk-00201",
+   "2wk-00202"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "3ab846860bde11eba7f7acde48001122",
+  "source_index": 104,
+  "question": "Where did the composer of film Camille (1926 Feature Film) die?",
+  "answers": [
+   "Ukiah"
+  ],
+  "gold_passage_ids": [
+   "2wk-00211",
+   "2wk-00212"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "81e0d683087c11ebbd6aac1f6bf848b6",
+  "source_index": 112,
+  "question": "Which film has the director who was born earlier, César And Rosalie or Beatrice (1987 Film)?",
+  "answers": [
+   "César And Rosalie"
+  ],
+  "gold_passage_ids": [
+   "2wk-00214",
+   "2wk-00215",
+   "2wk-00218",
+   "2wk-00219"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "5cbb015f087511ebbd67ac1f6bf848b6",
+  "source_index": 114,
+  "question": "Which film has the director died later, The Glass Wall or Where Does It Hurt??",
+  "answers": [
+   "Where Does It Hurt?"
+  ],
+  "gold_passage_ids": [
+   "2wk-00222",
+   "2wk-00224",
+   "2wk-00228",
+   "2wk-00230"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "965e667e0bdd11eba7f7acde48001122",
+  "source_index": 117,
+  "question": "When is Napier Sturt, 3Rd Baron Alington's father's birthday?",
+  "answers": [
+   "20 August 1859"
+  ],
+  "gold_passage_ids": [
+   "2wk-00236",
+   "2wk-00239"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "0c24f02e08c711ebbd91ac1f6bf848b6",
+  "source_index": 127,
+  "question": "Which film was released first, The Tender Years or Range War?",
+  "answers": [
+   "Range War"
+  ],
+  "gold_passage_ids": [
+   "2wk-00242",
+   "2wk-00249"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "6b6a5a7f092e11ebbdaeac1f6bf848b6",
+  "source_index": 141,
+  "question": "Which film came out earlier, La Marca De Satanás or Sofia'S Last Ambulance?",
+  "answers": [
+   "La Marca De Satanás"
+  ],
+  "gold_passage_ids": [
+   "2wk-00252",
+   "2wk-00253"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "843ef89008fa11ebbdacac1f6bf848b6",
+  "source_index": 142,
+  "question": "Who is younger, Denise Kandel or Bruce Robinson?",
+  "answers": [
+   "Bruce Robinson"
+  ],
+  "gold_passage_ids": [
+   "2wk-00264",
+   "2wk-00265"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "3ed2ba7a0bda11eba7f7acde48001122",
+  "source_index": 146,
+  "question": "Who is the father of the director of film Power Of Women (Film)?",
+  "answers": [
+   "Jayavarman I"
+  ],
+  "gold_passage_ids": [
+   "2wk-00277",
+   "2wk-00280"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "c531e7560baf11ebab90acde48001122",
+  "source_index": 156,
+  "question": "Who is Marie Zéphyrine Of France's paternal grandmother?",
+  "answers": [
+   "Marie Leszczyńska"
+  ],
+  "gold_passage_ids": [
+   "2wk-00282",
+   "2wk-00288"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "fe2dd4b20bdb11eba7f7acde48001122",
+  "source_index": 159,
+  "question": "Who is the spouse of the director of film The Glass Boat?",
+  "answers": [
+   "Käthe von Nagy"
+  ],
+  "gold_passage_ids": [
+   "2wk-00295",
+   "2wk-00298"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "6ee6201a0bdc11eba7f7acde48001122",
+  "source_index": 161,
+  "question": "Where was the place of death of Humphrey Stafford, Earl Of Stafford's father?",
+  "answers": [
+   "Northampton"
+  ],
+  "gold_passage_ids": [
+   "2wk-00304",
+   "2wk-00307"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "095c87880bdd11eba7f7acde48001122",
+  "source_index": 163,
+  "question": "Which country Al-Mu'Tasim's father is from?",
+  "answers": [
+   "Abbasid Caliphate"
+  ],
+  "gold_passage_ids": [
+   "2wk-00313",
+   "2wk-00316"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "f20ae8a80bdd11eba7f7acde48001122",
+  "source_index": 166,
+  "question": "Where does Louisa Charlotte Tyndall's husband work at?",
+  "answers": [
+   "Royal Institution"
+  ],
+  "gold_passage_ids": [
+   "2wk-00321",
+   "2wk-00326"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "86ea0e1e0bb011ebab90acde48001122",
+  "source_index": 167,
+  "question": "Who is the father-in-law of Ermengarde Of Hesbaye?",
+  "answers": [
+   "Charlemagne"
+  ],
+  "gold_passage_ids": [
+   "2wk-00332",
+   "2wk-00334"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "31e34c220bde11eba7f7acde48001122",
+  "source_index": 175,
+  "question": "Where was the wife of Adam Włodek born?",
+  "answers": [
+   "Kórnik"
+  ],
+  "gold_passage_ids": [
+   "2wk-00343",
+   "2wk-00345"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "c213141e08e411ebbda4ac1f6bf848b6",
+  "source_index": 196,
+  "question": "Which film was released earlier, Flash Gordon Conquers The Universe or Siti Noerbaja?",
+  "answers": [
+   "Flash Gordon Conquers The Universe"
+  ],
+  "gold_passage_ids": [
+   "2wk-00349",
+   "2wk-00351"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "a5e0af240bda11eba7f7acde48001122",
+  "source_index": 203,
+  "question": "Where was the place of death of the director of film The Song Of The Old Days?",
+  "answers": [
+   "Yerevan"
+  ],
+  "gold_passage_ids": [
+   "2wk-00354",
+   "2wk-00355"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "a8a18e800bdb11eba7f7acde48001122",
+  "source_index": 214,
+  "question": "Where did the composer of film Kadal (1968 Film) die?",
+  "answers": [
+   "Lakshadweep"
+  ],
+  "gold_passage_ids": [
+   "2wk-00359",
+   "2wk-00360"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "322dc9a2087b11ebbd67ac1f6bf848b6",
+  "source_index": 216,
+  "question": "Which film came out first, Girl From Hong Kong or Forces Occultes?",
+  "answers": [
+   "Forces Occultes"
+  ],
+  "gold_passage_ids": [
+   "2wk-00364",
+   "2wk-00366"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "5037e45b08cb11ebbd92ac1f6bf848b6",
+  "source_index": 217,
+  "question": "Which film has the director born earlier, The Spooky Bunch or His Name Is Nobody?",
+  "answers": [
+   "His Name Is Nobody"
+  ],
+  "gold_passage_ids": [
+   "2wk-00370",
+   "2wk-00371",
+   "2wk-00372",
+   "2wk-00373"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "3b1002a40bde11eba7f7acde48001122",
+  "source_index": 220,
+  "question": "What is the date of death of Edward Wingfield, 2Nd Viscount Powerscourt's father?",
+  "answers": [
+   "21 October 1751"
+  ],
+  "gold_passage_ids": [
+   "2wk-00377",
+   "2wk-00379"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "69c0bb76087711ebbd67ac1f6bf848b6",
+  "source_index": 223,
+  "question": "Which film has the director who was born first, Autumn Tale or Secrets Of The Reef?",
+  "answers": [
+   "Autumn Tale"
+  ],
+  "gold_passage_ids": [
+   "2wk-00385",
+   "2wk-00386",
+   "2wk-00387",
+   "2wk-00388"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "ac1b9ee108b911ebbd88ac1f6bf848b6",
+  "source_index": 224,
+  "question": "Who was born later, Lisbeth Cathrine Amalie Rose or Princess Raiyah Bint Hussein?",
+  "answers": [
+   "Princess Raiyah Bint Hussein"
+  ],
+  "gold_passage_ids": [
+   "2wk-00393",
+   "2wk-00394"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "29524701085711ebbd5aac1f6bf848b6",
+  "source_index": 225,
+  "question": "Which film has the director who died first, Karin Daughter Of Ingmar or The Man In The Trunk?",
+  "answers": [
+   "The Man In The Trunk"
+  ],
+  "gold_passage_ids": [
+   "2wk-00402",
+   "2wk-00403",
+   "2wk-00406",
+   "2wk-00407"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "6a419ba2087611ebbd67ac1f6bf848b6",
+  "source_index": 228,
+  "question": "Which film has the director who is older than the other, Ven Mi Corazón Te Llama or Waking The Dead (Film)? ",
+  "answers": [
+   "Ven Mi Corazón Te Llama"
+  ],
+  "gold_passage_ids": [
+   "2wk-00408",
+   "2wk-00409",
+   "2wk-00412",
+   "2wk-00416"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "38c774800bdb11eba7f7acde48001122",
+  "source_index": 233,
+  "question": "Where was the place of death of the director of film Tabitha, Stand Up?",
+  "answers": [
+   "Berlin"
+  ],
+  "gold_passage_ids": [
+   "2wk-00417",
+   "2wk-00418"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "655027de0bb011ebab90acde48001122",
+  "source_index": 234,
+  "question": "Who is the paternal grandfather of Hamad Bin Isa Al Khalifa?",
+  "answers": [
+   "Salman bin Hamad Al Khalifa"
+  ],
+  "gold_passage_ids": [
+   "2wk-00420",
+   "2wk-00426"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "31df8b0a0bde11eba7f7acde48001122",
+  "source_index": 238,
+  "question": "What is the place of birth of Anne Elizabeth Rector's husband?",
+  "answers": [
+   "Jersey City"
+  ],
+  "gold_passage_ids": [
+   "2wk-00431",
+   "2wk-00439"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "0c39da2e085811ebbd5aac1f6bf848b6",
+  "source_index": 250,
+  "question": "Which film has the director who is older, Four Days In November or The Romance Of Tarzan?",
+  "answers": [
+   "The Romance Of Tarzan"
+  ],
+  "gold_passage_ids": [
+   "2wk-00440",
+   "2wk-00444",
+   "2wk-00446",
+   "2wk-00449"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "6faf10f40bde11eba7f7acde48001122",
+  "source_index": 252,
+  "question": "What nationality is Ameena Begum's husband?",
+  "answers": [
+   "Indian"
+  ],
+  "gold_passage_ids": [
+   "2wk-00450",
+   "2wk-00453"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "e5c738900bdc11eba7f7acde48001122",
+  "source_index": 257,
+  "question": "Where did the director of film Mary Jane'S Pa die?",
+  "answers": [
+   "New York"
+  ],
+  "gold_passage_ids": [
+   "2wk-00454",
+   "2wk-00456"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "cbb5ca82095411ebbdaeac1f6bf848b6",
+  "source_index": 269,
+  "question": "Are Bmw M and Mine Safety Appliances both located in the same country?",
+  "answers": [
+   "no"
+  ],
+  "gold_passage_ids": [
+   "2wk-00459",
+   "2wk-00464"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "828b1390093511ebbdaeac1f6bf848b6",
+  "source_index": 270,
+  "question": "Which film was released more recently, Behind Locked Doors or Crossing Delancey?",
+  "answers": [
+   "Crossing Delancey"
+  ],
+  "gold_passage_ids": [
+   "2wk-00469",
+   "2wk-00475"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "66cc23c40bdd11eba7f7acde48001122",
+  "source_index": 271,
+  "question": "What is the place of birth of the director of film 976-Evil Ii?",
+  "answers": [
+   "New York"
+  ],
+  "gold_passage_ids": [
+   "2wk-00477",
+   "2wk-00478"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "a41c3c8808bc11ebbd89ac1f6bf848b6",
+  "source_index": 273,
+  "question": "Who was born earlier, Ola Stunes Isene or Ruby Helder?",
+  "answers": [
+   "Ruby Helder"
+  ],
+  "gold_passage_ids": [
+   "2wk-00481",
+   "2wk-00482"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "8bb8b730085211ebbd58ac1f6bf848b6",
+  "source_index": 274,
+  "question": "Which film has the director who was born earlier, Holiday In Tyrol or Las Aventuras De Pito Pérez?",
+  "answers": [
+   "Las Aventuras De Pito Pérez"
+  ],
+  "gold_passage_ids": [
+   "2wk-00490",
+   "2wk-00491",
+   "2wk-00495",
+   "2wk-00497"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "6854217908a011ebbd78ac1f6bf848b6",
+  "source_index": 276,
+  "question": "Which film came out earlier, Marriage Blue or 4 Minute Mile?",
+  "answers": [
+   "Marriage Blue"
+  ],
+  "gold_passage_ids": [
+   "2wk-00503",
+   "2wk-00504"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "8474fb5e08a811ebbd7fac1f6bf848b6",
+  "source_index": 281,
+  "question": "Which film has the director who died later, Jára Cimrman Lying, Sleeping or Mr. Ace?",
+  "answers": [
+   "Jára Cimrman Lying, Sleeping"
+  ],
+  "gold_passage_ids": [
+   "2wk-00511",
+   "2wk-00512",
+   "2wk-00513",
+   "2wk-00516"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "4e9561d40bd911eba7f7acde48001122",
+  "source_index": 284,
+  "question": "What is the place of birth of Marisabel Rodríguez De Chávez's husband?",
+  "answers": [
+   "Sabaneta"
+  ],
+  "gold_passage_ids": [
+   "2wk-00520",
+   "2wk-00521"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "3805416e0bde11eba7f7acde48001122",
+  "source_index": 296,
+  "question": "Where was the director of film The Ape (2005 Film) born?",
+  "answers": [
+   "Palo Alto"
+  ],
+  "gold_passage_ids": [
+   "2wk-00524",
+   "2wk-00525"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "752f84c60bdb11eba7f7acde48001122",
+  "source_index": 300,
+  "question": "Where did Hasan Ibn Hasan's father die?",
+  "answers": [
+   "Medina"
+  ],
+  "gold_passage_ids": [
+   "2wk-00528",
+   "2wk-00534"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "d88af85e085a11ebbd5cac1f6bf848b6",
+  "source_index": 322,
+  "question": "Which film has the director who died first, Everybody'S Hobby or One Sunday Afternoon (1948 Film)?",
+  "answers": [
+   "Everybody'S Hobby"
+  ],
+  "gold_passage_ids": [
+   "2wk-00539",
+   "2wk-00541",
+   "2wk-00542",
+   "2wk-00543"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "b890f2420bd911eba7f7acde48001122",
+  "source_index": 323,
+  "question": "Where was the place of death of the director of film Goodbye, Franziska (1941 Film)?",
+  "answers": [
+   "Castellina in Chianti"
+  ],
+  "gold_passage_ids": [
+   "2wk-00546",
+   "2wk-00547"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "faf6572008e411ebbda4ac1f6bf848b6",
+  "source_index": 332,
+  "question": "Which film was released more recently, Nearly A Deserter or Face À L'Océan?",
+  "answers": [
+   "Face À L'Océan"
+  ],
+  "gold_passage_ids": [
+   "2wk-00551",
+   "2wk-00552"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "d58ede7c086e11ebbd62ac1f6bf848b6",
+  "source_index": 344,
+  "question": "Which film has the director who was born first, The Parson And The Outlaw or The Black Marble?",
+  "answers": [
+   "The Parson And The Outlaw"
+  ],
+  "gold_passage_ids": [
+   "2wk-00555",
+   "2wk-00556",
+   "2wk-00557",
+   "2wk-00558"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "13476e200bdd11eba7f7acde48001122",
+  "source_index": 348,
+  "question": "What is the place of birth of the director of film The Blue And White Lion?",
+  "answers": [
+   "Berlin"
+  ],
+  "gold_passage_ids": [
+   "2wk-00561",
+   "2wk-00566"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "98f734a60bdd11eba7f7acde48001122",
+  "source_index": 352,
+  "question": "Where was the place of death of Amaury De Montfort (Died 1241)'s father?",
+  "answers": [
+   "Toulouse"
+  ],
+  "gold_passage_ids": [
+   "2wk-00571",
+   "2wk-00572"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "fc631640089711ebbd77ac1f6bf848b6",
+  "source_index": 363,
+  "question": "Who was born later, Burhan Atak or Pepe Hern?",
+  "answers": [
+   "Pepe Hern"
+  ],
+  "gold_passage_ids": [
+   "2wk-00577",
+   "2wk-00582"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "1194abf60bb011ebab90acde48001122",
+  "source_index": 367,
+  "question": "Who is Eberhard Of Limburg's paternal grandfather?",
+  "answers": [
+   "Johann of Limburg"
+  ],
+  "gold_passage_ids": [
+   "2wk-00590",
+   "2wk-00593"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "43c910980bde11eba7f7acde48001122",
+  "source_index": 370,
+  "question": "When is Prince Raphael Rainer Of Thurn And Taxis's mother's birthday?",
+  "answers": [
+   "6 July 1870"
+  ],
+  "gold_passage_ids": [
+   "2wk-00596",
+   "2wk-00597"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "b942cafc08c411ebbd8eac1f6bf848b6",
+  "source_index": 373,
+  "question": "Which film has the director who was born later, Complete Unknown or Dr. Goldfoot And The Girl Bombs?",
+  "answers": [
+   "Complete Unknown"
+  ],
+  "gold_passage_ids": [
+   "2wk-00605",
+   "2wk-00606",
+   "2wk-00608",
+   "2wk-00609"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "375e7e4408c611ebbd90ac1f6bf848b6",
+  "source_index": 379,
+  "question": "Which film has the director born later, Way...Way Out or The Biggest Show On Earth?",
+  "answers": [
+   "Way...Way Out"
+  ],
+  "gold_passage_ids": [
+   "2wk-00612",
+   "2wk-00613",
+   "2wk-00614",
+   "2wk-00615"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "405c82e8094711ebbdaeac1f6bf848b6",
+  "source_index": 387,
+  "question": "Which film was released first, Moonnam Pakkam or Tribute To The Teachers?",
+  "answers": [
+   "Tribute To The Teachers"
+  ],
+  "gold_passage_ids": [
+   "2wk-00616",
+   "2wk-00619"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "896795760bb011ebab90acde48001122",
+  "source_index": 388,
+  "question": "Who is Tlilpotoncatzin's uncle?",
+  "answers": [
+   "Chimalpopoca"
+  ],
+  "gold_passage_ids": [
+   "2wk-00621",
+   "2wk-00624"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "88cc034008c211ebbd8cac1f6bf848b6",
+  "source_index": 389,
+  "question": "Are the directors of both films The Knockout Kid and One Nine Nine Four from the same country?",
+  "answers": [
+   "no"
+  ],
+  "gold_passage_ids": [
+   "2wk-00631",
+   "2wk-00125",
+   "2wk-00635",
+   "2wk-00637"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "f06252fc0bdd11eba7f7acde48001122",
+  "source_index": 390,
+  "question": "Which award the performer of song You Changed Me won?",
+  "answers": [
+   "Best Actor"
+  ],
+  "gold_passage_ids": [
+   "2wk-00639",
+   "2wk-00640"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "3b5e453a096611ebbdafac1f6bf848b6",
+  "source_index": 394,
+  "question": "Are Chorion (Company) and Elswick Ordnance Company located in the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-00642",
+   "2wk-00644"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "cf918c0c0bdb11eba7f7acde48001122",
+  "source_index": 405,
+  "question": "What is the place of birth of the performer of song Dip (Song)?",
+  "answers": [
+   "Port of Spain"
+  ],
+  "gold_passage_ids": [
+   "2wk-00652",
+   "2wk-00653"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "497c1bdb094911ebbdaeac1f6bf848b6",
+  "source_index": 408,
+  "question": "Which album came out first, Sol Niger Within or The Magic Place?",
+  "answers": [
+   "Sol Niger Within"
+  ],
+  "gold_passage_ids": [
+   "2wk-00654",
+   "2wk-00657"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "dc68effd08d811ebbd9cac1f6bf848b6",
+  "source_index": 410,
+  "question": "Who was born first out of Marco De Luigi and Fabio Maistro?",
+  "answers": [
+   "Marco De Luigi"
+  ],
+  "gold_passage_ids": [
+   "2wk-00666",
+   "2wk-00670"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "6152f66c08df11ebbda0ac1f6bf848b6",
+  "source_index": 429,
+  "question": "Which film has the director who was born later, Bárbara Atómica or Three Lucky Fools?",
+  "answers": [
+   "Bárbara Atómica"
+  ],
+  "gold_passage_ids": [
+   "2wk-00671",
+   "2wk-00672",
+   "2wk-00674",
+   "2wk-00675"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "6bb80b9c087b11ebbd68ac1f6bf848b6",
+  "source_index": 432,
+  "question": "Who is younger, Ebtissam Mohamed or Beekman Du Barry?",
+  "answers": [
+   "Ebtissam Mohamed"
+  ],
+  "gold_passage_ids": [
+   "2wk-00676",
+   "2wk-00678"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "a9277caa0bdd11eba7f7acde48001122",
+  "source_index": 438,
+  "question": "What nationality is Lord Frederick Cavendish-Bentinck's father?",
+  "answers": [
+   "Great Britain"
+  ],
+  "gold_passage_ids": [
+   "2wk-00680",
+   "2wk-00681"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "d501f7c40bdd11eba7f7acde48001122",
+  "source_index": 445,
+  "question": "What is the date of death of Mary Of Lancaster's mother?",
+  "answers": [
+   "1322"
+  ],
+  "gold_passage_ids": [
+   "2wk-00689",
+   "2wk-00690"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "49ba338e08b511ebbd88ac1f6bf848b6",
+  "source_index": 459,
+  "question": "Which film was released more recently, Die Mutter or Where Are You Going All Naked??",
+  "answers": [
+   "Where Are You Going All Naked?"
+  ],
+  "gold_passage_ids": [
+   "2wk-00698",
+   "2wk-00700"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "f7ff22da089011ebbd72ac1f6bf848b6",
+  "source_index": 464,
+  "question": "Who lived longer, Louis Ncamiso Ndlovu or Raymond Balze?",
+  "answers": [
+   "Raymond Balze"
+  ],
+  "gold_passage_ids": [
+   "2wk-00713",
+   "2wk-00715"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "9f2a95bd08b211ebbd85ac1f6bf848b6",
+  "source_index": 469,
+  "question": "Which film has the director died first, Ask A Policeman or The Half-Naked Truth?",
+  "answers": [
+   "Ask A Policeman"
+  ],
+  "gold_passage_ids": [
+   "2wk-00718",
+   "2wk-00719",
+   "2wk-00720",
+   "2wk-00721"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "fcd3ff500baf11ebab90acde48001122",
+  "source_index": 470,
+  "question": "Who is Teriimaevarua Iii's paternal grandmother?",
+  "answers": [
+   "Pōmare IV"
+  ],
+  "gold_passage_ids": [
+   "2wk-00724",
+   "2wk-00725"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "a0027b6e087e11ebbd6bac1f6bf848b6",
+  "source_index": 473,
+  "question": "Which film has the director born earlier, Comedy! or Ven Mi Corazón Te Llama?",
+  "answers": [
+   "Ven Mi Corazón Te Llama"
+  ],
+  "gold_passage_ids": [
+   "2wk-00408",
+   "2wk-00727",
+   "2wk-00728",
+   "2wk-00412"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "ace717d0088411ebbd6dac1f6bf848b6",
+  "source_index": 479,
+  "question": "Which film has the director who is older than the other, Colierul De Turcoaze or Leo And Loree? ",
+  "answers": [
+   "Leo And Loree"
+  ],
+  "gold_passage_ids": [
+   "2wk-00729",
+   "2wk-00732",
+   "2wk-00733",
+   "2wk-00735"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "b4e53bdc08c111ebbd8bac1f6bf848b6",
+  "source_index": 505,
+  "question": "Which film has the director born earlier, Did A Good Man Die? or The Last Of The Knucklemen?",
+  "answers": [
+   "Did A Good Man Die?"
+  ],
+  "gold_passage_ids": [
+   "2wk-00737",
+   "2wk-00739",
+   "2wk-00740",
+   "2wk-00741"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "1e4d9f2008ff11ebbdadac1f6bf848b6",
+  "source_index": 511,
+  "question": "Which film was released earlier, Donne Con Le Gonne or Hot Saturday?",
+  "answers": [
+   "Hot Saturday"
+  ],
+  "gold_passage_ids": [
+   "2wk-00745",
+   "2wk-00746"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "ea3ca41f09b811ebbdb0ac1f6bf848b6",
+  "source_index": 517,
+  "question": "Are Puka Puka (Chumbivilcas) and Inka Pirqa both located in the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-00751",
+   "2wk-00753"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "ec9f313c08c211ebbd8cac1f6bf848b6",
+  "source_index": 521,
+  "question": "Which film was released earlier, The Pistol: The Birth Of A Legend or Unborn In The Usa?",
+  "answers": [
+   "The Pistol: The Birth Of A Legend"
+  ],
+  "gold_passage_ids": [
+   "2wk-00760",
+   "2wk-00764"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "583a6e45085c11ebbd5cac1f6bf848b6",
+  "source_index": 541,
+  "question": "Are both directors of films The Pit And The Pendulum (1913 Film) and How Sweet It Is! from the same country?",
+  "answers": [
+   "no"
+  ],
+  "gold_passage_ids": [
+   "2wk-00768",
+   "2wk-00735",
+   "2wk-00770",
+   "2wk-00774"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "3ac032da0baf11ebab90acde48001122",
+  "source_index": 546,
+  "question": "Who is the father-in-law of Từ Dụ?",
+  "answers": [
+   "Minh Mạng"
+  ],
+  "gold_passage_ids": [
+   "2wk-00778",
+   "2wk-00784"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "19041a7f08e111ebbda2ac1f6bf848b6",
+  "source_index": 549,
+  "question": "Who is younger, Halcón Suriano Jr. or Pierre De Geyter?",
+  "answers": [
+   "Halcón Suriano Jr."
+  ],
+  "gold_passage_ids": [
+   "2wk-00788",
+   "2wk-00792"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "efaaa1bc0bdc11eba7f7acde48001122",
+  "source_index": 551,
+  "question": "What is the place of birth of the director of film Forgotten Light?",
+  "answers": [
+   "Mladá Boleslav"
+  ],
+  "gold_passage_ids": [
+   "2wk-00794",
+   "2wk-00799"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "c7417f2208d811ebbd9cac1f6bf848b6",
+  "source_index": 558,
+  "question": "Did R. D. Call and Taryn Power share the same nationality?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-00803",
+   "2wk-00810"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "16b4c9fe0bdd11eba7f7acde48001122",
+  "source_index": 565,
+  "question": "What is the place of birth of the director of film Under The Cards?",
+  "answers": [
+   "Carcassonne"
+  ],
+  "gold_passage_ids": [
+   "2wk-00813",
+   "2wk-00814"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "385c3978086f11ebbd62ac1f6bf848b6",
+  "source_index": 566,
+  "question": "Which film has the producer who is older, Aatma Gowravam or Vitti Dandu?",
+  "answers": [
+   "Aatma Gowravam"
+  ],
+  "gold_passage_ids": [
+   "2wk-00819",
+   "2wk-00821",
+   "2wk-00823",
+   "2wk-00825"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "e7d5fd3708c811ebbd92ac1f6bf848b6",
+  "source_index": 570,
+  "question": "Are Carl Wijk and Anders Lindstedt from the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-00831",
+   "2wk-00834"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "b66d42be0bdd11eba7f7acde48001122",
+  "source_index": 574,
+  "question": "Where was the place of death of Neferneferure's mother?",
+  "answers": [
+   "Amarna"
+  ],
+  "gold_passage_ids": [
+   "2wk-00836",
+   "2wk-00838"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "a96fec4c0bdd11eba7f7acde48001122",
+  "source_index": 580,
+  "question": "Where was the husband of Edadil Kadın born?",
+  "answers": [
+   "Constantinople"
+  ],
+  "gold_passage_ids": [
+   "2wk-00848",
+   "2wk-00849"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "3d4662300bb011ebab90acde48001122",
+  "source_index": 591,
+  "question": "Who is the maternal grandmother of Eleanor Of Brittany (Abbess)?",
+  "answers": [
+   "Eleanor of Provence"
+  ],
+  "gold_passage_ids": [
+   "2wk-00852",
+   "2wk-00853"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "2e294eec0bde11eba7f7acde48001122",
+  "source_index": 597,
+  "question": "What is the date of death of Ferdinand, Prince Of Solms-Braunfels's father?",
+  "answers": [
+   "24 February 1761"
+  ],
+  "gold_passage_ids": [
+   "2wk-00856",
+   "2wk-00857"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "676bf7000bb011ebab90acde48001122",
+  "source_index": 598,
+  "question": "Who is Eustace Iii, Count Of Boulogne's uncle?",
+  "answers": [
+   "Godfrey IV, Duke of Lower Lorraine"
+  ],
+  "gold_passage_ids": [
+   "2wk-00868",
+   "2wk-00869"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "e140bb540bda11eba7f7acde48001122",
+  "source_index": 603,
+  "question": "Where was the place of death of Princess Yolanda Of Savoy's father?",
+  "answers": [
+   "Alexandria, Egypt"
+  ],
+  "gold_passage_ids": [
+   "2wk-00877",
+   "2wk-00881"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "7c7bf2d308c011ebbd8aac1f6bf848b6",
+  "source_index": 604,
+  "question": "Which film has the director who died earlier, Notes On The Port Of St. Francis or De Luxe Annie?",
+  "answers": [
+   "De Luxe Annie"
+  ],
+  "gold_passage_ids": [
+   "2wk-00884",
+   "2wk-00889",
+   "2wk-00890",
+   "2wk-00891"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "ecf5d7b60bdc11eba7f7acde48001122",
+  "source_index": 610,
+  "question": "What is the place of birth of the director of film Vent D'Est?",
+  "answers": [
+   "Liévin"
+  ],
+  "gold_passage_ids": [
+   "2wk-00895",
+   "2wk-00900"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "ec5882f008bb11ebbd88ac1f6bf848b6",
+  "source_index": 616,
+  "question": "Which film has the director who was born later, The Devil And Miss Jones or The Man In The Funny Suit?",
+  "answers": [
+   "The Man In The Funny Suit"
+  ],
+  "gold_passage_ids": [
+   "2wk-00902",
+   "2wk-00906",
+   "2wk-00907",
+   "2wk-00908"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "4ccfe12d08b811ebbd88ac1f6bf848b6",
+  "source_index": 618,
+  "question": "Which film has the director born earlier, Mummy & Me or Gideon And Samson: Great Leaders Of The Bible?",
+  "answers": [
+   "Gideon And Samson: Great Leaders Of The Bible"
+  ],
+  "gold_passage_ids": [
+   "2wk-00911",
+   "2wk-00913",
+   "2wk-00914",
+   "2wk-00915"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "10b8d7940baf11ebab90acde48001122",
+  "source_index": 623,
+  "question": "Who is Edith Of Wessex's mother-in-law?",
+  "answers": [
+   "Emma"
+  ],
+  "gold_passage_ids": [
+   "2wk-00919",
+   "2wk-00924"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "b4f937fa08cf11ebbd95ac1f6bf848b6",
+  "source_index": 633,
+  "question": "Which film has the director died earlier, They Who Dare or False Pretenses?",
+  "answers": [
+   "They Who Dare"
+  ],
+  "gold_passage_ids": [
+   "2wk-00926",
+   "2wk-00927",
+   "2wk-00928",
+   "2wk-00930"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "20ad267b087411ebbd67ac1f6bf848b6",
+  "source_index": 642,
+  "question": "Are the bands M3 (Band) and Cam-Pact, from the same country?",
+  "answers": [
+   "no"
+  ],
+  "gold_passage_ids": [
+   "2wk-00933",
+   "2wk-00937"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "b73268780bdd11eba7f7acde48001122",
+  "source_index": 643,
+  "question": "What nationality is the director of film A Kiss On The Nose?",
+  "answers": [
+   "Greek"
+  ],
+  "gold_passage_ids": [
+   "2wk-00942",
+   "2wk-00943"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "776002d4090a11ebbdadac1f6bf848b6",
+  "source_index": 650,
+  "question": "Which film was released earlier, Jazz Boat or Her Husband'S Trademark?",
+  "answers": [
+   "Her Husband'S Trademark"
+  ],
+  "gold_passage_ids": [
+   "2wk-00947",
+   "2wk-00950"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "9d054e980bdd11eba7f7acde48001122",
+  "source_index": 654,
+  "question": "Where does Juan Carlos Gumucio's wife work at?",
+  "answers": [
+   "Sunday Times"
+  ],
+  "gold_passage_ids": [
+   "2wk-00956",
+   "2wk-00957"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "b74ad1d208f511ebbdaaac1f6bf848b6",
+  "source_index": 655,
+  "question": "Was Jamie Curry or Alyaksey Vasilewski born first?",
+  "answers": [
+   "Alyaksey Vasilewski"
+  ],
+  "gold_passage_ids": [
+   "2wk-00959",
+   "2wk-00960"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "ab238f6a0bda11eba7f7acde48001122",
+  "source_index": 656,
+  "question": "What is the place of birth of the director of film Thiruvannamalai (Film)?",
+  "answers": [
+   "Nattarasankottai"
+  ],
+  "gold_passage_ids": [
+   "2wk-00962",
+   "2wk-00963"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "89cb4a26089511ebbd75ac1f6bf848b6",
+  "source_index": 658,
+  "question": "Which film has the director who was born earlier, The Red Eagle or Vishukkani?",
+  "answers": [
+   "Vishukkani"
+  ],
+  "gold_passage_ids": [
+   "2wk-00964",
+   "2wk-00966",
+   "2wk-00967",
+   "2wk-00968"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "73755d740bd911eba7f7acde48001122",
+  "source_index": 663,
+  "question": "What is the date of death of Fujiwara No Junshi's father?",
+  "answers": [
+   "31 July 989"
+  ],
+  "gold_passage_ids": [
+   "2wk-00970",
+   "2wk-00978"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "1691ef940bdb11eba7f7acde48001122",
+  "source_index": 665,
+  "question": "Which country Benjamin Pierce Cheney Jr.'s wife is from?",
+  "answers": [
+   "Canadian"
+  ],
+  "gold_passage_ids": [
+   "2wk-00984",
+   "2wk-00985"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "5a34b04e0bd911eba7f7acde48001122",
+  "source_index": 671,
+  "question": "What nationality is Matilda Of Frisia's husband?",
+  "answers": [
+   "France"
+  ],
+  "gold_passage_ids": [
+   "2wk-00988",
+   "2wk-00997"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "d759ab480bdd11eba7f7acde48001122",
+  "source_index": 677,
+  "question": "Where was the place of death of Aleksandr Aleksandrovich Bibikov's father?",
+  "answers": [
+   "Bugulma"
+  ],
+  "gold_passage_ids": [
+   "2wk-00998",
+   "2wk-01000"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "904d037508ab11ebbd82ac1f6bf848b6",
+  "source_index": 686,
+  "question": "Are both St. Mary'S School, Patiala and Apeejay Education Society located in the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-01004",
+   "2wk-01007"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "f775073c086b11ebbd60ac1f6bf848b6",
+  "source_index": 692,
+  "question": "Are both The Pledge (Film) and Mother Of George from the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-01013",
+   "2wk-01017"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "b8f13b3709b111ebbdb0ac1f6bf848b6",
+  "source_index": 696,
+  "question": "Which song was released earlier, Wherever I Lay My Hat (That'S My Home) or Don'T Ya?",
+  "answers": [
+   "Wherever I Lay My Hat (That'S My Home)"
+  ],
+  "gold_passage_ids": [
+   "2wk-01025",
+   "2wk-01029"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "ab622778089911ebbd77ac1f6bf848b6",
+  "source_index": 698,
+  "question": "Which film has the director who is older than the other, Mektoub or Sail A Crooked Ship? ",
+  "answers": [
+   "Sail A Crooked Ship"
+  ],
+  "gold_passage_ids": [
+   "2wk-01030",
+   "2wk-01032",
+   "2wk-01033",
+   "2wk-01034"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "897bcb4a0bb011ebab90acde48001122",
+  "source_index": 699,
+  "question": "Who is Jan Iii Of Oświęcim's paternal grandfather?",
+  "answers": [
+   "Jan I the Scholastic"
+  ],
+  "gold_passage_ids": [
+   "2wk-01036",
+   "2wk-01043"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "5df2969e0baf11ebab90acde48001122",
+  "source_index": 701,
+  "question": "Who is Frederick Dickens's father?",
+  "answers": [
+   "John Dickens"
+  ],
+  "gold_passage_ids": [
+   "2wk-01049",
+   "2wk-01053"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "5bdd3aec087d11ebbd6aac1f6bf848b6",
+  "source_index": 704,
+  "question": "Which film whose director was born first, Return To Return To Nuke 'Em High Aka Volume 2 or Zameen (2003 Film)?",
+  "answers": [
+   "Return To Return To Nuke 'Em High Aka Volume 2"
+  ],
+  "gold_passage_ids": [
+   "2wk-01058",
+   "2wk-01060",
+   "2wk-01061",
+   "2wk-01062"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "a4f725e5088c11ebbd6fac1f6bf848b6",
+  "source_index": 714,
+  "question": "Which film was released more recently, Shravana Banthu or Hitler'S Folly?",
+  "answers": [
+   "Hitler'S Folly"
+  ],
+  "gold_passage_ids": [
+   "2wk-01065",
+   "2wk-01066"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "b0b2952008d311ebbd96ac1f6bf848b6",
+  "source_index": 718,
+  "question": "Who was born later, Mickey Hart or Tony Owen?",
+  "answers": [
+   "Tony Owen"
+  ],
+  "gold_passage_ids": [
+   "2wk-01067",
+   "2wk-01074"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "611ddbf80bdc11eba7f7acde48001122",
+  "source_index": 721,
+  "question": "What nationality is the director of film Two For Texas?",
+  "answers": [
+   "Australia"
+  ],
+  "gold_passage_ids": [
+   "2wk-01076",
+   "2wk-01078"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "381f9d94086811ebbd5eac1f6bf848b6",
+  "source_index": 733,
+  "question": "Who is younger, Alfred Staines or George Sidney?",
+  "answers": [
+   "George Sidney"
+  ],
+  "gold_passage_ids": [
+   "2wk-01081",
+   "2wk-01082"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "940af910087111ebbd63ac1f6bf848b6",
+  "source_index": 735,
+  "question": "Which film whose director is younger, Chased By The Dogs or The Demise Of Herman Durer?",
+  "answers": [
+   "The Demise Of Herman Durer"
+  ],
+  "gold_passage_ids": [
+   "2wk-01088",
+   "2wk-01089",
+   "2wk-01091",
+   "2wk-01092"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "fa5c70d4092711ebbdaeac1f6bf848b6",
+  "source_index": 736,
+  "question": "Which album was released earlier, Freedom For The Stallion or In The Maybe World?",
+  "answers": [
+   "Freedom For The Stallion"
+  ],
+  "gold_passage_ids": [
+   "2wk-01099",
+   "2wk-01104"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "2dd3bff80bda11eba7f7acde48001122",
+  "source_index": 738,
+  "question": "When was Godfrey I, Count Of Verdun's mother born?",
+  "answers": [
+   "910"
+  ],
+  "gold_passage_ids": [
+   "2wk-01105",
+   "2wk-01113"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "befd7f2008bf11ebbd8aac1f6bf848b6",
+  "source_index": 739,
+  "question": "Who is younger, Amir Temraz or Sophie Ingle?",
+  "answers": [
+   "Sophie Ingle"
+  ],
+  "gold_passage_ids": [
+   "2wk-01117",
+   "2wk-01118"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "cbbcad9a08d511ebbd98ac1f6bf848b6",
+  "source_index": 746,
+  "question": "Which film has the director died later, Darkened Rooms or Future Zone?",
+  "answers": [
+   "Future Zone"
+  ],
+  "gold_passage_ids": [
+   "2wk-01120",
+   "2wk-01121",
+   "2wk-01122",
+   "2wk-01124"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "c4dffdf00bdd11eba7f7acde48001122",
+  "source_index": 747,
+  "question": "Which country the director of film Hardcase (1972 Film) is from?",
+  "answers": [
+   "Argentinian"
+  ],
+  "gold_passage_ids": [
+   "2wk-01125",
+   "2wk-01126"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "f48d94d00bd911eba7f7acde48001122",
+  "source_index": 754,
+  "question": "When did Marzuban Ibn Muhammad's father die?",
+  "answers": [
+   "953"
+  ],
+  "gold_passage_ids": [
+   "2wk-01130",
+   "2wk-01133"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "a5a591200bdd11eba7f7acde48001122",
+  "source_index": 758,
+  "question": "Where did Ștefan I. Nenițescu's father study?",
+  "answers": [
+   "Leipzig University"
+  ],
+  "gold_passage_ids": [
+   "2wk-01135",
+   "2wk-01136"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "607cb64a0bde11eba7f7acde48001122",
+  "source_index": 759,
+  "question": "Where did Binyamin Ze'Ev Kahane's father die?",
+  "answers": [
+   "Manhattan"
+  ],
+  "gold_passage_ids": [
+   "2wk-01141",
+   "2wk-01144"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "86947bc20bdb11eba7f7acde48001122",
+  "source_index": 762,
+  "question": "Where did the composer of song The Queen Of Spades (Prokofiev) graduate from?",
+  "answers": [
+   "Saint Petersburg Conservatory"
+  ],
+  "gold_passage_ids": [
+   "2wk-01149",
+   "2wk-01150"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "0f26cc3508a711ebbd7fac1f6bf848b6",
+  "source_index": 764,
+  "question": "Are the movies The Brand New Testament and The Boss Of Rustler'S Roost, from the same country?",
+  "answers": [
+   "no"
+  ],
+  "gold_passage_ids": [
+   "2wk-01157",
+   "2wk-01164"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "44268f9c0bda11eba7f7acde48001122",
+  "source_index": 768,
+  "question": "What is the place of birth of the director of film Rufus Jones For President?",
+  "answers": [
+   "New Brunswick, New Jersey"
+  ],
+  "gold_passage_ids": [
+   "2wk-01169",
+   "2wk-01170"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "81c09831088c11ebbd6fac1f6bf848b6",
+  "source_index": 773,
+  "question": "Were Jimmy Santiago Baca and Duane Armstrong from the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-01172",
+   "2wk-01178"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "7d84cc78086411ebbd5eac1f6bf848b6",
+  "source_index": 777,
+  "question": "Which film has the director born first, A.P.E.X. or Quax In Africa?",
+  "answers": [
+   "Quax In Africa"
+  ],
+  "gold_passage_ids": [
+   "2wk-01180",
+   "2wk-01181",
+   "2wk-01182",
+   "2wk-01183"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "ee702173086311ebbd5eac1f6bf848b6",
+  "source_index": 781,
+  "question": "Which film has the director who was born earlier, Pod Banderą Miłości or World In My Corner?",
+  "answers": [
+   "Pod Banderą Miłości"
+  ],
+  "gold_passage_ids": [
+   "2wk-01185",
+   "2wk-01186",
+   "2wk-01187",
+   "2wk-01188"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "5affe63d08f311ebbdaaac1f6bf848b6",
+  "source_index": 786,
+  "question": "Which film was released earlier, Man'S Search For Happiness or Tell It To The Bees?",
+  "answers": [
+   "Man'S Search For Happiness"
+  ],
+  "gold_passage_ids": [
+   "2wk-01189",
+   "2wk-01197"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "0f06923008d311ebbd96ac1f6bf848b6",
+  "source_index": 787,
+  "question": "Which film whose director was born first, Bhaji On The Beach or Bugsy?",
+  "answers": [
+   "Bugsy"
+  ],
+  "gold_passage_ids": [
+   "2wk-01199",
+   "2wk-01200",
+   "2wk-01202",
+   "2wk-01203"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "74df4c060bde11eba7f7acde48001122",
+  "source_index": 791,
+  "question": "What nationality is the director of film A Dog'S Purpose (Film)?",
+  "answers": [
+   "Swedish"
+  ],
+  "gold_passage_ids": [
+   "2wk-01208",
+   "2wk-01209"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "b665196708a611ebbd7fac1f6bf848b6",
+  "source_index": 794,
+  "question": "Who was born first out of Erick Chipeta and Praveen Agrawal?",
+  "answers": [
+   "Praveen Agrawal"
+  ],
+  "gold_passage_ids": [
+   "2wk-01213",
+   "2wk-01214"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "a85c9b480bdd11eba7f7acde48001122",
+  "source_index": 811,
+  "question": "Where did Sigrid Sture's father die?",
+  "answers": [
+   "Uppsala"
+  ],
+  "gold_passage_ids": [
+   "2wk-01216",
+   "2wk-01217"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "cc1013260bdd11eba7f7acde48001122",
+  "source_index": 824,
+  "question": "Which country Aristarete's father is from?",
+  "answers": [
+   "Athens"
+  ],
+  "gold_passage_ids": [
+   "2wk-01218",
+   "2wk-01219"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "6352d6c208d111ebbd95ac1f6bf848b6",
+  "source_index": 825,
+  "question": "Which film was released more recently, Bollywood Dream or Pretty Persuasion?",
+  "answers": [
+   "Bollywood Dream"
+  ],
+  "gold_passage_ids": [
+   "2wk-01221",
+   "2wk-01224"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "2319739c0bde11eba7f7acde48001122",
+  "source_index": 826,
+  "question": "What is the date of birth of John I, Duke Of Brunswick-Grubenhagen's mother?",
+  "answers": [
+   "1264"
+  ],
+  "gold_passage_ids": [
+   "2wk-01230",
+   "2wk-01232"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "9f3d48340bdb11eba7f7acde48001122",
+  "source_index": 828,
+  "question": "Where was the place of death of Licinia Eudoxia's father?",
+  "answers": [
+   "Constantinople"
+  ],
+  "gold_passage_ids": [
+   "2wk-01235",
+   "2wk-01237"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "ca0b4c4108e411ebbda4ac1f6bf848b6",
+  "source_index": 830,
+  "question": "Who was born later, Guiomar Novaes or Abdul Nasser Al-Sayegh?",
+  "answers": [
+   "Abdul Nasser Al-Sayegh"
+  ],
+  "gold_passage_ids": [
+   "2wk-01241",
+   "2wk-01244"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "0c403ca20bdc11eba7f7acde48001122",
+  "source_index": 841,
+  "question": "Where was the place of burial of Maria Of Austria, Duchess Of Jülich-Cleves-Berg's husband?",
+  "answers": [
+   "Düsseldorf"
+  ],
+  "gold_passage_ids": [
+   "2wk-01249",
+   "2wk-01250"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "84d024380bdd11eba7f7acde48001122",
+  "source_index": 849,
+  "question": "Where was the place of death of the director of film Never The Twain (Film)?",
+  "answers": [
+   "Hamburg, Germany"
+  ],
+  "gold_passage_ids": [
+   "2wk-01257",
+   "2wk-01259"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "84c5154a0bdb11eba7f7acde48001122",
+  "source_index": 854,
+  "question": "What nationality is the performer of song Mimi (Song)?",
+  "answers": [
+   "French"
+  ],
+  "gold_passage_ids": [
+   "2wk-01262",
+   "2wk-01263"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "29b6ef140bdd11eba7f7acde48001122",
+  "source_index": 863,
+  "question": "What is the place of birth of the director of film God Of War (Film)?",
+  "answers": [
+   "Hong Kong"
+  ],
+  "gold_passage_ids": [
+   "2wk-01266",
+   "2wk-01271"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "f7bae9100bdd11eba7f7acde48001122",
+  "source_index": 867,
+  "question": "Where did Elisa Godínez Gómez De Batista's husband die?",
+  "answers": [
+   "Marbella"
+  ],
+  "gold_passage_ids": [
+   "2wk-01274",
+   "2wk-01275"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "005238da0bde11eba7f7acde48001122",
+  "source_index": 875,
+  "question": "Which country the composer of song Cry Over Me is from?",
+  "answers": [
+   "American"
+  ],
+  "gold_passage_ids": [
+   "2wk-01281",
+   "2wk-01283"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "96e154420bda11eba7f7acde48001122",
+  "source_index": 881,
+  "question": "What is the place of birth of the performer of song Did It On'Em?",
+  "answers": [
+   "Port of Spain"
+  ],
+  "gold_passage_ids": [
+   "2wk-00652",
+   "2wk-01290"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "367ea308088211ebbd6dac1f6bf848b6",
+  "source_index": 882,
+  "question": "Which film has the director died later, Calling Philo Vance or The Witch'S Curse?",
+  "answers": [
+   "The Witch'S Curse"
+  ],
+  "gold_passage_ids": [
+   "2wk-01292",
+   "2wk-01296",
+   "2wk-01297",
+   "2wk-01299"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "8b9faa26089b11ebbd78ac1f6bf848b6",
+  "source_index": 887,
+  "question": "Which film whose director is younger, Becoming Dick or Nude On The Moon?",
+  "answers": [
+   "Becoming Dick"
+  ],
+  "gold_passage_ids": [
+   "2wk-01300",
+   "2wk-01302",
+   "2wk-01305",
+   "2wk-01306"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "acb9940c0bdd11eba7f7acde48001122",
+  "source_index": 890,
+  "question": "What is the cause of death of director of film Destination: Dewsbury?",
+  "answers": [
+   "Parkinson's disease"
+  ],
+  "gold_passage_ids": [
+   "2wk-01308",
+   "2wk-01309"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "534fbfd00bd911eba7f7acde48001122",
+  "source_index": 899,
+  "question": "When did Margaret Kenyatta (Mayor)'s mother die?",
+  "answers": [
+   "2007"
+  ],
+  "gold_passage_ids": [
+   "2wk-01312",
+   "2wk-01317"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "08776469088b11ebbd6fac1f6bf848b6",
+  "source_index": 906,
+  "question": "Which film was released earlier, Karla'S World or Dharti?",
+  "answers": [
+   "Dharti"
+  ],
+  "gold_passage_ids": [
+   "2wk-01318",
+   "2wk-01322"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "7d55f0e008d411ebbd96ac1f6bf848b6",
+  "source_index": 907,
+  "question": "Are both Cunaú River and Rio Verde (Mato Grosso Do Sul) located in the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-01323",
+   "2wk-01327"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "9711615e08cf11ebbd95ac1f6bf848b6",
+  "source_index": 908,
+  "question": "Which film has the director who is older than the other, Taming Of The Fire or The Lady Takes A Flyer? ",
+  "answers": [
+   "The Lady Takes A Flyer"
+  ],
+  "gold_passage_ids": [
+   "2wk-01333",
+   "2wk-01334",
+   "2wk-01335",
+   "2wk-01336"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "bc5a9fef086c11ebbd61ac1f6bf848b6",
+  "source_index": 913,
+  "question": "Who died later, Giovanni Dei Conti Di Segni or Sakari Simelius?",
+  "answers": [
+   "Sakari Simelius"
+  ],
+  "gold_passage_ids": [
+   "2wk-01343",
+   "2wk-01349"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "3617c14e0bdc11eba7f7acde48001122",
+  "source_index": 925,
+  "question": "What is the date of birth of Mohammed Bin Nawwaf Bin Abdulaziz's father?",
+  "answers": [
+   "16 August 1932"
+  ],
+  "gold_passage_ids": [
+   "2wk-01353",
+   "2wk-01355"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "90306af40bdd11eba7f7acde48001122",
+  "source_index": 930,
+  "question": "Where was the place of burial of Medan, Son Of Abraham's father?",
+  "answers": [
+   "Cave of the Patriarchs"
+  ],
+  "gold_passage_ids": [
+   "2wk-01359",
+   "2wk-01361"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "2bd4454c0bda11eba7f7acde48001122",
+  "source_index": 931,
+  "question": "Where did the composer of film Before Sunset study?",
+  "answers": [
+   "Tisch"
+  ],
+  "gold_passage_ids": [
+   "2wk-01364",
+   "2wk-01365"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "32493228084911ebbd55ac1f6bf848b6",
+  "source_index": 936,
+  "question": "Do both films, Afrika (Film) and Man From The Deep River, have the directors who are from the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-01367",
+   "2wk-01368",
+   "2wk-01372",
+   "2wk-01374"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "272062fc088c11ebbd6fac1f6bf848b6",
+  "source_index": 947,
+  "question": "Which film has the director who is older than the other, The Inside Man (Film) or Dog'S Heart? ",
+  "answers": [
+   "Dog'S Heart"
+  ],
+  "gold_passage_ids": [
+   "2wk-01377",
+   "2wk-01382",
+   "2wk-01383",
+   "2wk-01384"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "4aa59d960bde11eba7f7acde48001122",
+  "source_index": 954,
+  "question": "Which country the director of film Sarah Silverman: Jesus Is Magic is from?",
+  "answers": [
+   "United States"
+  ],
+  "gold_passage_ids": [
+   "2wk-01385",
+   "2wk-01389"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "e56744640bda11eba7f7acde48001122",
+  "source_index": 955,
+  "question": "Where did the director of film Yang ± Yin: Gender In Chinese Cinema study?",
+  "answers": [
+   "Hong Kong Baptist College"
+  ],
+  "gold_passage_ids": [
+   "2wk-01395",
+   "2wk-01397"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "dd7bd1a6085c11ebbd5cac1f6bf848b6",
+  "source_index": 956,
+  "question": "Are the directors of both films Pretty Foe and Goin' Coconuts from the same country?",
+  "answers": [
+   "no"
+  ],
+  "gold_passage_ids": [
+   "2wk-01399",
+   "2wk-01400",
+   "2wk-01401",
+   "2wk-01405"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "4b2a2efd08d811ebbd9aac1f6bf848b6",
+  "source_index": 958,
+  "question": "Who lived longer, Clarence Moore (Businessman) or Wilhelmine Schröder-Devrient?",
+  "answers": [
+   "Wilhelmine Schröder-Devrient"
+  ],
+  "gold_passage_ids": [
+   "2wk-01408",
+   "2wk-01411"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "a9c3d8b7085411ebbd59ac1f6bf848b6",
+  "source_index": 963,
+  "question": "Who was born later, Shawn Lewfatt or Ken Karpoff?",
+  "answers": [
+   "Shawn Lewfatt"
+  ],
+  "gold_passage_ids": [
+   "2wk-01414",
+   "2wk-01416"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "1d77753308bf11ebbd8aac1f6bf848b6",
+  "source_index": 964,
+  "question": "Are Geneviève Pettersen and Edward Peghin from the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-01424",
+   "2wk-01427"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "3e5ca16a0bd911eba7f7acde48001122",
+  "source_index": 970,
+  "question": "What is the date of death of the performer of song Goodbye Pork Pie Hat?",
+  "answers": [
+   "January 5, 1979"
+  ],
+  "gold_passage_ids": [
+   "2wk-01428",
+   "2wk-01429"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "85dd56440baf11ebab90acde48001122",
+  "source_index": 974,
+  "question": "Who is Albert G. Simms's father-in-law?",
+  "answers": [
+   "Mark Hanna"
+  ],
+  "gold_passage_ids": [
+   "2wk-01433",
+   "2wk-01435"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "753f68d40bde11eba7f7acde48001122",
+  "source_index": 978,
+  "question": "What is the place of birth of Archduchess Maria Immakulata Of Austria's mother?",
+  "answers": [
+   "Naples"
+  ],
+  "gold_passage_ids": [
+   "2wk-01436",
+   "2wk-01439"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "fdc90af60bda11eba7f7acde48001122",
+  "source_index": 982,
+  "question": "Where did the composer of song Aren'T You Kind Of Glad We Did? die?",
+  "answers": [
+   "Hollywood"
+  ],
+  "gold_passage_ids": [
+   "2wk-01441",
+   "2wk-01443"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "bec5cebe0bdc11eba7f7acde48001122",
+  "source_index": 983,
+  "question": "Where did the director of film That Nazty Nuisance die?",
+  "answers": [
+   "Orlando, Florida"
+  ],
+  "gold_passage_ids": [
+   "2wk-01446",
+   "2wk-01447"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "9cdcbb3e0bda11eba7f7acde48001122",
+  "source_index": 986,
+  "question": "Where did the director of film Ave Caesar! die?",
+  "answers": [
+   "London"
+  ],
+  "gold_passage_ids": [
+   "2wk-01448",
+   "2wk-01449"
+  ],
+  "type": "compositional"
+ },
+ {
+  "id": "482773fc0baf11ebab90acde48001122",
+  "source_index": 990,
+  "question": "Who is Robert Vere Buxton's paternal grandfather?",
+  "answers": [
+   "Sir Edward Buxton, 2nd Baronet"
+  ],
+  "gold_passage_ids": [
+   "2wk-01453",
+   "2wk-01458"
+  ],
+  "type": "inference"
+ },
+ {
+  "id": "f85a2ee0085d11ebbd5cac1f6bf848b6",
+  "source_index": 992,
+  "question": "Are both directors of films Spione and Five Million Look For An Heir from the same country?",
+  "answers": [
+   "yes"
+  ],
+  "gold_passage_ids": [
+   "2wk-01463",
+   "2wk-01465",
+   "2wk-01468",
+   "2wk-01469"
+  ],
+  "type": "bridge_comparison"
+ },
+ {
+  "id": "a8f4816708ad11ebbd83ac1f6bf848b6",
+  "source_index": 994,
+  "question": "Who lived longer, Bernhard Afinger or Melvin Kranzberg?",
+  "answers": [
+   "Melvin Kranzberg"
+  ],
+  "gold_passage_ids": [
+   "2wk-01472",
+   "2wk-01474"
+  ],
+  "type": "comparison"
+ },
+ {
+  "id": "890017540bdb11eba7f7acde48001122",
+  "source_index": 998,
+  "question": "Who is the spouse of the director of film Days And Hours?",
+  "answers": [
+   "Jasna Žalica"
+  ],
+  "gold_passage_ids": [
+   "2wk-01476",
+   "2wk-01477"
+  ],
+  "type": "compositional"
+ }
+]

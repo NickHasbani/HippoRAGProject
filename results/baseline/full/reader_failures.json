@@ -1,0 +1,43 @@
+{
+ "loop_definition": "finish_reason == 'length' (hit max_tokens); repetition check: an 8-word phrase repeated 4+ times",
+ "2wikimultihopqa": {
+  "n_questions": 200,
+  "n_hit_cap": 25,
+  "n_hit_cap_repetition_loop": 25,
+  "n_no_answer_line": 24,
+  "n_no_answer_line_but_stopped_normally": 0,
+  "loop_rate": 0.125,
+  "loop_rate_when_all_gold_in_topk": 0.0543,
+  "n_all_gold_in_topk": 92,
+  "loop_rate_when_some_gold_missing": 0.1852,
+  "n_some_gold_missing": 108,
+  "em_finished": 0.52,
+  "f1_finished": 0.557,
+  "em_hit_cap": 0.0,
+  "latency_mean_finished_s": 3.9756,
+  "latency_mean_hit_cap_s": 24.2186,
+  "share_of_reader_time_on_cap_hits": 0.4653,
+  "completion_tokens_on_cap_hits": 25600,
+  "completion_tokens_total": 52180
+ },
+ "musique": {
+  "n_questions": 200,
+  "n_hit_cap": 36,
+  "n_hit_cap_repetition_loop": 36,
+  "n_no_answer_line": 37,
+  "n_no_answer_line_but_stopped_normally": 1,
+  "loop_rate": 0.18,
+  "loop_rate_when_all_gold_in_topk": 0.0317,
+  "n_all_gold_in_topk": 63,
+  "loop_rate_when_some_gold_missing": 0.2482,
+  "n_some_gold_missing": 137,
+  "em_finished": 0.3232,
+  "f1_finished": 0.4629,
+  "em_hit_cap": 0.0,
+  "latency_mean_finished_s": 4.5715,
+  "latency_mean_hit_cap_s": 26.443,
+  "share_of_reader_time_on_cap_hits": 0.5594,
+  "completion_tokens_on_cap_hits": 36864,
+  "completion_tokens_total": 62638
+ }
+}

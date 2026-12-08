@@ -1,0 +1,11 @@
+{
+ "n_questions": 200,
+ "recall@2_hipporag": 0.4221,
+ "recall@5_hipporag": 0.5917,
+ "em": 0.225,
+ "f1": 0.312,
+ "n_answer_parse_failures": 32,
+ "n_hit_max_tokens": 29,
+ "n_possibly_truncated_prompts": 0,
+ "n_answers_from_cache": 1
+}

@@ -1,0 +1,121 @@
+{
+ "musique": {
+  "by_question_type": {
+   "2hop": {
+    "n": 101,
+    "em_baseline": 0.3168,
+    "em_hipporag": 0.3366,
+    "r5_baseline": 0.703,
+    "r5_hipporag": 0.703
+   },
+   "3hop1": {
+    "n": 45,
+    "em_baseline": 0.3556,
+    "em_hipporag": 0.1778,
+    "r5_baseline": 0.6519,
+    "r5_hipporag": 0.5259
+   },
+   "3hop2": {
+    "n": 17,
+    "em_baseline": 0.0588,
+    "em_hipporag": 0.1176,
+    "r5_baseline": 0.8039,
+    "r5_hipporag": 0.5686
+   },
+   "4hop1": {
+    "n": 26,
+    "em_baseline": 0.1538,
+    "em_hipporag": 0.0385,
+    "r5_baseline": 0.4519,
+    "r5_hipporag": 0.3365
+   },
+   "4hop2": {
+    "n": 6,
+    "em_baseline": 0.0,
+    "em_hipporag": 0.0,
+    "r5_baseline": 0.5417,
+    "r5_hipporag": 0.4167
+   },
+   "4hop3": {
+    "n": 5,
+    "em_baseline": 0.0,
+    "em_hipporag": 0.0,
+    "r5_baseline": 0.65,
+    "r5_hipporag": 0.55
+   }
+  },
+  "gold_passages": 536,
+  "gold_missed_by_hipporag_top5": 238,
+  "gold_found_by_baseline_but_missed_by_hipporag": 106,
+  "gold_found_by_hipporag_but_missed_by_baseline": 60,
+  "labels_all_hipporag_misses": {
+   "second_hop": 147,
+   "query_entity_in_text_not_node": 55,
+   "seed_in_passage": 34,
+   "no_query_entities": 2
+  },
+  "labels_baseline_found_hipporag_missed": {
+   "second_hop": 46,
+   "query_entity_in_text_not_node": 34,
+   "seed_in_passage": 24,
+   "no_query_entities": 2
+  },
+  "passages_in_corpus_with_no_nodes": 3,
+  "questions_with_no_query_entities": 1
+ },
+ "2wikimultihopqa": {
+  "by_question_type": {
+   "bridge_comparison": {
+    "n": 44,
+    "em_baseline": 0.5,
+    "em_hipporag": 0.7955,
+    "r5_baseline": 0.5739,
+    "r5_hipporag": 0.9034
+   },
+   "comparison": {
+    "n": 56,
+    "em_baseline": 0.8929,
+    "em_hipporag": 0.8571,
+    "r5_baseline": 1.0,
+    "r5_hipporag": 0.9821
+   },
+   "compositional": {
+    "n": 83,
+    "em_baseline": 0.1807,
+    "em_hipporag": 0.3494,
+    "r5_baseline": 0.6627,
+    "r5_hipporag": 0.9036
+   },
+   "inference": {
+    "n": 17,
+    "em_baseline": 0.2353,
+    "em_hipporag": 0.5294,
+    "r5_baseline": 0.7353,
+    "r5_hipporag": 0.8529
+   }
+  },
+  "gold_passages": 488,
+  "gold_missed_by_hipporag_top5": 40,
+  "gold_found_by_baseline_but_missed_by_hipporag": 15,
+  "gold_found_by_hipporag_but_missed_by_baseline": 115,
+  "labels_all_hipporag_misses": {
+   "second_hop": 30,
+   "query_entity_in_text_not_node": 7,
+   "seed_in_passage": 3
+  },
+  "labels_baseline_found_hipporag_missed": {
+   "query_entity_in_text_not_node": 7,
+   "second_hop": 5,
+   "seed_in_passage": 3
+  },
+  "passages_in_corpus_with_no_nodes": 14,
+  "questions_with_no_query_entities": 0
+ },
+ "label_definitions": {
+  "no_nodes": "OpenIE gave the passage no valid 3-item triple, so it is not in the graph",
+  "seed_in_passage": "a node linked from the question is in the passage, but PPR ranked it below top 5",
+  "query_entity_in_text_not_node": "a question entity is in the passage text but OpenIE did not make it a node of the passage",
+  "second_hop": "no question entity in the passage; reachable only through graph edges",
+  "no_query_entities": "query NER returned no entities"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "n_questions": 10,
+ "n_passages": 1478,
+ "indexing": {
+  "bm25": {
+   "wall_s": 0.223,
+   "gpu_idle_mib": 1753,
+   "gpu_peak_mib": 1753,
+   "gpu_peak_minus_idle_mib": 0,
+   "disk_bytes": 816847
+  },
+  "contriever": {
+   "model_load_s": 2.235,
+   "wall_s": 22.41,
+   "gpu_idle_mib": 2274,
+   "gpu_peak_mib": 4723,
+   "gpu_peak_minus_idle_mib": 2450,
+   "disk_bytes": 4540544,
+   "torch_peak_mib": 1588
+  },
+  "llm_tokens": {
+   "prompt_total": 0,
+   "completion_total": 0
+  },
+  "total_wall_s": 22.633,
+  "total_disk_bytes": 5357391
+ },
+ "query": {
+  "rerank_stage_gpu": {
+   "model_load_s": 4.258,
+   "wall_s": 5.392,
+   "gpu_idle_mib": 2969,
+   "gpu_peak_mib": 4204,
+   "gpu_peak_minus_idle_mib": 1235,
+   "torch_peak_mib": 1562
+  },
+  "reader_stage_gpu": {
+   "model_load_s": 5.568,
+   "wall_s": 52.475,
+   "gpu_idle_mib": 7000,
+   "gpu_peak_mib": 7031,
+   "gpu_peak_minus_idle_mib": 31
+  },
+  "latency_retrieval": {
+   "n": 10,
+   "mean_s": 0.5334,
+   "p50_s": 0.5523,
+   "p95_s": 0.6878
+  },
+  "latency_reader": {
+   "n": 10,
+   "mean_s": 5.2352,
+   "p50_s": 4.2852,
+   "p95_s": 12.692
+  },
+  "latency_total": {
+   "n": 10,
+   "mean_s": 5.7686,
+   "p50_s": 4.7106,
+   "p95_s": 13.2033
+  },
+  "latency_by_step_mean_s": {
+   "bm25": 0.0003,
+   "dense": 0.0124,
+   "rrf": 0.0001,
+   "rerank": 0.5206,
+   "reader": 5.2352
+  },
+  "llm_tokens": {
+   "prompt_total": 10449,
+   "completion_total": 2022,
+   "prompt_mean": 1044.9,
+   "prompt_max": 1214,
+   "completion_mean": 202.2
+  }
+ }
+}

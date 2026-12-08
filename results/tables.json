@@ -1,0 +1,206 @@
+{
+ "musique": {
+  "n_questions": 200,
+  "n_passages": 3295,
+  "quality": {
+   "baseline": {
+    "recall@2": 0.5146,
+    "recall@5": 0.6613,
+    "em": 0.265,
+    "f1": 0.3799
+   },
+   "hipporag": {
+    "recall@2": 0.4221,
+    "recall@5": 0.5917,
+    "em": 0.225,
+    "f1": 0.312
+   }
+  },
+  "indexing": {
+   "baseline": {
+    "wall_s": 31.8,
+    "llm_prompt_tokens": 0,
+    "llm_completion_tokens": 0,
+    "peak_gpu_mib": 5002,
+    "disk_bytes": 11982852
+   },
+   "hipporag": {
+    "wall_s": 21578.8,
+    "wall_s_full_run": 20161.1,
+    "wall_s_reused_from_first_try": 1417.7,
+    "llm_prompt_tokens": 2987868,
+    "llm_completion_tokens": 882737,
+    "peak_gpu_mib": 7055,
+    "disk_bytes": 867725319,
+    "model_reloads_full_run": {
+     "count": 638,
+     "total_s": 1617.661
+    },
+    "openie_failures_full_run": {
+     "ner_passage": {
+      "first_attempt_invalid": 1,
+      "retries": 1
+     },
+     "openie": {
+      "first_attempt_invalid": 7,
+      "retries": 7
+     }
+    },
+    "fallback_empty": 0,
+    "graph": {
+     "vertices": 26633,
+     "edges": 83400
+    }
+   }
+  },
+  "query": {
+   "baseline": {
+    "retrieval": {
+     "n": 200,
+     "mean_s": 0.5468,
+     "p50_s": 0.5425,
+     "p95_s": 0.7296
+    },
+    "reader": {
+     "n": 200,
+     "mean_s": 8.5084,
+     "p50_s": 4.5499,
+     "p95_s": 26.7786
+    },
+    "total": {
+     "n": 200,
+     "mean_s": 9.0552,
+     "p50_s": 5.1396,
+     "p95_s": 27.3356
+    },
+    "llm_tokens_per_query": 1741.5
+   },
+   "hipporag": {
+    "retrieval": {
+     "n": 200,
+     "mean_s": 0.4674,
+     "p50_s": 0.441,
+     "p95_s": 0.7368
+    },
+    "reader": {
+     "n": 200,
+     "mean_s": 6.3994,
+     "p50_s": 3.6382,
+     "p95_s": 22.5304
+    },
+    "total": {
+     "n": 200,
+     "mean_s": 6.8667,
+     "p50_s": 4.1191,
+     "p95_s": 23.003
+    },
+    "llm_tokens_per_query": 1879.1
+   }
+  },
+  "extra_correct_answers_em": -8,
+  "extra_total_time_s": 21109.3,
+  "cost_per_extra_correct_answer_s": null
+ },
+ "2wikimultihopqa": {
+  "n_questions": 200,
+  "n_passages": 1478,
+  "quality": {
+   "baseline": {
+    "recall@2": 0.695,
+    "recall@5": 0.7438,
+    "em": 0.455,
+    "f1": 0.4878
+   },
+   "hipporag": {
+    "recall@2": 0.7325,
+    "recall@5": 0.9213,
+    "em": 0.605,
+    "f1": 0.6652
+   }
+  },
+  "indexing": {
+   "baseline": {
+    "wall_s": 21.6,
+    "llm_prompt_tokens": 0,
+    "llm_completion_tokens": 0,
+    "peak_gpu_mib": 4485,
+    "disk_bytes": 5357391
+   },
+   "hipporag": {
+    "wall_s": 10303.7,
+    "wall_s_full_run": 9788.8,
+    "wall_s_reused_from_first_try": 514.9,
+    "llm_prompt_tokens": 1320874,
+    "llm_completion_tokens": 389569,
+    "peak_gpu_mib": 6816,
+    "disk_bytes": 321131852,
+    "model_reloads_full_run": {
+     "count": 295,
+     "total_s": 784.49
+    },
+    "openie_failures_full_run": {
+     "ner_passage": {
+      "first_attempt_invalid": 7,
+      "retries": 7
+     },
+     "openie": {
+      "first_attempt_invalid": 9,
+      "retries": 11
+     }
+    },
+    "fallback_empty": 0,
+    "graph": {
+     "vertices": 10710,
+     "edges": 36494
+    }
+   }
+  },
+  "query": {
+   "baseline": {
+    "retrieval": {
+     "n": 200,
+     "mean_s": 0.6187,
+     "p50_s": 0.735,
+     "p95_s": 0.7864
+    },
+    "reader": {
+     "n": 200,
+     "mean_s": 6.506,
+     "p50_s": 3.5126,
+     "p95_s": 24.2058
+    },
+    "total": {
+     "n": 200,
+     "mean_s": 7.1247,
+     "p50_s": 4.0746,
+     "p95_s": 24.7321
+    },
+    "llm_tokens_per_query": 1463.1
+   },
+   "hipporag": {
+    "retrieval": {
+     "n": 200,
+     "mean_s": 0.4926,
+     "p50_s": 0.4816,
+     "p95_s": 0.6642
+    },
+    "reader": {
+     "n": 200,
+     "mean_s": 3.6103,
+     "p50_s": 2.6565,
+     "p95_s": 8.1111
+    },
+    "total": {
+     "n": 200,
+     "mean_s": 4.1029,
+     "p50_s": 3.1327,
+     "p95_s": 8.4582
+    },
+    "llm_tokens_per_query": 1543.2
+   }
+  },
+  "extra_correct_answers_em": 30,
+  "extra_total_time_s": 9677.7,
+  "cost_per_extra_correct_answer_s": 322.6
+ }
+}

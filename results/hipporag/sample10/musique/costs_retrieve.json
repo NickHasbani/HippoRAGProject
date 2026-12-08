@@ -1,0 +1,86 @@
+{
+ "load_s": 2.726,
+ "n_questions": 10,
+ "questions_with_cached_query_ner": 10,
+ "rank_docs_latency_s": [
+  0.6667,
+  0.0434,
+  0.0349,
+  0.0377,
+  0.0202,
+  0.15,
+  0.0189,
+  0.0431,
+  0.033,
+  0.0286
+ ],
+ "query_ner_per_question": [
+  {
+   "latency_s": 0.4013,
+   "prompt_tokens": 97,
+   "completion_tokens": 9,
+   "attempts": 1
+  },
+  {
+   "latency_s": 0.4152,
+   "prompt_tokens": 109,
+   "completion_tokens": 16,
+   "attempts": 1
+  },
+  {
+   "latency_s": 0.5455,
+   "prompt_tokens": 119,
+   "completion_tokens": 23,
+   "attempts": 1
+  },
+  {
+   "latency_s": 0.4185,
+   "prompt_tokens": 98,
+   "completion_tokens": 17,
+   "attempts": 1
+  },
+  {
+   "latency_s": 0.29,
+   "prompt_tokens": 101,
+   "completion_tokens": 11,
+   "attempts": 1
+  },
+  {
+   "latency_s": 0.5653,
+   "prompt_tokens": 115,
+   "completion_tokens": 23,
+   "attempts": 1
+  },
+  {
+   "latency_s": 0.2474,
+   "prompt_tokens": 105,
+   "completion_tokens": 10,
+   "attempts": 1
+  },
+  {
+   "latency_s": 0.5242,
+   "prompt_tokens": 109,
+   "completion_tokens": 23,
+   "attempts": 1
+  },
+  {
+   "latency_s": 0.3365,
+   "prompt_tokens": 118,
+   "completion_tokens": 14,
+   "attempts": 1
+  },
+  {
+   "latency_s": 0.3397,
+   "prompt_tokens": 109,
+   "completion_tokens": 14,
+   "attempts": 1
+  }
+ ],
+ "query_ner_missing_cost_record": 0,
+ "gpu_idle_mib": 1437,
+ "gpu_peak_mib": 2089,
+ "graph": {
+  "vertices": 1860,
+  "edges": 4388
+ }
+}

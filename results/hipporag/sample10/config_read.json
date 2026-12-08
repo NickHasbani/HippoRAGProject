@@ -1,0 +1,21 @@
+{
+ "run_name": "sample10",
+ "datasets": [
+  "musique",
+  "2wikimultihopqa"
+ ],
+ "limit": 10,
+ "llm": "llama3.1:8b",
+ "ollama_host": "http://localhost:11434",
+ "context_window": 4096,
+ "top_k": 5,
+ "num_demo": 1,
+ "max_tokens": 1024,
+ "seed": 0,
+ "unload_every": 10,
+ "stage": "read_and_score",
+ "temperature": 0.0,
+ "answer_parsing": "text after first 'Answer:' (legacy rule)",
+ "qa_prompt": "HippoRAG legacy qa_reader.py CoT prompt + gold_with_3_distractors demos",
+ "reader_cache": "cache/reader/llama3.1_8b.jsonl (shared with the baseline)"
+}

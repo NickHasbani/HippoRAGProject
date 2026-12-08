@@ -1,0 +1,252 @@
+[
+ {
+  "id": "462bb642099211ebbdb0ac1f6bf848b6",
+  "question": "Are Marufabad and Nasamkhrali both located in the same country?",
+  "gold": [
+   "no"
+  ],
+  "prediction": "no.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00001",
+   "2wk-00009",
+   "2wk-00000",
+   "2wk-01426",
+   "2wk-01175"
+  ],
+  "response": "To determine if Marufabad and Nasamkhrali are located in the same country, we need to analyze the information provided for each village.\n\nMarufabad is located in Isfahan Province, Iran, which indicates that it is in the country of Iran.\n\nNasamkhrali is located in the Telavi district of Georgia, which indicates that it is in the country of Georgia.\n\nSince Marufabad is in Iran and Nasamkhrali is in Georgia, they are not in the same country.\nAnswer: no.",
+  "finish_reason": "stop",
+  "prompt_tokens": 847,
+  "completion_tokens": 111,
+  "latency_s": 9.54,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "7f7046d308f711ebbdaaac1f6bf848b6",
+  "question": "Who was born first out of Aivar Kuusmaa and Andy Summers?",
+  "gold": [
+   "Andy Summers"
+  ],
+  "prediction": "Andy Summers.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00019",
+   "2wk-00010",
+   "2wk-01448",
+   "2wk-00773",
+   "2wk-00905"
+  ],
+  "response": "To determine who was born first, we need to compare the birth dates of Aivar Kuusmaa and Andy Summers.\n\nAivar Kuusmaa was born on 12 June 1967.\nAndy Summers was born on 31 December 1942.\n\nSince 1942 is earlier than 1967, Andy Summers was born first.\nAnswer: Andy Summers.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1184,
+  "completion_tokens": 76,
+  "latency_s": 2.2401,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "d6898f78089511ebbd75ac1f6bf848b6",
+  "question": "Are Vasilyevsky Island and Preobrazheniya Island located in the same country?",
+  "gold": [
+   "yes"
+  ],
+  "prediction": "yes.",
+  "em": 1,
+  "f1": 1.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00023",
+   "2wk-00022",
+   "2wk-01426",
+   "2wk-00832",
+   "2wk-01175"
+  ],
+  "response": "To determine if Vasilyevsky Island and Preobrazheniya Island are located in the same country, we need to examine the information provided for each island.\n\nVasilyevsky Island is located in St. Petersburg, Russia, which is clearly stated in the Wikipedia article.\n\nPreobrazheniya Island, on the other hand, is also located in Russia, specifically in the Laptev Sea, Russia.\n\nSince both islands are located in the same country, Russia, the answer is affirmative.\n\nAnswer: yes.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1041,
+  "completion_tokens": 104,
+  "latency_s": 2.9787,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "435f65fa0baf11ebab90acde48001122",
+  "question": "Who is the father-in-law of Sisowath Kossamak?",
+  "gold": [
+   "Norodom Sutharot"
+  ],
+  "prediction": "King Sisowath Monivong.",
+  "em": 0,
+  "f1": 0.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00035",
+   "2wk-00037",
+   "2wk-00032",
+   "2wk-00164",
+   "2wk-00034"
+  ],
+  "response": "To determine who is the father-in-law of Sisowath Kossamak, we need to look at the information provided in the Wikipedia articles. Sisowath Kossamak was the Queen consort of Cambodia by marriage to King Norodom Suramarit. \n\nThe article on Norodom Suramarit states that his wife Queen Sisowath Kosamak remained Queen Mother after his death. This implies that Norodom Suramarit was the husband of Sisowath Kossamak.\n\nHowever, the question asks for the father-in-law of Sisowath Kossamak. To find this, we need to look at the information about her husband's background. The article on Norodom Suramarit states that he was born in Phnom Penh to Prince Norodom Sutharot. This does not provide information about his father-in-law.\n\nHowever, the article on Sisowath Kossamak states that she was born Princess of Cambodia as the daughter of King Sisowath Monivong and his wife Norodom Kanviman Norleak Tevi. This implies that King Sisowath Monivong is the father of Sisowath Kossamak.\n\nThe article on Norodom Suramarit states that he married Monivong's daughter Sisowath Kosamak. This implies that Norodom Suramarit is the son-in-law of King Sisowath Monivong.\n\nTherefore, the father-in-law of Sisowath Kossamak is King Sisowath Monivong.\n\nAnswer: King Sisowath Monivong.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1214,
+  "completion_tokens": 326,
+  "latency_s": 8.3032,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "2084260e0bde11eba7f7acde48001122",
+  "question": "Where did Theodore Salisbury Woolsey's father study?",
+  "gold": [
+   "Yale College"
+  ],
+  "prediction": "Yale.",
+  "em": 0,
+  "f1": 0.6667,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00046",
+   "2wk-00042",
+   "2wk-00049",
+   "2wk-00047",
+   "2wk-00025"
+  ],
+  "response": "To determine where Theodore Salisbury Woolsey's father studied, we need to look at the biography of Theodore Dwight Woolsey. According to the text, Theodore Dwight Woolsey was the President of Yale College from 1846 through 1871. This implies that he was a prominent figure at Yale College, but it does not explicitly state that he studied at Yale. However, it is likely that he was a graduate of Yale, given his position as President. \n\nHowever, to answer the question directly, we need to look for information on where Theodore Dwight Woolsey received his education. Unfortunately, the provided text does not mention his educational background. \n\nBut, considering the context and the fact that Theodore Dwight Woolsey was the President of Yale College, it can be inferred that he likely studied at Yale.\n\nAnswer: Yale.",
+  "finish_reason": "stop",
+  "prompt_tokens": 950,
+  "completion_tokens": 165,
+  "latency_s": 4.2471,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "f34d188608cb11ebbd93ac1f6bf848b6",
+  "question": "Which film has the director who was born later, Playing It Wild or I'Ll Be Going Now?",
+  "gold": [
+   "I'Ll Be Going Now"
+  ],
+  "prediction": "cannot be determined.",
+  "em": 0,
+  "f1": 0.2857,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00051",
+   "2wk-00056",
+   "2wk-00911",
+   "2wk-01367",
+   "2wk-00407"
+  ],
+  "response": "To determine which film has the director who was born later, we need to compare the birth dates of the directors of the two films.\n\nPlaying It Wild (1923) is directed by William Duncan, but his birth date is not mentioned in the provided text.\n\nI'll Be Going Now (1990) is directed by Dino Risi, and his birth date is not mentioned in the provided text.\n\nHowever, we can look at the birth dates of the directors mentioned in the other two articles. \n\nJeethu Joseph was born on 10 November 1972, which is not relevant to the question.\n\nUmberto Lenzi was born on 6 August 1931, which is also not relevant to the question.\n\nVictor Sjöström was born on 20 September 1879, which is the earliest birth date mentioned.\n\nSince the birth dates of the directors of Playing It Wild and I'll Be Going Now are not mentioned, we cannot directly compare them. However, we can infer that the director of Playing It Wild, William Duncan, was likely born earlier than the director of I'll Be Going Now, Dino Risi, since the film Playing It Wild was released in 1923, which is before the release year of I'll Be Going Now (1990).\n\nHowever, we cannot be certain without more information.\n\nAnswer: cannot be determined.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1130,
+  "completion_tokens": 280,
+  "latency_s": 7.1069,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "9aa8008408de11ebbd9eac1f6bf848b6",
+  "question": "Which film has the director born later, Christ Walking On The Water or 45 Fathers?",
+  "gold": [
+   "45 Fathers"
+  ],
+  "prediction": "To determine which film has the director born later, we need to compare the birth dates of the directors of the two films.\n\nChrist Walking on the Water is a 1899 film, but the director, Georges Méliès, was born in 1861. \n\n45 Fathers is a 1937 film, and the director, James Tinling, was born in 1894.\n\nSince 1894 is later than 1861, James Tinling was born later than Georges Méliès.\n\nHowever, we are looking for the director born later, and since 1861 is earlier than 1894, Georges Méliès was born earlier than James Tinling.\n\nNow, let's compare the birth dates of the directors of the two films. \n\nThe director of Christ Walking on the Water, Georges Méliès, was born in 1861.\n\nThe director of 45 Fathers, James Tinling, was born in 1894.\n\nSince 1894 is later than 1861, James Tinling was born later than Georges Méliès.\n\nHowever, we are looking for the director born later, and since 1861 is earlier than 1894, Georges Méliès was born earlier than James Tinling.\n\nNow, let's compare the birth dates of the directors of the two films. \n\nThe director of Christ Walking on The Water, Georges Méliès, was born in 1861.\n\nThe director of 45 Fathers, James Tinling, was born in 1894.\n\nSince 1894 is later than 1861, James Tinling was born later than Georges Méliès.\n\nHowever, we are looking for the director born later, and since 1861 is earlier than 1894, Georges Méliès was born earlier than James Tinling.\n\nNow, let's compare the birth dates of the directors of the two films. \n\nThe director of Christ Walking on the Water, Georges Méliès, was born in 1861.\n\nThe director of 45 Fathers, James Tinling, was born in 1894.\n\nSince 1894 is later than 1861, James Tinling was born later than Georges Méliès.\n\nHowever, we are looking for the director born later, and since 1861 is earlier than 1894, Georges Méliès was born earlier than James Tinling.\n\nNow, let's compare the birth dates of the directors of the two films. \n\nThe director of Christ Walking on the Water, Georges Méliès, was born in",
+  "em": 0,
+  "f1": 0.0127,
+  "parsed_ok": false,
+  "top_k_ids": [
+   "2wk-00065",
+   "2wk-00063",
+   "2wk-00967",
+   "2wk-01209",
+   "2wk-00911"
+  ],
+  "response": "To determine which film has the director born later, we need to compare the birth dates of the directors of the two films.\n\nChrist Walking on the Water is a 1899 film, but the director, Georges Méliès, was born in 1861. \n\n45 Fathers is a 1937 film, and the director, James Tinling, was born in 1894.\n\nSince 1894 is later than 1861, James Tinling was born later than Georges Méliès.\n\nHowever, we are looking for the director born later, and since 1861 is earlier than 1894, Georges Méliès was born earlier than James Tinling.\n\nNow, let's compare the birth dates of the directors of the two films. \n\nThe director of Christ Walking on the Water, Georges Méliès, was born in 1861.\n\nThe director of 45 Fathers, James Tinling, was born in 1894.\n\nSince 1894 is later than 1861, James Tinling was born later than Georges Méliès.\n\nHowever, we are looking for the director born later, and since 1861 is earlier than 1894, Georges Méliès was born earlier than James Tinling.\n\nNow, let's compare the birth dates of the directors of the two films. \n\nThe director of Christ Walking on The Water, Georges Méliès, was born in 1861.\n\nThe director of 45 Fathers, James Tinling, was born in 1894.\n\nSince 1894 is later than 1861, James Tinling was born later than Georges Méliès.\n\nHowever, we are looking for the director born later, and since 1861 is earlier than 1894, Georges Méliès was born earlier than James Tinling.\n\nNow, let's compare the birth dates of the directors of the two films. \n\nThe director of Christ Walking on the Water, Georges Méliès, was born in 1861.\n\nThe director of 45 Fathers, James Tinling, was born in 1894.\n\nSince 1894 is later than 1861, James Tinling was born later than Georges Méliès.\n\nHowever, we are looking for the director born later, and since 1861 is earlier than 1894, Georges Méliès was born earlier than James Tinling.\n\nNow, let's compare the birth dates of the directors of the two films. \n\nThe director of Christ Walking on the Water, Georges Méliès, was born in",
+  "finish_reason": "length",
+  "prompt_tokens": 1111,
+  "completion_tokens": 512,
+  "latency_s": 12.7017,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "50e4a65c0bde11eba7f7acde48001122",
+  "question": "Where was the performer of song B Boy (Song) detained?",
+  "gold": [
+   "State Correctional Institution – Chester"
+  ],
+  "prediction": "The United States.",
+  "em": 0,
+  "f1": 0.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00075",
+   "2wk-01240",
+   "2wk-00190",
+   "2wk-00047",
+   "2wk-00170"
+  ],
+  "response": "To answer this question, we need to find a connection between the performer of the song \"B Boy\" and the individuals mentioned in the other Wikipedia articles. The performer of the song \"B Boy\" is Meek Mill, an American hip hop recording artist.\n\nLooking at the Wikipedia articles, we find that Hani al-Sayegh was subjected to extraordinary rendition by the CIA prior to the 2001 declaration of a War on Terror. This is the only mention of detention or rendition in the provided articles.\n\nSince Meek Mill is an American, and Hani al-Sayegh was detained by the CIA, it is likely that Meek Mill was detained in the United States.\n\nAnswer: The United States.",
+  "finish_reason": "stop",
+  "prompt_tokens": 957,
+  "completion_tokens": 146,
+  "latency_s": 10.0117,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "f998c58c091b11ebbdaeac1f6bf848b6",
+  "question": "Are both movies, Naked Tango and Algiers (Film), from the same country?",
+  "gold": [
+   "yes"
+  ],
+  "prediction": "no.",
+  "em": 0,
+  "f1": 0.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00085",
+   "2wk-00084",
+   "2wk-01175",
+   "2wk-00827",
+   "2wk-01420"
+  ],
+  "response": "To determine if both movies are from the same country, we need to identify the country of origin for each film.\n\nNaked Tango is an American-Argentine erotic drama film, which means it was produced in both the United States and Argentina. Therefore, it is not exclusively from one country.\n\nAlgiers, on the other hand, is an American drama film, which means it was produced in the United States.\n\nSince Naked Tango is a co-production between the US and Argentina, and Algiers is a US production, they are not from the same country.\n\nAnswer: no.",
+  "finish_reason": "stop",
+  "prompt_tokens": 1129,
+  "completion_tokens": 117,
+  "latency_s": 3.5434,
+  "possibly_truncated": false,
+  "from_cache": false
+ },
+ {
+  "id": "49b22d0a0bde11eba7f7acde48001122",
+  "question": "Where did the composer of film The Straw Hat die?",
+  "gold": [
+   "Siversky"
+  ],
+  "prediction": "Not enough information.",
+  "em": 0,
+  "f1": 0.0,
+  "parsed_ok": true,
+  "top_k_ids": [
+   "2wk-00092",
+   "2wk-00423",
+   "2wk-01285",
+   "2wk-00407",
+   "2wk-00041"
+  ],
+  "response": "The information about the composer of The Straw Hat is not provided in the given text. However, the text about Alexander Courage mentions that he died on May 15, 2008, but it does not mention The Straw Hat. The text about The Straw Hat does not mention the composer's death.\n\nSince there is no information about the composer of The Straw Hat, it is not possible to determine where he died.\n\nHowever, looking at the other options, Alexander Courage is mentioned, but he is not associated with The Straw Hat. The text about Victor Sjöström does not mention The Straw Hat either.\n\nSince the question is about the composer of The Straw Hat, and there is no information about him, it is not possible to provide a correct answer.\n\nHowever, if we look at the text about Robert Paul Smith, there is no connection to The Straw Hat or its composer.\n\nAnswer: Not enough information.",
+  "finish_reason": "stop",
+  "prompt_tokens": 886,
+  "completion_tokens": 185,
+  "latency_s": 4.7093,
+  "possibly_truncated": false,
+  "from_cache": false
+ }
+]

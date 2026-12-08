@@ -1,0 +1,57 @@
+{
+ "n_questions": 10,
+ "reader_stage_gpu": {
+  "model_load_s": 5.24,
+  "wall_s": 67.386,
+  "gpu_idle_mib": 6586,
+  "gpu_peak_mib": 6600,
+  "gpu_peak_minus_idle_mib": 14,
+  "mid_run_reloads": {
+   "count": 0,
+   "total_s": 0,
+   "each_s": []
+  }
+ },
+ "latency_rank_docs": {
+  "n": 10,
+  "mean_s": 0.1076,
+  "p50_s": 0.0377,
+  "p95_s": 0.6667
+ },
+ "latency_query_ner": {
+  "n": 10,
+  "mean_s": 0.4084,
+  "p50_s": 0.4152,
+  "p95_s": 0.5653
+ },
+ "latency_retrieval": {
+  "n": 10,
+  "mean_s": 0.516,
+  "p50_s": 0.4586,
+  "p95_s": 1.068
+ },
+ "latency_reader": {
+  "n": 10,
+  "mean_s": 6.7146,
+  "p50_s": 1.8988,
+  "p95_s": 24.1057
+ },
+ "latency_total": {
+  "n": 10,
+  "mean_s": 7.2306,
+  "p50_s": 2.7804,
+  "p95_s": 24.5619
+ },
+ "query_ner_missing_cost_record": 0,
+ "llm_tokens_reader": {
+  "prompt_total": 14186,
+  "completion_total": 2727,
+  "prompt_mean": 1418.6,
+  "prompt_max": 1710,
+  "completion_mean": 272.7
+ },
+ "llm_tokens_query_ner": {
+  "prompt_total": 1080,
+  "completion_total": 160
+ }
+}

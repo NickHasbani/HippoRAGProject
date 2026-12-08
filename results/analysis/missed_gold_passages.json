@@ -1,0 +1,4945 @@
+{
+ "musique": [
+  {
+   "question_id": "4hop1__94201_642284_131926_89261",
+   "question": "Where does the body of water by the city where the Southeast Library designer died empty into the Gulf of Mexico?",
+   "type": "4hop1",
+   "gold_passage": "msq-00021",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 22,
+   "query_entities": [
+    "southeast library",
+    "gulf of mexico"
+   ],
+   "linked_nodes": [
+    "southeast library",
+    "gulf of mexico"
+   ]
+  },
+  {
+   "question_id": "4hop1__94201_642284_131926_89261",
+   "question": "Where does the body of water by the city where the Southeast Library designer died empty into the Gulf of Mexico?",
+   "type": "4hop1",
+   "gold_passage": "msq-00025",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 18,
+   "query_entities": [
+    "southeast library",
+    "gulf of mexico"
+   ],
+   "linked_nodes": [
+    "southeast library",
+    "gulf of mexico"
+   ]
+  },
+  {
+   "question_id": "4hop3__754156_88460_30152_20999",
+   "question": "How were the people from whom new coins were a proclamation of independence by the Somali Muslim Ajuran Empire expelled from the country between Thailand and A Lim's country?",
+   "type": "4hop3",
+   "gold_passage": "msq-00048",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 20,
+   "query_entities": [
+    "somali muslim ajuran empire",
+    "thailand",
+    "a lim s country"
+   ],
+   "linked_nodes": [
+    "ajuran empire",
+    "thailand",
+    "a lim"
+   ]
+  },
+  {
+   "question_id": "4hop3__754156_88460_30152_20999",
+   "question": "How were the people from whom new coins were a proclamation of independence by the Somali Muslim Ajuran Empire expelled from the country between Thailand and A Lim's country?",
+   "type": "4hop3",
+   "gold_passage": "msq-00058",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "somali muslim ajuran empire",
+    "thailand",
+    "a lim s country"
+   ],
+   "linked_nodes": [
+    "ajuran empire",
+    "thailand",
+    "a lim"
+   ]
+  },
+  {
+   "question_id": "2hop__693444_220151",
+   "question": "Who is the spouse of Young Man Luther's author?",
+   "type": "2hop",
+   "gold_passage": "msq-00079",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "young man luther",
+    "martin d arcy"
+   ],
+   "linked_nodes": [
+    "young man luther",
+    "sainte jeanne d arc"
+   ]
+  },
+  {
+   "question_id": "4hop3__524186_219173_638950_72134",
+   "question": "When did the city where Greenwood Laboratory School is located become capitol of the state where the screenwriter of The Poor Boob was born?",
+   "type": "4hop3",
+   "gold_passage": "msq-00112",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "greenwood laboratory school",
+    "the poor boob",
+    "state",
+    "city"
+   ],
+   "linked_nodes": [
+    "greenwood laboratory school",
+    "the poor boob",
+    "state",
+    "city"
+   ]
+  },
+  {
+   "question_id": "3hop1__639955_834494_34099",
+   "question": "How long are the council terms of the city that shares a county with Helvetia?",
+   "type": "3hop1",
+   "gold_passage": "msq-00123",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "helvetia"
+   ],
+   "linked_nodes": [
+    "helvetia"
+   ]
+  },
+  {
+   "question_id": "3hop1__639955_834494_34099",
+   "question": "How long are the council terms of the city that shares a county with Helvetia?",
+   "type": "3hop1",
+   "gold_passage": "msq-00133",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "helvetia"
+   ],
+   "linked_nodes": [
+    "helvetia"
+   ]
+  },
+  {
+   "question_id": "3hop1__105837_160713_77246",
+   "question": "what is meaning of the word that is a majority religion of the area that became India when the country origin of Mizraab was created in Arabic dictionary?",
+   "type": "3hop1",
+   "gold_passage": "msq-00158",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 25,
+   "query_entities": [
+    "india",
+    "mizraab"
+   ],
+   "linked_nodes": [
+    "india",
+    "mizraab"
+   ]
+  },
+  {
+   "question_id": "3hop1__105837_160713_77246",
+   "question": "what is meaning of the word that is a majority religion of the area that became India when the country origin of Mizraab was created in Arabic dictionary?",
+   "type": "3hop1",
+   "gold_passage": "msq-00166",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "india",
+    "mizraab"
+   ],
+   "linked_nodes": [
+    "india",
+    "mizraab"
+   ]
+  },
+  {
+   "question_id": "3hop2__87184_90327_76291",
+   "question": "When did the majority party in the House of Representatives gain control of the body which approves members of the Cabinet?",
+   "type": "3hop2",
+   "gold_passage": "msq-00182",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "house of representatives",
+    "cabinet"
+   ],
+   "linked_nodes": [
+    "house of representatives",
+    "cabinet"
+   ]
+  },
+  {
+   "question_id": "3hop2__87184_90327_76291",
+   "question": "When did the majority party in the House of Representatives gain control of the body which approves members of the Cabinet?",
+   "type": "3hop2",
+   "gold_passage": "msq-00185",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "house of representatives",
+    "cabinet"
+   ],
+   "linked_nodes": [
+    "house of representatives",
+    "cabinet"
+   ]
+  },
+  {
+   "question_id": "3hop2__87184_90327_76291",
+   "question": "When did the majority party in the House of Representatives gain control of the body which approves members of the Cabinet?",
+   "type": "3hop2",
+   "gold_passage": "msq-00190",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "house of representatives",
+    "cabinet"
+   ],
+   "linked_nodes": [
+    "house of representatives",
+    "cabinet"
+   ]
+  },
+  {
+   "question_id": "3hop1__409517_547811_80702",
+   "question": "What is the name of the famous bridge in the birth city of the composer of Scanderbeg?",
+   "type": "3hop1",
+   "gold_passage": "msq-00208",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "scanderbeg",
+    "composer",
+    "bridge"
+   ],
+   "linked_nodes": [
+    "scanderbeg",
+    "composer",
+    "cable bridge"
+   ]
+  },
+  {
+   "question_id": "2hop__81268_85407",
+   "question": "What was the 2018 population of the Italian city that's underwater?",
+   "type": "2hop",
+   "gold_passage": "msq-00218",
+   "label": "no_query_entities",
+   "baseline_found_it": true,
+   "n_passage_nodes": 23,
+   "query_entities": null,
+   "linked_nodes": []
+  },
+  {
+   "question_id": "2hop__81268_85407",
+   "question": "What was the 2018 population of the Italian city that's underwater?",
+   "type": "2hop",
+   "gold_passage": "msq-00229",
+   "label": "no_query_entities",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": null,
+   "linked_nodes": []
+  },
+  {
+   "question_id": "2hop__391873_88622",
+   "question": "Who is the head of the agency that created MYSTIC?",
+   "type": "2hop",
+   "gold_passage": "msq-00242",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 31,
+   "query_entities": [
+    "mystic"
+   ],
+   "linked_nodes": [
+    "mystic"
+   ]
+  },
+  {
+   "question_id": "2hop__829358_754719",
+   "question": "What administrative territorial entity does Darley Ramon Torres's place of birth located?",
+   "type": "2hop",
+   "gold_passage": "msq-00261",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "darley ramon torres",
+    "place of birth  unknown  no information provided"
+   ],
+   "linked_nodes": [
+    "darley ramon torres",
+    "unknown"
+   ]
+  },
+  {
+   "question_id": "3hop1__857_846_7702",
+   "question": "What is the meaning of the name of the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+   "type": "3hop1",
+   "gold_passage": "msq-00272",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "yongle emperor",
+    "city name  not specified",
+    "person  not specified"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "cities",
+    "person to person"
+   ]
+  },
+  {
+   "question_id": "3hop1__857_846_7702",
+   "question": "What is the meaning of the name of the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+   "type": "3hop1",
+   "gold_passage": "msq-00277",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "yongle emperor",
+    "city name  not specified",
+    "person  not specified"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "cities",
+    "person to person"
+   ]
+  },
+  {
+   "question_id": "3hop1__857_846_7702",
+   "question": "What is the meaning of the name of the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+   "type": "3hop1",
+   "gold_passage": "msq-00285",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "yongle emperor",
+    "city name  not specified",
+    "person  not specified"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "cities",
+    "person to person"
+   ]
+  },
+  {
+   "question_id": "3hop1__208108_547811_80702",
+   "question": "What is the name of the famous bridge in the city where the composer of La Silvia was born?",
+   "type": "3hop1",
+   "gold_passage": "msq-00208",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "la silvia",
+    "the city"
+   ],
+   "linked_nodes": [
+    "la silvia",
+    "city"
+   ]
+  },
+  {
+   "question_id": "2hop__68322_510545",
+   "question": "Who is the spouse of the actor that plays Jarvis in the Avengers Age of Ultron?",
+   "type": "2hop",
+   "gold_passage": "msq-00309",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "avengers age of ultron",
+    "jarvis"
+   ],
+   "linked_nodes": [
+    "avengers  age of ultron",
+    "eugene jarvis"
+   ]
+  },
+  {
+   "question_id": "2hop__68322_510545",
+   "question": "Who is the spouse of the actor that plays Jarvis in the Avengers Age of Ultron?",
+   "type": "2hop",
+   "gold_passage": "msq-00314",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 21,
+   "query_entities": [
+    "avengers age of ultron",
+    "jarvis"
+   ],
+   "linked_nodes": [
+    "avengers  age of ultron",
+    "eugene jarvis"
+   ]
+  },
+  {
+   "question_id": "2hop__998_25839",
+   "question": "What is the maximum load drawn by the 1.0 and 2.0 versions of the device that replaced FireWire in later iPods?",
+   "type": "2hop",
+   "gold_passage": "msq-00320",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 19,
+   "query_entities": [
+    "firewire",
+    "ipods"
+   ],
+   "linked_nodes": [
+    "firewire",
+    "ipods"
+   ]
+  },
+  {
+   "question_id": "2hop__998_25839",
+   "question": "What is the maximum load drawn by the 1.0 and 2.0 versions of the device that replaced FireWire in later iPods?",
+   "type": "2hop",
+   "gold_passage": "msq-00321",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "firewire",
+    "ipods"
+   ],
+   "linked_nodes": [
+    "firewire",
+    "ipods"
+   ]
+  },
+  {
+   "question_id": "3hop2__132957_133264_40768",
+   "question": "When did Nissan, the Acura Legend maker and the Scion Fuse manufacturer open US assembly plants?",
+   "type": "3hop2",
+   "gold_passage": "msq-00350",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "nissan",
+    "acura",
+    "scion"
+   ],
+   "linked_nodes": [
+    "nissan",
+    "acura",
+    "scion"
+   ]
+  },
+  {
+   "question_id": "4hop1__88342_75218_128008_46894",
+   "question": "Who had the lowest batting average in the league where the team with the most games in the series after which the MLB MVP is awarded played?",
+   "type": "4hop1",
+   "gold_passage": "msq-00359",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "mlb mvp",
+    "league",
+    "team",
+    "series"
+   ],
+   "linked_nodes": [
+    "world series mvp",
+    "league",
+    "team",
+    "book series"
+   ]
+  },
+  {
+   "question_id": "4hop1__88342_75218_128008_46894",
+   "question": "Who had the lowest batting average in the league where the team with the most games in the series after which the MLB MVP is awarded played?",
+   "type": "4hop1",
+   "gold_passage": "msq-00367",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 24,
+   "query_entities": [
+    "mlb mvp",
+    "league",
+    "team",
+    "series"
+   ],
+   "linked_nodes": [
+    "world series mvp",
+    "league",
+    "team",
+    "book series"
+   ]
+  },
+  {
+   "question_id": "4hop1__88342_75218_128008_46894",
+   "question": "Who had the lowest batting average in the league where the team with the most games in the series after which the MLB MVP is awarded played?",
+   "type": "4hop1",
+   "gold_passage": "msq-00369",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "mlb mvp",
+    "league",
+    "team",
+    "series"
+   ],
+   "linked_nodes": [
+    "world series mvp",
+    "league",
+    "team",
+    "book series"
+   ]
+  },
+  {
+   "question_id": "2hop__92385_2072",
+   "question": "What is the public library system called in the place where the Cosbys live in New York?",
+   "type": "2hop",
+   "gold_passage": "msq-00395",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "cosbys",
+    "new york"
+   ],
+   "linked_nodes": [
+    "bill cosby",
+    "new york"
+   ]
+  },
+  {
+   "question_id": "4hop1__638988_17130_70784_61381",
+   "question": "When was the region immediately north of the region where the country in which Aluf can be found is located and the Persian Gulf established?",
+   "type": "4hop1",
+   "gold_passage": "msq-00403",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 20,
+   "query_entities": [
+    "aluf",
+    "persian gulf"
+   ],
+   "linked_nodes": [
+    "al",
+    "persian gulf"
+   ]
+  },
+  {
+   "question_id": "4hop1__638988_17130_70784_61381",
+   "question": "When was the region immediately north of the region where the country in which Aluf can be found is located and the Persian Gulf established?",
+   "type": "4hop1",
+   "gold_passage": "msq-00407",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "aluf",
+    "persian gulf"
+   ],
+   "linked_nodes": [
+    "al",
+    "persian gulf"
+   ]
+  },
+  {
+   "question_id": "4hop1__638988_17130_70784_61381",
+   "question": "When was the region immediately north of the region where the country in which Aluf can be found is located and the Persian Gulf established?",
+   "type": "4hop1",
+   "gold_passage": "msq-00412",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 25,
+   "query_entities": [
+    "aluf",
+    "persian gulf"
+   ],
+   "linked_nodes": [
+    "al",
+    "persian gulf"
+   ]
+  },
+  {
+   "question_id": "3hop1__373866_5189_63702",
+   "question": "When did the U.S. and the country in effective control of political and military functions of the group the People's Socialist Republic of Albania was a member of become allies?",
+   "type": "3hop1",
+   "gold_passage": "msq-00449",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 21,
+   "query_entities": [
+    "u s",
+    "people s socialist republic of albania"
+   ],
+   "linked_nodes": [
+    "u  s",
+    "socialist party of albania"
+   ]
+  },
+  {
+   "question_id": "3hop1__373866_5189_63702",
+   "question": "When did the U.S. and the country in effective control of political and military functions of the group the People's Socialist Republic of Albania was a member of become allies?",
+   "type": "3hop1",
+   "gold_passage": "msq-00450",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "u s",
+    "people s socialist republic of albania"
+   ],
+   "linked_nodes": [
+    "u  s",
+    "socialist party of albania"
+   ]
+  },
+  {
+   "question_id": "3hop1__373866_5189_63702",
+   "question": "When did the U.S. and the country in effective control of political and military functions of the group the People's Socialist Republic of Albania was a member of become allies?",
+   "type": "3hop1",
+   "gold_passage": "msq-00451",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "u s",
+    "people s socialist republic of albania"
+   ],
+   "linked_nodes": [
+    "u  s",
+    "socialist party of albania"
+   ]
+  },
+  {
+   "question_id": "4hop2__161602_426860_88460_63559",
+   "question": "When was Burma's name changed to that of the country on the natural boundary between the country that hosted the tournament and the country where That Dam is from?",
+   "type": "4hop2",
+   "gold_passage": "msq-00457",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "burma",
+    "that dam",
+    "the country that hosted the tournament",
+    "the country where that dam is from"
+   ],
+   "linked_nodes": [
+    "burma",
+    "that dam",
+    "host",
+    "that dam"
+   ]
+  },
+  {
+   "question_id": "4hop2__161602_426860_88460_63559",
+   "question": "When was Burma's name changed to that of the country on the natural boundary between the country that hosted the tournament and the country where That Dam is from?",
+   "type": "4hop2",
+   "gold_passage": "msq-00474",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "burma",
+    "that dam",
+    "the country that hosted the tournament",
+    "the country where that dam is from"
+   ],
+   "linked_nodes": [
+    "burma",
+    "that dam",
+    "host",
+    "that dam"
+   ]
+  },
+  {
+   "question_id": "3hop2__9951_20335_9331",
+   "question": "What dissolved the privileges in Poland of the empire that the British sided with against the Ottomans, the Kingdom that acquired some Thuringian territory in 1815, and the Habsburg Monarchy?",
+   "type": "3hop2",
+   "gold_passage": "msq-00479",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 21,
+   "query_entities": [
+    "poland",
+    "british empire",
+    "ottoman empire",
+    "kingdom of prussia",
+    "habsburg monarchy"
+   ],
+   "linked_nodes": [
+    "poland",
+    "british empire",
+    "ottoman empire",
+    "kingdom of prussia",
+    "habsburg monarchy"
+   ]
+  },
+  {
+   "question_id": "3hop2__9951_20335_9331",
+   "question": "What dissolved the privileges in Poland of the empire that the British sided with against the Ottomans, the Kingdom that acquired some Thuringian territory in 1815, and the Habsburg Monarchy?",
+   "type": "3hop2",
+   "gold_passage": "msq-00493",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "poland",
+    "british empire",
+    "ottoman empire",
+    "kingdom of prussia",
+    "habsburg monarchy"
+   ],
+   "linked_nodes": [
+    "poland",
+    "british empire",
+    "ottoman empire",
+    "kingdom of prussia",
+    "habsburg monarchy"
+   ]
+  },
+  {
+   "question_id": "3hop2__9951_20335_9331",
+   "question": "What dissolved the privileges in Poland of the empire that the British sided with against the Ottomans, the Kingdom that acquired some Thuringian territory in 1815, and the Habsburg Monarchy?",
+   "type": "3hop2",
+   "gold_passage": "msq-00494",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "poland",
+    "british empire",
+    "ottoman empire",
+    "kingdom of prussia",
+    "habsburg monarchy"
+   ],
+   "linked_nodes": [
+    "poland",
+    "british empire",
+    "ottoman empire",
+    "kingdom of prussia",
+    "habsburg monarchy"
+   ]
+  },
+  {
+   "question_id": "4hop1__711773_508773_85832_745702",
+   "question": "Who's the son of the Italian navigator who explored the eastern coast of the continent Manuel Balbi was born in?",
+   "type": "4hop1",
+   "gold_passage": "msq-00495",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "manuel balbi",
+    "italy"
+   ],
+   "linked_nodes": [
+    "manuel balbi",
+    "italy"
+   ]
+  },
+  {
+   "question_id": "4hop1__711773_508773_85832_745702",
+   "question": "Who's the son of the Italian navigator who explored the eastern coast of the continent Manuel Balbi was born in?",
+   "type": "4hop1",
+   "gold_passage": "msq-00504",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "manuel balbi",
+    "italy"
+   ],
+   "linked_nodes": [
+    "manuel balbi",
+    "italy"
+   ]
+  },
+  {
+   "question_id": "4hop1__711773_508773_85832_745702",
+   "question": "Who's the son of the Italian navigator who explored the eastern coast of the continent Manuel Balbi was born in?",
+   "type": "4hop1",
+   "gold_passage": "msq-00511",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "manuel balbi",
+    "italy"
+   ],
+   "linked_nodes": [
+    "manuel balbi",
+    "italy"
+   ]
+  },
+  {
+   "question_id": "4hop1__567737_141375_458768_33677",
+   "question": "When was the most recent Bicycle Friendly Community Award given to the city where the company Study in Brown's record label is part of is headquartered?",
+   "type": "4hop1",
+   "gold_passage": "msq-00575",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "bicycle friendly community award",
+    "study in brown",
+    "brown"
+   ],
+   "linked_nodes": [
+    "bicycle friendly community award",
+    "study in brown",
+    "brown"
+   ]
+  },
+  {
+   "question_id": "4hop1__567737_141375_458768_33677",
+   "question": "When was the most recent Bicycle Friendly Community Award given to the city where the company Study in Brown's record label is part of is headquartered?",
+   "type": "4hop1",
+   "gold_passage": "msq-00585",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "bicycle friendly community award",
+    "study in brown",
+    "brown"
+   ],
+   "linked_nodes": [
+    "bicycle friendly community award",
+    "study in brown",
+    "brown"
+   ]
+  },
+  {
+   "question_id": "3hop2__304722_330033_63959",
+   "question": "When was the last time Tony Richard's team beat the 1894-95 FA Cup Winner?",
+   "type": "3hop2",
+   "gold_passage": "msq-00598",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "tony richard",
+    "1894 95 fa cup winner"
+   ],
+   "linked_nodes": [
+    "richard",
+    "1894 95 fa cup"
+   ]
+  },
+  {
+   "question_id": "3hop2__304722_330033_63959",
+   "question": "When was the last time Tony Richard's team beat the 1894-95 FA Cup Winner?",
+   "type": "3hop2",
+   "gold_passage": "msq-00602",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "tony richard",
+    "1894 95 fa cup winner"
+   ],
+   "linked_nodes": [
+    "richard",
+    "1894 95 fa cup"
+   ]
+  },
+  {
+   "question_id": "3hop1__169494_42197_18397",
+   "question": "Where did the arguer that Dmitry Okhotsimsky's country of citizenship had become an imperialist power declare he would intervene in the Korean conflict?",
+   "type": "3hop1",
+   "gold_passage": "msq-00616",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "dmitry okhotsimsky",
+    "korea"
+   ],
+   "linked_nodes": [
+    "dmitry okhotsimsky",
+    "korea"
+   ]
+  },
+  {
+   "question_id": "3hop1__169494_42197_18397",
+   "question": "Where did the arguer that Dmitry Okhotsimsky's country of citizenship had become an imperialist power declare he would intervene in the Korean conflict?",
+   "type": "3hop1",
+   "gold_passage": "msq-00621",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 23,
+   "query_entities": [
+    "dmitry okhotsimsky",
+    "korea"
+   ],
+   "linked_nodes": [
+    "dmitry okhotsimsky",
+    "korea"
+   ]
+  },
+  {
+   "question_id": "2hop__24648_192417",
+   "question": "What is the league of the Carolina Panthers an example of?",
+   "type": "2hop",
+   "gold_passage": "msq-00668",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "carolina panthers",
+    "national football league  nfl"
+   ],
+   "linked_nodes": [
+    "carolina panthers",
+    "national football league"
+   ]
+  },
+  {
+   "question_id": "2hop__819974_129669",
+   "question": "In which state is Póvoa de Santa Iria's municipality located?",
+   "type": "2hop",
+   "gold_passage": "msq-00705",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "p voa de santa iria",
+    "portugal"
+   ],
+   "linked_nodes": [
+    "p voa de santa iria",
+    "portugal"
+   ]
+  },
+  {
+   "question_id": "4hop1__813171_153080_33897_81096",
+   "question": "Who won the indy car race in the largest populated city in the state that the performer of Changes Two is from?",
+   "type": "4hop1",
+   "gold_passage": "msq-00724",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "indy car race",
+    "changes two",
+    "performer of changes two"
+   ],
+   "linked_nodes": [
+    "indy racing league",
+    "changes two",
+    "changes two"
+   ]
+  },
+  {
+   "question_id": "4hop1__813171_153080_33897_81096",
+   "question": "Who won the indy car race in the largest populated city in the state that the performer of Changes Two is from?",
+   "type": "4hop1",
+   "gold_passage": "msq-00727",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 16,
+   "query_entities": [
+    "indy car race",
+    "changes two",
+    "performer of changes two"
+   ],
+   "linked_nodes": [
+    "indy racing league",
+    "changes two",
+    "changes two"
+   ]
+  },
+  {
+   "question_id": "2hop__46376_158105",
+   "question": "Which two features were played up by the highest paid person in the world?",
+   "type": "2hop",
+   "gold_passage": "msq-00779",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "arthur s magazine",
+    "first for women"
+   ],
+   "linked_nodes": [
+    "arthur",
+    "women"
+   ]
+  },
+  {
+   "question_id": "2hop__46376_158105",
+   "question": "Which two features were played up by the highest paid person in the world?",
+   "type": "2hop",
+   "gold_passage": "msq-00792",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 26,
+   "query_entities": [
+    "arthur s magazine",
+    "first for women"
+   ],
+   "linked_nodes": [
+    "arthur",
+    "women"
+   ]
+  },
+  {
+   "question_id": "3hop1__801799_547811_41132",
+   "question": "How many times did plague occur in the birth city of the composer of La fida ninfa?",
+   "type": "3hop1",
+   "gold_passage": "msq-00803",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 21,
+   "query_entities": [
+    "la fida ninfa",
+    "composer of la fida ninfa"
+   ],
+   "linked_nodes": [
+    "la fida ninfa",
+    "la fida ninfa"
+   ]
+  },
+  {
+   "question_id": "4hop1__178366_229349_66759_75165",
+   "question": "There is a state A where Storm of the Century was filmed based on the book by the author who wrote a short story featuring the author of This Is My God. What is the population of state A?",
+   "type": "4hop1",
+   "gold_passage": "msq-00832",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "storm of the century",
+    "this is my god",
+    "a"
+   ],
+   "linked_nodes": [
+    "storm of the century",
+    "this is my god",
+    "a"
+   ]
+  },
+  {
+   "question_id": "4hop1__178366_229349_66759_75165",
+   "question": "There is a state A where Storm of the Century was filmed based on the book by the author who wrote a short story featuring the author of This Is My God. What is the population of state A?",
+   "type": "4hop1",
+   "gold_passage": "msq-00833",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "storm of the century",
+    "this is my god",
+    "a"
+   ],
+   "linked_nodes": [
+    "storm of the century",
+    "this is my god",
+    "a"
+   ]
+  },
+  {
+   "question_id": "3hop1__857_846_7791",
+   "question": "How many parties rule the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+   "type": "3hop1",
+   "gold_passage": "msq-00285",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "yongle emperor",
+    "first for women",
+    "arthur s magazine"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "women",
+    "arthur"
+   ]
+  },
+  {
+   "question_id": "3hop1__857_846_7791",
+   "question": "How many parties rule the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+   "type": "3hop1",
+   "gold_passage": "msq-00277",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "yongle emperor",
+    "first for women",
+    "arthur s magazine"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "women",
+    "arthur"
+   ]
+  },
+  {
+   "question_id": "3hop1__857_846_7791",
+   "question": "How many parties rule the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+   "type": "3hop1",
+   "gold_passage": "msq-00836",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "yongle emperor",
+    "first for women",
+    "arthur s magazine"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "women",
+    "arthur"
+   ]
+  },
+  {
+   "question_id": "2hop__511176_22458",
+   "question": "What does the acronym of the organization Danish Football Union is part of stand for?",
+   "type": "2hop",
+   "gold_passage": "msq-00850",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "danish football union",
+    "dbu  danish football union"
+   ],
+   "linked_nodes": [
+    "danish football association",
+    "danish football association"
+   ]
+  },
+  {
+   "question_id": "3hop1__617062_127905_86588",
+   "question": "What is the longest home run in the history of the league that Jim Wilson's team is a part of?",
+   "type": "3hop1",
+   "gold_passage": "msq-00887",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "jim wilson",
+    "the league"
+   ],
+   "linked_nodes": [
+    "jim wilson",
+    "league"
+   ]
+  },
+  {
+   "question_id": "3hop1__617062_127905_86588",
+   "question": "What is the longest home run in the history of the league that Jim Wilson's team is a part of?",
+   "type": "3hop1",
+   "gold_passage": "msq-00892",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "jim wilson",
+    "the league"
+   ],
+   "linked_nodes": [
+    "jim wilson",
+    "league"
+   ]
+  },
+  {
+   "question_id": "2hop__85463_54688",
+   "question": "What type of government did North Korea have during the conflict when UN troops approached the Yalu River?",
+   "type": "2hop",
+   "gold_passage": "msq-00927",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "north korea",
+    "un",
+    "yalu river"
+   ],
+   "linked_nodes": [
+    "north korea",
+    "un",
+    "yalu river"
+   ]
+  },
+  {
+   "question_id": "2hop__85463_54688",
+   "question": "What type of government did North Korea have during the conflict when UN troops approached the Yalu River?",
+   "type": "2hop",
+   "gold_passage": "msq-00928",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "north korea",
+    "un",
+    "yalu river"
+   ],
+   "linked_nodes": [
+    "north korea",
+    "un",
+    "yalu river"
+   ]
+  },
+  {
+   "question_id": "2hop__363216_787353",
+   "question": "Where is the headquarters of the 1st Combat Communication Squadron located?",
+   "type": "2hop",
+   "gold_passage": "msq-00951",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "1st combat communication squadron"
+   ],
+   "linked_nodes": [
+    "1st combat communications squadron"
+   ]
+  },
+  {
+   "question_id": "3hop1__102087_214799_259594",
+   "question": "What is the three letter abbreviation for the country, which maintains border troops, that claims Bernd Baumgart as a citizen?",
+   "type": "3hop1",
+   "gold_passage": "msq-00960",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "bernd baumgart",
+    "country"
+   ],
+   "linked_nodes": [
+    "bernd baumgart",
+    "country"
+   ]
+  },
+  {
+   "question_id": "3hop1__307152_400692_51423",
+   "question": "What is the name of the castle in the city where the performer of Fall was born?",
+   "type": "3hop1",
+   "gold_passage": "msq-00978",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "fall",
+    "city",
+    "castle"
+   ],
+   "linked_nodes": [
+    "fall",
+    "city",
+    "a castle"
+   ]
+  },
+  {
+   "question_id": "3hop1__307152_400692_51423",
+   "question": "What is the name of the castle in the city where the performer of Fall was born?",
+   "type": "3hop1",
+   "gold_passage": "msq-00987",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "fall",
+    "city",
+    "castle"
+   ],
+   "linked_nodes": [
+    "fall",
+    "city",
+    "a castle"
+   ]
+  },
+  {
+   "question_id": "4hop1__58323_375563_161848_44231",
+   "question": "During WW2, who was the leader of the country near the country of citizenship of the writer of The Book Thief?",
+   "type": "4hop1",
+   "gold_passage": "msq-01019",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "the book thief",
+    "ww2",
+    "germany"
+   ],
+   "linked_nodes": [
+    "the book thief",
+    "world war two period",
+    "germany"
+   ]
+  },
+  {
+   "question_id": "4hop1__58323_375563_161848_44231",
+   "question": "During WW2, who was the leader of the country near the country of citizenship of the writer of The Book Thief?",
+   "type": "4hop1",
+   "gold_passage": "msq-01024",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "the book thief",
+    "ww2",
+    "germany"
+   ],
+   "linked_nodes": [
+    "the book thief",
+    "world war two period",
+    "germany"
+   ]
+  },
+  {
+   "question_id": "4hop1__58323_375563_161848_44231",
+   "question": "During WW2, who was the leader of the country near the country of citizenship of the writer of The Book Thief?",
+   "type": "4hop1",
+   "gold_passage": "msq-01030",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "the book thief",
+    "ww2",
+    "germany"
+   ],
+   "linked_nodes": [
+    "the book thief",
+    "world war two period",
+    "germany"
+   ]
+  },
+  {
+   "question_id": "3hop1__475351_160713_77246",
+   "question": "In the Arabic dictionary, what's the meaning of the word for the majority religion in the area of British India that became India when Dourkhan's country was created?",
+   "type": "3hop1",
+   "gold_passage": "msq-00158",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 25,
+   "query_entities": [
+    "arabic dictionary",
+    "british india",
+    "india",
+    "dourkhan s country"
+   ],
+   "linked_nodes": [
+    "arabic",
+    "british india",
+    "india",
+    "dourkhan"
+   ]
+  },
+  {
+   "question_id": "3hop1__475351_160713_77246",
+   "question": "In the Arabic dictionary, what's the meaning of the word for the majority religion in the area of British India that became India when Dourkhan's country was created?",
+   "type": "3hop1",
+   "gold_passage": "msq-00166",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "arabic dictionary",
+    "british india",
+    "india",
+    "dourkhan s country"
+   ],
+   "linked_nodes": [
+    "arabic",
+    "british india",
+    "india",
+    "dourkhan"
+   ]
+  },
+  {
+   "question_id": "4hop1__88342_49853_128008_86588",
+   "question": "What's the longest homer in the history of the league where the team with the most titles from the event after which they give out the MLB MVP award plays?",
+   "type": "4hop1",
+   "gold_passage": "msq-00892",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "mlb",
+    "mvp award",
+    "league"
+   ],
+   "linked_nodes": [
+    "mlb",
+    "mvp",
+    "league"
+   ]
+  },
+  {
+   "question_id": "4hop1__88342_49853_128008_86588",
+   "question": "What's the longest homer in the history of the league where the team with the most titles from the event after which they give out the MLB MVP award plays?",
+   "type": "4hop1",
+   "gold_passage": "msq-00359",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "mlb",
+    "mvp award",
+    "league"
+   ],
+   "linked_nodes": [
+    "mlb",
+    "mvp",
+    "league"
+   ]
+  },
+  {
+   "question_id": "4hop1__88342_49853_128008_86588",
+   "question": "What's the longest homer in the history of the league where the team with the most titles from the event after which they give out the MLB MVP award plays?",
+   "type": "4hop1",
+   "gold_passage": "msq-01100",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "mlb",
+    "mvp award",
+    "league"
+   ],
+   "linked_nodes": [
+    "mlb",
+    "mvp",
+    "league"
+   ]
+  },
+  {
+   "question_id": "2hop__347652_47134",
+   "question": "What is the mascot of the institution that owns Memorial Union?",
+   "type": "2hop",
+   "gold_passage": "msq-01149",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "memorial union"
+   ],
+   "linked_nodes": [
+    "memorial union"
+   ]
+  },
+  {
+   "question_id": "4hop1__145422_698949_157828_162309",
+   "question": "When did the country, that has the original language of the film named after Vladimir Karalić's birthplace as a co-official language, first attend the Olympics as an independent team?",
+   "type": "4hop1",
+   "gold_passage": "msq-01178",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "vladimir karali",
+    "olympics"
+   ],
+   "linked_nodes": [
+    "vladimir karali",
+    "summer olympics"
+   ]
+  },
+  {
+   "question_id": "4hop1__145422_698949_157828_162309",
+   "question": "When did the country, that has the original language of the film named after Vladimir Karalić's birthplace as a co-official language, first attend the Olympics as an independent team?",
+   "type": "4hop1",
+   "gold_passage": "msq-01188",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "vladimir karali",
+    "olympics"
+   ],
+   "linked_nodes": [
+    "vladimir karali",
+    "summer olympics"
+   ]
+  },
+  {
+   "question_id": "4hop1__145422_698949_157828_162309",
+   "question": "When did the country, that has the original language of the film named after Vladimir Karalić's birthplace as a co-official language, first attend the Olympics as an independent team?",
+   "type": "4hop1",
+   "gold_passage": "msq-01194",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "vladimir karali",
+    "olympics"
+   ],
+   "linked_nodes": [
+    "vladimir karali",
+    "summer olympics"
+   ]
+  },
+  {
+   "question_id": "2hop__35418_22458",
+   "question": "What does the acronym of the organization that said there is no historical connection to association football with any other game outside of Europe stand for?",
+   "type": "2hop",
+   "gold_passage": "msq-00850",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "fifa"
+   ],
+   "linked_nodes": [
+    "fifa"
+   ]
+  },
+  {
+   "question_id": "3hop1__694534_160088_73916",
+   "question": "What is the average yearly income for a person of the same nationality as the creator of MacGruder and Loud?",
+   "type": "3hop1",
+   "gold_passage": "msq-01232",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "macgruder and loud",
+    "creator of macgruder and loud"
+   ],
+   "linked_nodes": [
+    "macgruder and loud",
+    "macgruder and loud"
+   ]
+  },
+  {
+   "question_id": "2hop__16581_16569",
+   "question": "What tribe did the wife of the person who first brought postal service to Umayyad lands belong to?",
+   "type": "2hop",
+   "gold_passage": "msq-01251",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "umayyad",
+    "the person who first brought postal service to umayyad lands"
+   ],
+   "linked_nodes": [
+    "umayyads",
+    "umayyad family"
+   ]
+  },
+  {
+   "question_id": "2hop__17455_21567",
+   "question": "Who introduced a system of musical notation used in the region the Romans aimed to re-bolster influence in after the Second Punic war in the 14th century?",
+   "type": "2hop",
+   "gold_passage": "msq-01275",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "romans",
+    "second punic war",
+    "14th century"
+   ],
+   "linked_nodes": [
+    "romans",
+    "second punic war",
+    "14th century"
+   ]
+  },
+  {
+   "question_id": "4hop1__343844_17130_70784_61381",
+   "question": "When was the country established that lies immediately north of the Persian Gulf and the region where the country containing Urim is located?",
+   "type": "4hop1",
+   "gold_passage": "msq-00412",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 25,
+   "query_entities": [
+    "persian gulf",
+    "urim"
+   ],
+   "linked_nodes": [
+    "persian gulf",
+    "uri"
+   ]
+  },
+  {
+   "question_id": "4hop1__343844_17130_70784_61381",
+   "question": "When was the country established that lies immediately north of the Persian Gulf and the region where the country containing Urim is located?",
+   "type": "4hop1",
+   "gold_passage": "msq-00407",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "persian gulf",
+    "urim"
+   ],
+   "linked_nodes": [
+    "persian gulf",
+    "uri"
+   ]
+  },
+  {
+   "question_id": "4hop1__343844_17130_70784_61381",
+   "question": "When was the country established that lies immediately north of the Persian Gulf and the region where the country containing Urim is located?",
+   "type": "4hop1",
+   "gold_passage": "msq-00411",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 19,
+   "query_entities": [
+    "persian gulf",
+    "urim"
+   ],
+   "linked_nodes": [
+    "persian gulf",
+    "uri"
+   ]
+  },
+  {
+   "question_id": "4hop1__343844_17130_70784_61381",
+   "question": "When was the country established that lies immediately north of the Persian Gulf and the region where the country containing Urim is located?",
+   "type": "4hop1",
+   "gold_passage": "msq-01290",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "persian gulf",
+    "urim"
+   ],
+   "linked_nodes": [
+    "persian gulf",
+    "uri"
+   ]
+  },
+  {
+   "question_id": "2hop__35686_58556",
+   "question": "What is the food safety system of the antibiotic approval agency known as?",
+   "type": "2hop",
+   "gold_passage": "msq-01292",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "antibiotic approval agency"
+   ],
+   "linked_nodes": [
+    "antibiotic"
+   ]
+  },
+  {
+   "question_id": "2hop__35686_58556",
+   "question": "What is the food safety system of the antibiotic approval agency known as?",
+   "type": "2hop",
+   "gold_passage": "msq-01306",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "antibiotic approval agency"
+   ],
+   "linked_nodes": [
+    "antibiotic"
+   ]
+  },
+  {
+   "question_id": "3hop1__786067_228453_10972",
+   "question": "When did the city that headquarters the manufacturer of McAfee's benchmark elect its first black Mayor?",
+   "type": "3hop1",
+   "gold_passage": "msq-01323",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 4,
+   "query_entities": [
+    "mcafee",
+    "the city of santa clara",
+    "santa clara"
+   ],
+   "linked_nodes": [
+    "mcafee s benchmark",
+    "san jose",
+    "san jose"
+   ]
+  },
+  {
+   "question_id": "3hop1__786067_228453_10972",
+   "question": "When did the city that headquarters the manufacturer of McAfee's benchmark elect its first black Mayor?",
+   "type": "3hop1",
+   "gold_passage": "msq-01328",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "mcafee",
+    "the city of santa clara",
+    "santa clara"
+   ],
+   "linked_nodes": [
+    "mcafee s benchmark",
+    "san jose",
+    "san jose"
+   ]
+  },
+  {
+   "question_id": "4hop1__271272_508773_85832_745702",
+   "question": "What is the name of the child of the Italian navigator who sailed for England and explored the east coast of the continent Francisco Vázquez' birthplace is located?",
+   "type": "4hop1",
+   "gold_passage": "msq-00511",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "francisco v zquez",
+    "england",
+    "italy"
+   ],
+   "linked_nodes": [
+    "francisco h  v zquez",
+    "england",
+    "italy"
+   ]
+  },
+  {
+   "question_id": "4hop1__271272_508773_85832_745702",
+   "question": "What is the name of the child of the Italian navigator who sailed for England and explored the east coast of the continent Francisco Vázquez' birthplace is located?",
+   "type": "4hop1",
+   "gold_passage": "msq-00504",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "francisco v zquez",
+    "england",
+    "italy"
+   ],
+   "linked_nodes": [
+    "francisco h  v zquez",
+    "england",
+    "italy"
+   ]
+  },
+  {
+   "question_id": "4hop1__271272_508773_85832_745702",
+   "question": "What is the name of the child of the Italian navigator who sailed for England and explored the east coast of the continent Francisco Vázquez' birthplace is located?",
+   "type": "4hop1",
+   "gold_passage": "msq-00495",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "francisco v zquez",
+    "england",
+    "italy"
+   ],
+   "linked_nodes": [
+    "francisco h  v zquez",
+    "england",
+    "italy"
+   ]
+  },
+  {
+   "question_id": "3hop2__132957_379231_40768",
+   "question": "When did Nissan, the Acura Legend maker and the Scion xD manufacturer open US assembly plants?",
+   "type": "3hop2",
+   "gold_passage": "msq-00350",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "nissan",
+    "acura",
+    "scion"
+   ],
+   "linked_nodes": [
+    "nissan",
+    "acura",
+    "scion"
+   ]
+  },
+  {
+   "question_id": "3hop2__132957_379231_40768",
+   "question": "When did Nissan, the Acura Legend maker and the Scion xD manufacturer open US assembly plants?",
+   "type": "3hop2",
+   "gold_passage": "msq-00354",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "nissan",
+    "acura",
+    "scion"
+   ],
+   "linked_nodes": [
+    "nissan",
+    "acura",
+    "scion"
+   ]
+  },
+  {
+   "question_id": "4hop1__342858_131850_33952_33939",
+   "question": "What was the population in 1900 of the second largest city in the US state having the Library District of the county containing Yuma?",
+   "type": "4hop1",
+   "gold_passage": "msq-01363",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "us",
+    "yuma",
+    "library district",
+    "yuma county"
+   ],
+   "linked_nodes": [
+    "us",
+    "yuma",
+    "library district",
+    "yuma county"
+   ]
+  },
+  {
+   "question_id": "4hop1__342858_131850_33952_33939",
+   "question": "What was the population in 1900 of the second largest city in the US state having the Library District of the county containing Yuma?",
+   "type": "4hop1",
+   "gold_passage": "msq-01369",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 16,
+   "query_entities": [
+    "us",
+    "yuma",
+    "library district",
+    "yuma county"
+   ],
+   "linked_nodes": [
+    "us",
+    "yuma",
+    "library district",
+    "yuma county"
+   ]
+  },
+  {
+   "question_id": "2hop__12039_11957",
+   "question": "What geological event caused the foundations of the land beneath the city where most university graduates stay after acquiring a degree?",
+   "type": "2hop",
+   "gold_passage": "msq-01381",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 18,
+   "query_entities": [
+    "cambridge",
+    "oxford"
+   ],
+   "linked_nodes": [
+    "cambridge",
+    "oxford"
+   ]
+  },
+  {
+   "question_id": "2hop__12039_11957",
+   "question": "What geological event caused the foundations of the land beneath the city where most university graduates stay after acquiring a degree?",
+   "type": "2hop",
+   "gold_passage": "msq-01390",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "cambridge",
+    "oxford"
+   ],
+   "linked_nodes": [
+    "cambridge",
+    "oxford"
+   ]
+  },
+  {
+   "question_id": "4hop2__105527_39078_8987_8974",
+   "question": "A country's military branch, the equivalent of which in the US helped the Old West's local police, was unprepared for the invasion of the country that developed the ZH-29. The unprepared country was the only communist country to have an embassy where?",
+   "type": "4hop2",
+   "gold_passage": "msq-01411",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "us",
+    "old west",
+    "zh 29",
+    "china"
+   ],
+   "linked_nodes": [
+    "us",
+    "american old west",
+    "zh 29",
+    "china"
+   ]
+  },
+  {
+   "question_id": "4hop2__105527_39078_8987_8974",
+   "question": "A country's military branch, the equivalent of which in the US helped the Old West's local police, was unprepared for the invasion of the country that developed the ZH-29. The unprepared country was the only communist country to have an embassy where?",
+   "type": "4hop2",
+   "gold_passage": "msq-01413",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "us",
+    "old west",
+    "zh 29",
+    "china"
+   ],
+   "linked_nodes": [
+    "us",
+    "american old west",
+    "zh 29",
+    "china"
+   ]
+  },
+  {
+   "question_id": "2hop__10620_79092",
+   "question": "The volcano, named after the legendary King featured in Historia Regum Britanniae, last erupted when?",
+   "type": "2hop",
+   "gold_passage": "msq-01433",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "king",
+    "historia regum britanniae"
+   ],
+   "linked_nodes": [
+    "king",
+    "historia regum britanniae"
+   ]
+  },
+  {
+   "question_id": "3hop2__89854_90327_76291",
+   "question": "When did the party that hold the majority in the House of Reps take control of the branch that approves members of the American cabinet?",
+   "type": "3hop2",
+   "gold_passage": "msq-00182",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "house of representatives",
+    "american cabinet"
+   ],
+   "linked_nodes": [
+    "house of representatives",
+    "cabinet of the united states"
+   ]
+  },
+  {
+   "question_id": "3hop2__89854_90327_76291",
+   "question": "When did the party that hold the majority in the House of Reps take control of the branch that approves members of the American cabinet?",
+   "type": "3hop2",
+   "gold_passage": "msq-00185",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "house of representatives",
+    "american cabinet"
+   ],
+   "linked_nodes": [
+    "house of representatives",
+    "cabinet of the united states"
+   ]
+  },
+  {
+   "question_id": "3hop1__17192_78396_54865",
+   "question": "When were the American colonies lost by the country that owned the region that secured southern Lebanon in 1978, before it achieved country status?",
+   "type": "3hop1",
+   "gold_passage": "msq-01465",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 23,
+   "query_entities": [
+    "american colonies",
+    "lebanon",
+    "1978"
+   ],
+   "linked_nodes": [
+    "british america",
+    "lebanon",
+    "1978"
+   ]
+  },
+  {
+   "question_id": "3hop1__17192_78396_54865",
+   "question": "When were the American colonies lost by the country that owned the region that secured southern Lebanon in 1978, before it achieved country status?",
+   "type": "3hop1",
+   "gold_passage": "msq-01476",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "american colonies",
+    "lebanon",
+    "1978"
+   ],
+   "linked_nodes": [
+    "british america",
+    "lebanon",
+    "1978"
+   ]
+  },
+  {
+   "question_id": "3hop1__662413_42197_18397",
+   "question": "Where did the arguer that Kirill Eskov's country of citizenship had become an imperialist power declare he would intervene in the Korean conflict?",
+   "type": "3hop1",
+   "gold_passage": "msq-00616",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "kirill eskov",
+    "korea"
+   ],
+   "linked_nodes": [
+    "kirill eskov",
+    "korea"
+   ]
+  },
+  {
+   "question_id": "3hop1__662413_42197_18397",
+   "question": "Where did the arguer that Kirill Eskov's country of citizenship had become an imperialist power declare he would intervene in the Korean conflict?",
+   "type": "3hop1",
+   "gold_passage": "msq-00621",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 23,
+   "query_entities": [
+    "kirill eskov",
+    "korea"
+   ],
+   "linked_nodes": [
+    "kirill eskov",
+    "korea"
+   ]
+  },
+  {
+   "question_id": "3hop1__31995_24918_24939",
+   "question": "The leader visiting where Steven Spielberg's grandparents are from met with whom on November 22?",
+   "type": "3hop1",
+   "gold_passage": "msq-01507",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "steven spielberg",
+    "november 22"
+   ],
+   "linked_nodes": [
+    "steven spielberg",
+    "november 21"
+   ]
+  },
+  {
+   "question_id": "3hop1__31995_24918_24939",
+   "question": "The leader visiting where Steven Spielberg's grandparents are from met with whom on November 22?",
+   "type": "3hop1",
+   "gold_passage": "msq-01514",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 20,
+   "query_entities": [
+    "steven spielberg",
+    "november 22"
+   ],
+   "linked_nodes": [
+    "steven spielberg",
+    "november 21"
+   ]
+  },
+  {
+   "question_id": "2hop__52283_75184",
+   "question": "Who play's Marty's girlfriend in back to the future?",
+   "type": "2hop",
+   "gold_passage": "msq-01553",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "marty s girlfriend",
+    "jennifer parker"
+   ],
+   "linked_nodes": [
+    "marty jr",
+    "jennifer parker"
+   ]
+  },
+  {
+   "question_id": "2hop__10515_21567",
+   "question": "Who introduced a system of musical notation in the 14th century that is used in the area where most of the invasion of the eastern Roman Empire took place?",
+   "type": "2hop",
+   "gold_passage": "msq-01275",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "14th century",
+    "eastern roman empire"
+   ],
+   "linked_nodes": [
+    "14th century",
+    "eastern roman empire"
+   ]
+  },
+  {
+   "question_id": "2hop__59612_50883",
+   "question": "The London broil cut comes from a country with an emergency response guidebook with response guides in which section?",
+   "type": "2hop",
+   "gold_passage": "msq-01589",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "london",
+    "emergency response guidebook"
+   ],
+   "linked_nodes": [
+    "london",
+    "emergency response guidebook"
+   ]
+  },
+  {
+   "question_id": "4hop3__862_846_613770_7713",
+   "question": "How long was the place where the Yongle Emperor greeted who the Ming court thought representatives were sent by the capitol of the city in which Guangling District is located?",
+   "type": "4hop3",
+   "gold_passage": "msq-01592",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "yongle emperor",
+    "guangling district",
+    "ming court",
+    "capitol of the city in which guangling district is located"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "guangling district",
+    "ming court",
+    "guangling district"
+   ]
+  },
+  {
+   "question_id": "4hop3__862_846_613770_7713",
+   "question": "How long was the place where the Yongle Emperor greeted who the Ming court thought representatives were sent by the capitol of the city in which Guangling District is located?",
+   "type": "4hop3",
+   "gold_passage": "msq-01594",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 26,
+   "query_entities": [
+    "yongle emperor",
+    "guangling district",
+    "ming court",
+    "capitol of the city in which guangling district is located"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "guangling district",
+    "ming court",
+    "guangling district"
+   ]
+  },
+  {
+   "question_id": "2hop__575188_342798",
+   "question": "Who is the child of Mahmoud Mirza's father?",
+   "type": "2hop",
+   "gold_passage": "msq-01632",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "mahmoud mirza"
+   ],
+   "linked_nodes": [
+    "mahmoud mirza"
+   ]
+  },
+  {
+   "question_id": "3hop1__9285_5188_63702",
+   "question": "When did the country where the top-ranking Warsaw Pact operatives originated, despite its being headquartered in the nation known as the nobilities commonwealth, become allies with the US?",
+   "type": "3hop1",
+   "gold_passage": "msq-01691",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "warsaw pact",
+    "us",
+    "poland"
+   ],
+   "linked_nodes": [
+    "warsaw pact",
+    "us",
+    "poland"
+   ]
+  },
+  {
+   "question_id": "3hop1__9285_5188_63702",
+   "question": "When did the country where the top-ranking Warsaw Pact operatives originated, despite its being headquartered in the nation known as the nobilities commonwealth, become allies with the US?",
+   "type": "3hop1",
+   "gold_passage": "msq-00449",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 21,
+   "query_entities": [
+    "warsaw pact",
+    "us",
+    "poland"
+   ],
+   "linked_nodes": [
+    "warsaw pact",
+    "us",
+    "poland"
+   ]
+  },
+  {
+   "question_id": "3hop1__103180_214799_259594",
+   "question": "What is the country of the border troops of the country of the literature of the country Wilfried Grobner was in?",
+   "type": "3hop1",
+   "gold_passage": "msq-00960",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "wilfried grobner",
+    "austria"
+   ],
+   "linked_nodes": [
+    "wilfried gr bner",
+    "austria"
+   ]
+  },
+  {
+   "question_id": "3hop1__103180_214799_259594",
+   "question": "What is the country of the border troops of the country of the literature of the country Wilfried Grobner was in?",
+   "type": "3hop1",
+   "gold_passage": "msq-00961",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "wilfried grobner",
+    "austria"
+   ],
+   "linked_nodes": [
+    "wilfried gr bner",
+    "austria"
+   ]
+  },
+  {
+   "question_id": "3hop1__838590_831637_91775",
+   "question": "What does seal stand for in the U.S. military branch that operates a list of destroyer classes and the USS Stag?",
+   "type": "3hop1",
+   "gold_passage": "msq-01732",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "u s  military",
+    "uss stag",
+    "destroyer classes"
+   ],
+   "linked_nodes": [
+    "u s  military",
+    "uss stag  aw 1",
+    "destroyer leaders"
+   ]
+  },
+  {
+   "question_id": "2hop__504464_708278",
+   "question": "Who was the company preceding Metalmark Capital named after?",
+   "type": "2hop",
+   "gold_passage": "msq-01759",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "metalmark capital"
+   ],
+   "linked_nodes": [
+    "metalmark capital"
+   ]
+  },
+  {
+   "question_id": "2hop__242938_18803",
+   "question": "What did M. King Hubbert's employer announce it was in the process of doing in April 2010?",
+   "type": "2hop",
+   "gold_passage": "msq-01799",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "m  king hubbert"
+   ],
+   "linked_nodes": [
+    "m  king hubbert"
+   ]
+  },
+  {
+   "question_id": "3hop1__390673_228453_10972",
+   "question": "When did the headquarters city of Kentucky Tavern's manufacturer elect its first black mayor?",
+   "type": "3hop1",
+   "gold_passage": "msq-01323",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 4,
+   "query_entities": [
+    "kentucky tavern",
+    "first black mayor",
+    "kentucky"
+   ],
+   "linked_nodes": [
+    "kentucky tavern",
+    "white mayors since after the civil rights movement",
+    "kentucky"
+   ]
+  },
+  {
+   "question_id": "3hop2__20335_8533_9331",
+   "question": "What dissolved the privileges of the empire using Pan-Slavism as a political tool, the kingdom acquiring some Thuringian territory or Habsburg Monarchy?",
+   "type": "3hop2",
+   "gold_passage": "msq-00494",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "pan slavism",
+    "thuringian",
+    "habsburg monarchy"
+   ],
+   "linked_nodes": [
+    "pan slavism",
+    "thuringia",
+    "habsburg monarchy"
+   ]
+  },
+  {
+   "question_id": "3hop2__831456_223623_162182",
+   "question": "In what region of the country where Sa Thay is located is John Phan's birthplace?",
+   "type": "3hop2",
+   "gold_passage": "msq-01818",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "sa thay",
+    "john phan"
+   ],
+   "linked_nodes": [
+    "sa kaeo",
+    "john phan"
+   ]
+  },
+  {
+   "question_id": "3hop2__831456_223623_162182",
+   "question": "In what region of the country where Sa Thay is located is John Phan's birthplace?",
+   "type": "3hop2",
+   "gold_passage": "msq-01822",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "sa thay",
+    "john phan"
+   ],
+   "linked_nodes": [
+    "sa kaeo",
+    "john phan"
+   ]
+  },
+  {
+   "question_id": "4hop2__797545_14670_8987_8974",
+   "question": "A country's military branch, which in the US contains the Air Defense Artillery, was unprepared for the invasion of the country whose ccTLD was \".cs\". The unprepared country was the only communist country to have an embassy where?",
+   "type": "4hop2",
+   "gold_passage": "msq-01411",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "us",
+    "air defense artillery",
+    "cs",
+    "country",
+    "embassy"
+   ],
+   "linked_nodes": [
+    "us",
+    "air defense artillery",
+    "cs",
+    "country",
+    "chinese embassy"
+   ]
+  },
+  {
+   "question_id": "4hop2__797545_14670_8987_8974",
+   "question": "A country's military branch, which in the US contains the Air Defense Artillery, was unprepared for the invasion of the country whose ccTLD was \".cs\". The unprepared country was the only communist country to have an embassy where?",
+   "type": "4hop2",
+   "gold_passage": "msq-01413",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "us",
+    "air defense artillery",
+    "cs",
+    "country",
+    "embassy"
+   ],
+   "linked_nodes": [
+    "us",
+    "air defense artillery",
+    "cs",
+    "country",
+    "chinese embassy"
+   ]
+  },
+  {
+   "question_id": "2hop__73069_88165",
+   "question": "Who did the person considered the founder of three major monotheistic religions marry after the death of Sarah?",
+   "type": "2hop",
+   "gold_passage": "msq-01899",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "sarah",
+    "abraham"
+   ],
+   "linked_nodes": [
+    "sarah",
+    "abraham"
+   ]
+  },
+  {
+   "question_id": "3hop1__847420_720378_15538",
+   "question": "When did the state, that contains the county where Elmo is found, reinstate the death penalty?",
+   "type": "3hop1",
+   "gold_passage": "msq-01945",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "elmo",
+    "state",
+    "county"
+   ],
+   "linked_nodes": [
+    "elmo",
+    "state",
+    "at the 2010 census"
+   ]
+  },
+  {
+   "question_id": "3hop1__847420_720378_15538",
+   "question": "When did the state, that contains the county where Elmo is found, reinstate the death penalty?",
+   "type": "3hop1",
+   "gold_passage": "msq-01948",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "elmo",
+    "state",
+    "county"
+   ],
+   "linked_nodes": [
+    "elmo",
+    "state",
+    "at the 2010 census"
+   ]
+  },
+  {
+   "question_id": "2hop__56806_7298",
+   "question": "What pop artist started his career on adult contemporary radio along with the subject of the song The One That Got Away?",
+   "type": "2hop",
+   "gold_passage": "msq-01959",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 18,
+   "query_entities": [
+    "katy perry",
+    "kesha",
+    "lady gaga",
+    "britney spears",
+    "justin bieber",
+    "katy perry"
+   ],
+   "linked_nodes": [
+    "katy perry",
+    "akshay kapoor",
+    "lady gaga",
+    "britney spears",
+    "katy perry"
+   ]
+  },
+  {
+   "question_id": "2hop__53937_92673",
+   "question": "Where is the place where Rudolph the red-nosed reindeer lives on the world map?",
+   "type": "2hop",
+   "gold_passage": "msq-01973",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "rudolph the red nosed reindeer"
+   ],
+   "linked_nodes": [
+    "rudolph the red   nosed reindeer"
+   ]
+  },
+  {
+   "question_id": "2hop__53937_92673",
+   "question": "Where is the place where Rudolph the red-nosed reindeer lives on the world map?",
+   "type": "2hop",
+   "gold_passage": "msq-01975",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "rudolph the red nosed reindeer"
+   ],
+   "linked_nodes": [
+    "rudolph the red   nosed reindeer"
+   ]
+  },
+  {
+   "question_id": "4hop1__39871_314549_131976_56103",
+   "question": "When do hurricanes occur in the ocean that borders the state where Williamsburg, Main Street Station and another share a track?",
+   "type": "4hop1",
+   "gold_passage": "msq-01998",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "williamsburg",
+    "main street station"
+   ],
+   "linked_nodes": [
+    "williamsburg",
+    "main street station"
+   ]
+  },
+  {
+   "question_id": "4hop1__39871_314549_131976_56103",
+   "question": "When do hurricanes occur in the ocean that borders the state where Williamsburg, Main Street Station and another share a track?",
+   "type": "4hop1",
+   "gold_passage": "msq-02003",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "williamsburg",
+    "main street station"
+   ],
+   "linked_nodes": [
+    "williamsburg",
+    "main street station"
+   ]
+  },
+  {
+   "question_id": "3hop1__465684_160545_60577",
+   "question": "Where did they film The Beach in the country where Bodindecha died?",
+   "type": "3hop1",
+   "gold_passage": "msq-02065",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "the beach",
+    "bodindecha"
+   ],
+   "linked_nodes": [
+    "beach",
+    "bodindecha"
+   ]
+  },
+  {
+   "question_id": "3hop1__465684_160545_60577",
+   "question": "Where did they film The Beach in the country where Bodindecha died?",
+   "type": "3hop1",
+   "gold_passage": "msq-02068",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "the beach",
+    "bodindecha"
+   ],
+   "linked_nodes": [
+    "beach",
+    "bodindecha"
+   ]
+  },
+  {
+   "question_id": "3hop1__390673_228453_86925",
+   "question": "What is the manufacturer of the Kentucky Tavern headquarters location saints symbol called?",
+   "type": "3hop1",
+   "gold_passage": "msq-02092",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "kentucky tavern",
+    "saints"
+   ],
+   "linked_nodes": [
+    "kentucky tavern",
+    "saints"
+   ]
+  },
+  {
+   "question_id": "3hop1__390673_228453_86925",
+   "question": "What is the manufacturer of the Kentucky Tavern headquarters location saints symbol called?",
+   "type": "3hop1",
+   "gold_passage": "msq-01323",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 4,
+   "query_entities": [
+    "kentucky tavern",
+    "saints"
+   ],
+   "linked_nodes": [
+    "kentucky tavern",
+    "saints"
+   ]
+  },
+  {
+   "question_id": "3hop2__569322_467331_162182",
+   "question": "In what region of the country of S-Fone is the location of the administrative territorial entity of Zone 5 Military Museum located?",
+   "type": "3hop2",
+   "gold_passage": "msq-01818",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "s fone",
+    "zone 5 military museum"
+   ],
+   "linked_nodes": [
+    "s fone",
+    "zone 5 military museum"
+   ]
+  },
+  {
+   "question_id": "3hop1__285585_538202_84283",
+   "question": "Who is the owner of the record label of the performer of Groovy Little Summer Song?",
+   "type": "3hop1",
+   "gold_passage": "msq-02140",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "groovy little summer song"
+   ],
+   "linked_nodes": [
+    "groovy little summer song"
+   ]
+  },
+  {
+   "question_id": "4hop1__341777_508773_85832_745702",
+   "question": "Who was the child of the Italian navigator who sailed for England, and explored the eastern coast of the continent where the birthplace of Eduardo Cuervo is found?",
+   "type": "4hop1",
+   "gold_passage": "msq-00504",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "eduardo cuervo",
+    "italy",
+    "england"
+   ],
+   "linked_nodes": [
+    "eduardo cuervo",
+    "italy",
+    "england"
+   ]
+  },
+  {
+   "question_id": "4hop1__341777_508773_85832_745702",
+   "question": "Who was the child of the Italian navigator who sailed for England, and explored the eastern coast of the continent where the birthplace of Eduardo Cuervo is found?",
+   "type": "4hop1",
+   "gold_passage": "msq-00495",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "eduardo cuervo",
+    "italy",
+    "england"
+   ],
+   "linked_nodes": [
+    "eduardo cuervo",
+    "italy",
+    "england"
+   ]
+  },
+  {
+   "question_id": "4hop1__341777_508773_85832_745702",
+   "question": "Who was the child of the Italian navigator who sailed for England, and explored the eastern coast of the continent where the birthplace of Eduardo Cuervo is found?",
+   "type": "4hop1",
+   "gold_passage": "msq-00511",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "eduardo cuervo",
+    "italy",
+    "england"
+   ],
+   "linked_nodes": [
+    "eduardo cuervo",
+    "italy",
+    "england"
+   ]
+  },
+  {
+   "question_id": "3hop1__104762_24918_24991",
+   "question": "What went down after the Soviet president visiting the country of citizenship of Yasyn Khamid while the protests were taking place departed from the Kremlin?",
+   "type": "3hop1",
+   "gold_passage": "msq-01507",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "soviet",
+    "yasyn khamid",
+    "kremlin"
+   ],
+   "linked_nodes": [
+    "soviet",
+    "yasyn khamid",
+    "kremlin"
+   ]
+  },
+  {
+   "question_id": "2hop__88149_807969",
+   "question": "The all time top goal scorer in premier league in one season is a member of what team?",
+   "type": "2hop",
+   "gold_passage": "msq-02175",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "premier league"
+   ],
+   "linked_nodes": [
+    "premier league"
+   ]
+  },
+  {
+   "question_id": "2hop__66149_85990",
+   "question": "Who were the leaders of the opposition party that was created as a result of the kansas-nebraska act?",
+   "type": "2hop",
+   "gold_passage": "msq-02234",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "kansas nebraska act",
+    "abraham lincoln",
+    "stephen douglas",
+    "william seward",
+    "jefferson davis",
+    "john brown"
+   ],
+   "linked_nodes": [
+    "kansas    nebraska act",
+    "abraham lincoln",
+    "douglas",
+    "william",
+    "jefferson davis",
+    "john"
+   ]
+  },
+  {
+   "question_id": "4hop2__9988_158279_70784_79935",
+   "question": "When was the region that lies to the north of what used to be known as the \"Near East\" and the location of the final destination of exported crops created?",
+   "type": "4hop2",
+   "gold_passage": "msq-00411",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 19,
+   "query_entities": [
+    "near east"
+   ],
+   "linked_nodes": [
+    "near east"
+   ]
+  },
+  {
+   "question_id": "4hop2__9988_158279_70784_79935",
+   "question": "When was the region that lies to the north of what used to be known as the \"Near East\" and the location of the final destination of exported crops created?",
+   "type": "4hop2",
+   "gold_passage": "msq-02265",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "near east"
+   ],
+   "linked_nodes": [
+    "near east"
+   ]
+  },
+  {
+   "question_id": "4hop2__9988_158279_70784_79935",
+   "question": "When was the region that lies to the north of what used to be known as the \"Near East\" and the location of the final destination of exported crops created?",
+   "type": "4hop2",
+   "gold_passage": "msq-02273",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 38,
+   "query_entities": [
+    "near east"
+   ],
+   "linked_nodes": [
+    "near east"
+   ]
+  },
+  {
+   "question_id": "3hop1__358853_339990_15538",
+   "question": "When did the state, that contains the county where Raven Creek is located, reinstate the death penalty?",
+   "type": "3hop1",
+   "gold_passage": "msq-01948",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "raven creek",
+    "state",
+    "county"
+   ],
+   "linked_nodes": [
+    "raven creek",
+    "state",
+    "at the 2010 census"
+   ]
+  },
+  {
+   "question_id": "3hop1__358853_339990_15538",
+   "question": "When did the state, that contains the county where Raven Creek is located, reinstate the death penalty?",
+   "type": "3hop1",
+   "gold_passage": "msq-02275",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "raven creek",
+    "state",
+    "county"
+   ],
+   "linked_nodes": [
+    "raven creek",
+    "state",
+    "at the 2010 census"
+   ]
+  },
+  {
+   "question_id": "4hop3__316459_41402_145282_13584",
+   "question": "Besides areas of the country that gained control of Florida after the conflict Charles Edmund Nugent participated in, what other differences are there between Paco Godia's birthplace and Real Madrid?",
+   "type": "4hop3",
+   "gold_passage": "msq-02277",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 21,
+   "query_entities": [
+    "charles edmund nugent",
+    "paco godia",
+    "real madrid",
+    "florida"
+   ],
+   "linked_nodes": [
+    "charles edmund nugent",
+    "paco godia",
+    "real madrid",
+    "florida"
+   ]
+  },
+  {
+   "question_id": "4hop3__316459_41402_145282_13584",
+   "question": "Besides areas of the country that gained control of Florida after the conflict Charles Edmund Nugent participated in, what other differences are there between Paco Godia's birthplace and Real Madrid?",
+   "type": "4hop3",
+   "gold_passage": "msq-02292",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "charles edmund nugent",
+    "paco godia",
+    "real madrid",
+    "florida"
+   ],
+   "linked_nodes": [
+    "charles edmund nugent",
+    "paco godia",
+    "real madrid",
+    "florida"
+   ]
+  },
+  {
+   "question_id": "2hop__358582_189042",
+   "question": "What is the record label of the Thrill of a Lifetime performer?",
+   "type": "2hop",
+   "gold_passage": "msq-02301",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "thrill of a lifetime"
+   ],
+   "linked_nodes": [
+    "thrill of a lifetime"
+   ]
+  },
+  {
+   "question_id": "4hop2__71753_648517_70784_61381",
+   "question": "When was the region that lies to the north of the region Israel is located and where the Battle of Qurah and Umm al Maradim is took place established?",
+   "type": "4hop2",
+   "gold_passage": "msq-00411",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 19,
+   "query_entities": [
+    "israel",
+    "qurah",
+    "umm al maradim"
+   ],
+   "linked_nodes": [
+    "israel",
+    "qurah",
+    "umm al maradim"
+   ]
+  },
+  {
+   "question_id": "4hop2__71753_648517_70784_61381",
+   "question": "When was the region that lies to the north of the region Israel is located and where the Battle of Qurah and Umm al Maradim is took place established?",
+   "type": "4hop2",
+   "gold_passage": "msq-00412",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 25,
+   "query_entities": [
+    "israel",
+    "qurah",
+    "umm al maradim"
+   ],
+   "linked_nodes": [
+    "israel",
+    "qurah",
+    "umm al maradim"
+   ]
+  },
+  {
+   "question_id": "4hop2__71753_648517_70784_61381",
+   "question": "When was the region that lies to the north of the region Israel is located and where the Battle of Qurah and Umm al Maradim is took place established?",
+   "type": "4hop2",
+   "gold_passage": "msq-02315",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 16,
+   "query_entities": [
+    "israel",
+    "qurah",
+    "umm al maradim"
+   ],
+   "linked_nodes": [
+    "israel",
+    "qurah",
+    "umm al maradim"
+   ]
+  },
+  {
+   "question_id": "4hop1__846600_153080_33897_81096",
+   "question": "Who won the Indy car race in the largest populated city in the state where the performer of A Modern Jazz Symposium of Music and Poetry is from?",
+   "type": "4hop1",
+   "gold_passage": "msq-00727",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 16,
+   "query_entities": [
+    "indy car race",
+    "a modern jazz symposium of music and poetry",
+    "performer  not specified by name"
+   ],
+   "linked_nodes": [
+    "indy racing league",
+    "a modern jazz symposium of music and poetry",
+    "voice performance"
+   ]
+  },
+  {
+   "question_id": "4hop1__846600_153080_33897_81096",
+   "question": "Who won the Indy car race in the largest populated city in the state where the performer of A Modern Jazz Symposium of Music and Poetry is from?",
+   "type": "4hop1",
+   "gold_passage": "msq-00724",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "indy car race",
+    "a modern jazz symposium of music and poetry",
+    "performer  not specified by name"
+   ],
+   "linked_nodes": [
+    "indy racing league",
+    "a modern jazz symposium of music and poetry",
+    "voice performance"
+   ]
+  },
+  {
+   "question_id": "2hop__51760_122023",
+   "question": "What is the name of the university that educated the character that Mel Brooks plays in Mr. Peabody and Sherman?",
+   "type": "2hop",
+   "gold_passage": "msq-02336",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "mr  peabody and sherman",
+    "mel brooks",
+    "mr  peabody"
+   ],
+   "linked_nodes": [
+    "mr  peabody   sherman",
+    "mel brooks",
+    "mr  peabody"
+   ]
+  },
+  {
+   "question_id": "2hop__576118_25719",
+   "question": "At the end of which year did tribes from the area where Linear Pottery culture was found invade the Roman Empire?",
+   "type": "2hop",
+   "gold_passage": "msq-00763",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "linear pottery culture",
+    "roman empire"
+   ],
+   "linked_nodes": [
+    "pottery",
+    "roman empire"
+   ]
+  },
+  {
+   "question_id": "4hop1__129721_32392_823060_610794",
+   "question": "What county is the city that shares a border with the state capital of the state where Zubly Cemetery is located in?",
+   "type": "4hop1",
+   "gold_passage": "msq-02366",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "zubly cemetery",
+    "state capital",
+    "state"
+   ],
+   "linked_nodes": [
+    "zubly cemetery",
+    "state capital",
+    "state"
+   ]
+  },
+  {
+   "question_id": "4hop1__129721_32392_823060_610794",
+   "question": "What county is the city that shares a border with the state capital of the state where Zubly Cemetery is located in?",
+   "type": "4hop1",
+   "gold_passage": "msq-02371",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "zubly cemetery",
+    "state capital",
+    "state"
+   ],
+   "linked_nodes": [
+    "zubly cemetery",
+    "state capital",
+    "state"
+   ]
+  },
+  {
+   "question_id": "4hop1__89530_624859_355213_203322",
+   "question": "What county shares a border with the other county, that contains the city, where the singer of Hungry Eyes in the movie Dirty Dancing, was born?",
+   "type": "4hop1",
+   "gold_passage": "msq-02378",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "dirty dancing",
+    "hungry eyes",
+    "the singer of hungry eyes",
+    "the movie dirty dancing",
+    "the city",
+    "the county"
+   ],
+   "linked_nodes": [
+    "dirty dancing",
+    "hungry eyes",
+    "hungry eyes",
+    "dirty dancing",
+    "city",
+    "canadian county"
+   ]
+  },
+  {
+   "question_id": "4hop1__89530_624859_355213_203322",
+   "question": "What county shares a border with the other county, that contains the city, where the singer of Hungry Eyes in the movie Dirty Dancing, was born?",
+   "type": "4hop1",
+   "gold_passage": "msq-02382",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "dirty dancing",
+    "hungry eyes",
+    "the singer of hungry eyes",
+    "the movie dirty dancing",
+    "the city",
+    "the county"
+   ],
+   "linked_nodes": [
+    "dirty dancing",
+    "hungry eyes",
+    "hungry eyes",
+    "dirty dancing",
+    "city",
+    "canadian county"
+   ]
+  },
+  {
+   "question_id": "4hop1__89530_624859_355213_203322",
+   "question": "What county shares a border with the other county, that contains the city, where the singer of Hungry Eyes in the movie Dirty Dancing, was born?",
+   "type": "4hop1",
+   "gold_passage": "msq-02387",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "dirty dancing",
+    "hungry eyes",
+    "the singer of hungry eyes",
+    "the movie dirty dancing",
+    "the city",
+    "the county"
+   ],
+   "linked_nodes": [
+    "dirty dancing",
+    "hungry eyes",
+    "hungry eyes",
+    "dirty dancing",
+    "city",
+    "canadian county"
+   ]
+  },
+  {
+   "question_id": "3hop1__742464_15840_36014",
+   "question": "What was Nintendo's limit on games per developer per year on the platform of Robodemons?",
+   "type": "3hop1",
+   "gold_passage": "msq-02400",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "nintendo",
+    "robodemons"
+   ],
+   "linked_nodes": [
+    "nintendo",
+    "robodemons"
+   ]
+  },
+  {
+   "question_id": "4hop1__860115_798482_131926_90707",
+   "question": "Where does the body of water by the city that shares a border with Elizabeth Berg's birthplace and Ohio River meet?",
+   "type": "4hop1",
+   "gold_passage": "msq-02430",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 20,
+   "query_entities": [
+    "elizabeth berg",
+    "ohio river"
+   ],
+   "linked_nodes": [
+    "elizabeth berg",
+    "ohio river"
+   ]
+  },
+  {
+   "question_id": "4hop1__860115_798482_131926_90707",
+   "question": "Where does the body of water by the city that shares a border with Elizabeth Berg's birthplace and Ohio River meet?",
+   "type": "4hop1",
+   "gold_passage": "msq-00025",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 18,
+   "query_entities": [
+    "elizabeth berg",
+    "ohio river"
+   ],
+   "linked_nodes": [
+    "elizabeth berg",
+    "ohio river"
+   ]
+  },
+  {
+   "question_id": "4hop1__606685_508773_85832_745702",
+   "question": "Whose father was a navigator who explored the east coast of the continental region where Sergio Villanueva would later be born?",
+   "type": "4hop1",
+   "gold_passage": "msq-00495",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "sergio villanueva"
+   ],
+   "linked_nodes": [
+    "sergio villanueva"
+   ]
+  },
+  {
+   "question_id": "4hop1__606685_508773_85832_745702",
+   "question": "Whose father was a navigator who explored the east coast of the continental region where Sergio Villanueva would later be born?",
+   "type": "4hop1",
+   "gold_passage": "msq-00511",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "sergio villanueva"
+   ],
+   "linked_nodes": [
+    "sergio villanueva"
+   ]
+  },
+  {
+   "question_id": "4hop1__606685_508773_85832_745702",
+   "question": "Whose father was a navigator who explored the east coast of the continental region where Sergio Villanueva would later be born?",
+   "type": "4hop1",
+   "gold_passage": "msq-00504",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "sergio villanueva"
+   ],
+   "linked_nodes": [
+    "sergio villanueva"
+   ]
+  },
+  {
+   "question_id": "2hop__82713_84616",
+   "question": "What did the actress in My Fair Lady win a Tony for?",
+   "type": "2hop",
+   "gold_passage": "msq-02202",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "my fair lady",
+    "tony"
+   ],
+   "linked_nodes": [
+    "my fair lady",
+    "tony morgan"
+   ]
+  },
+  {
+   "question_id": "2hop__78766_461854",
+   "question": "Who is the spouse of the actor who played Scarlet in Gone with the wind?",
+   "type": "2hop",
+   "gold_passage": "msq-02520",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "scarlett",
+    "gone with the wind"
+   ],
+   "linked_nodes": [
+    "scarlett o hara",
+    "gone with the wind"
+   ]
+  },
+  {
+   "question_id": "2hop__587048_621800",
+   "question": "What administrative territorial entity does Heinrich Gross's birth place located?",
+   "type": "2hop",
+   "gold_passage": "msq-02526",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "heinrich gross",
+    "austria"
+   ],
+   "linked_nodes": [
+    "heinrich gross",
+    "austria"
+   ]
+  },
+  {
+   "question_id": "2hop__20256_74481",
+   "question": "The Freddie Mercury film's producer played who in Godfather 2?",
+   "type": "2hop",
+   "gold_passage": "msq-02573",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "freddie mercury",
+    "godfather 2"
+   ],
+   "linked_nodes": [
+    "freddie mercury",
+    "the godfather"
+   ]
+  },
+  {
+   "question_id": "2hop__557743_92763",
+   "question": "What is the enrollment at Henry Latimer's alma mater?",
+   "type": "2hop",
+   "gold_passage": "msq-01051",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 23,
+   "query_entities": [
+    "henry latimer",
+    "henry latimer s alma mater"
+   ],
+   "linked_nodes": [
+    "henry latimer",
+    "henry latimer"
+   ]
+  },
+  {
+   "question_id": "3hop2__92991_28727_76291",
+   "question": "When did the political party Alaska generally supports take control of the determiner of rules of the US House and US Senate?",
+   "type": "3hop2",
+   "gold_passage": "msq-00182",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "alaska",
+    "us house",
+    "us senate"
+   ],
+   "linked_nodes": [
+    "alaska",
+    "us",
+    "senate"
+   ]
+  },
+  {
+   "question_id": "3hop2__92991_28727_76291",
+   "question": "When did the political party Alaska generally supports take control of the determiner of rules of the US House and US Senate?",
+   "type": "3hop2",
+   "gold_passage": "msq-02610",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "alaska",
+    "us house",
+    "us senate"
+   ],
+   "linked_nodes": [
+    "alaska",
+    "us",
+    "senate"
+   ]
+  },
+  {
+   "question_id": "2hop__9285_42311",
+   "question": "What's the largest med school in what was the nobilities commonwealth?",
+   "type": "2hop",
+   "gold_passage": "msq-01691",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "commonwealth",
+    "med school"
+   ],
+   "linked_nodes": [
+    "commonwealth",
+    "medical school"
+   ]
+  },
+  {
+   "question_id": "2hop__9285_42311",
+   "question": "What's the largest med school in what was the nobilities commonwealth?",
+   "type": "2hop",
+   "gold_passage": "msq-02628",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "commonwealth",
+    "med school"
+   ],
+   "linked_nodes": [
+    "commonwealth",
+    "medical school"
+   ]
+  },
+  {
+   "question_id": "3hop1__131820_59747_43101",
+   "question": "The Real Housewives series from the largest city of the state where WEKL transmits started when?",
+   "type": "3hop1",
+   "gold_passage": "msq-02694",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "the real housewives",
+    "wekl",
+    "state"
+   ],
+   "linked_nodes": [
+    "the real housewives franchise",
+    "wekl",
+    "state"
+   ]
+  },
+  {
+   "question_id": "4hop1__696484_49925_13759_736921",
+   "question": "Where is the district that the person who wanted to reform and address Bernhard Lichtenberg's religion preached a sermon on Marian devotion before his death located?",
+   "type": "4hop1",
+   "gold_passage": "msq-02704",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 18,
+   "query_entities": [
+    "bernhard lichtenberg",
+    "marian"
+   ],
+   "linked_nodes": [
+    "bernhard lichtenberg",
+    "marian congresses"
+   ]
+  },
+  {
+   "question_id": "4hop1__696484_49925_13759_736921",
+   "question": "Where is the district that the person who wanted to reform and address Bernhard Lichtenberg's religion preached a sermon on Marian devotion before his death located?",
+   "type": "4hop1",
+   "gold_passage": "msq-02706",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "bernhard lichtenberg",
+    "marian"
+   ],
+   "linked_nodes": [
+    "bernhard lichtenberg",
+    "marian congresses"
+   ]
+  },
+  {
+   "question_id": "3hop1__857_846_7890",
+   "question": "How many places of higher learning are in the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+   "type": "3hop1",
+   "gold_passage": "msq-00277",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "yongle emperor",
+    "first for women"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "women"
+   ]
+  },
+  {
+   "question_id": "3hop1__857_846_7890",
+   "question": "How many places of higher learning are in the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+   "type": "3hop1",
+   "gold_passage": "msq-02723",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "yongle emperor",
+    "first for women"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "women"
+   ]
+  },
+  {
+   "question_id": "3hop1__857_846_7890",
+   "question": "How many places of higher learning are in the city where the Yongle emperor greeted the person to whom the edict was addressed?",
+   "type": "3hop1",
+   "gold_passage": "msq-00285",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "yongle emperor",
+    "first for women"
+   ],
+   "linked_nodes": [
+    "yongle emperor",
+    "women"
+   ]
+  },
+  {
+   "question_id": "2hop__61714_42553",
+   "question": "In The Office, Pam get's together with her husband in which episode?",
+   "type": "2hop",
+   "gold_passage": "msq-02740",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "pam",
+    "the office",
+    "her husband"
+   ],
+   "linked_nodes": [
+    "pam",
+    "the office",
+    "husband"
+   ]
+  },
+  {
+   "question_id": "4hop1__39871_314549_131976_44892",
+   "question": "A line with Williamsburg, Main Street and another station are in a state that's next to an ocean. When did that ocean start to open up?",
+   "type": "4hop1",
+   "gold_passage": "msq-02001",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "williamsburg",
+    "main street",
+    "ocean"
+   ],
+   "linked_nodes": [
+    "williamsburg",
+    "main street",
+    "sea"
+   ]
+  },
+  {
+   "question_id": "4hop1__39871_314549_131976_44892",
+   "question": "A line with Williamsburg, Main Street and another station are in a state that's next to an ocean. When did that ocean start to open up?",
+   "type": "4hop1",
+   "gold_passage": "msq-01998",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "williamsburg",
+    "main street",
+    "ocean"
+   ],
+   "linked_nodes": [
+    "williamsburg",
+    "main street",
+    "sea"
+   ]
+  },
+  {
+   "question_id": "4hop1__39871_314549_131976_44892",
+   "question": "A line with Williamsburg, Main Street and another station are in a state that's next to an ocean. When did that ocean start to open up?",
+   "type": "4hop1",
+   "gold_passage": "msq-02750",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 22,
+   "query_entities": [
+    "williamsburg",
+    "main street",
+    "ocean"
+   ],
+   "linked_nodes": [
+    "williamsburg",
+    "main street",
+    "sea"
+   ]
+  },
+  {
+   "question_id": "3hop1__140514_2053_5289",
+   "question": "What UK label was bought by the company which, along with ABC and the network which hosts Hero High, is the other major broadcaster based in NY?",
+   "type": "3hop1",
+   "gold_passage": "msq-02761",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "abc",
+    "ny",
+    "hero high"
+   ],
+   "linked_nodes": [
+    "abc",
+    "new york",
+    "hero high"
+   ]
+  },
+  {
+   "question_id": "3hop2__230_89048_66294",
+   "question": "Who played the singer of is She Really Going Out With Him in the movie based on the artist whose concert was the first Beyonce attended?",
+   "type": "3hop2",
+   "gold_passage": "msq-02771",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 51,
+   "query_entities": [
+    "beyonce",
+    "she really going out with him"
+   ],
+   "linked_nodes": [
+    "sasha fierce",
+    "is she really going out with him"
+   ]
+  },
+  {
+   "question_id": "3hop2__781093_223623_162182",
+   "question": "In what region of the country where Lam Thao is located is John Phan's birthplace?",
+   "type": "3hop2",
+   "gold_passage": "msq-02790",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "lam thao",
+    "john phan"
+   ],
+   "linked_nodes": [
+    "thao vang lor",
+    "john phan"
+   ]
+  },
+  {
+   "question_id": "3hop2__781093_223623_162182",
+   "question": "In what region of the country where Lam Thao is located is John Phan's birthplace?",
+   "type": "3hop2",
+   "gold_passage": "msq-01818",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "lam thao",
+    "john phan"
+   ],
+   "linked_nodes": [
+    "thao vang lor",
+    "john phan"
+   ]
+  },
+  {
+   "question_id": "3hop1__604991_339990_15538",
+   "question": "When did the state that Frozen Run is located in reinstate the death penalty?",
+   "type": "3hop1",
+   "gold_passage": "msq-02275",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "frozen run",
+    "state"
+   ],
+   "linked_nodes": [
+    "frozen run",
+    "state"
+   ]
+  },
+  {
+   "question_id": "3hop1__604991_339990_15538",
+   "question": "When did the state that Frozen Run is located in reinstate the death penalty?",
+   "type": "3hop1",
+   "gold_passage": "msq-01948",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "frozen run",
+    "state"
+   ],
+   "linked_nodes": [
+    "frozen run",
+    "state"
+   ]
+  },
+  {
+   "question_id": "4hop1__93601_46196_497223_15840",
+   "question": "What is the abbreviated name of the exclusive platform of the video game named for the league with a halftime event just before the publishers clearing house sweepstakes drawing.",
+   "type": "4hop1",
+   "gold_passage": "msq-02819",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "publishers clearing house",
+    "sweepstakes"
+   ],
+   "linked_nodes": [
+    "publishers clearing house",
+    "sweepstakes"
+   ]
+  },
+  {
+   "question_id": "4hop1__93601_46196_497223_15840",
+   "question": "What is the abbreviated name of the exclusive platform of the video game named for the league with a halftime event just before the publishers clearing house sweepstakes drawing.",
+   "type": "4hop1",
+   "gold_passage": "msq-02401",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "publishers clearing house",
+    "sweepstakes"
+   ],
+   "linked_nodes": [
+    "publishers clearing house",
+    "sweepstakes"
+   ]
+  },
+  {
+   "question_id": "4hop1__93601_46196_497223_15840",
+   "question": "What is the abbreviated name of the exclusive platform of the video game named for the league with a halftime event just before the publishers clearing house sweepstakes drawing.",
+   "type": "4hop1",
+   "gold_passage": "msq-02825",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "publishers clearing house",
+    "sweepstakes"
+   ],
+   "linked_nodes": [
+    "publishers clearing house",
+    "sweepstakes"
+   ]
+  },
+  {
+   "question_id": "2hop__32254_84601",
+   "question": "When did the spacecraft that detected storms on Neptune leave our solar system?",
+   "type": "2hop",
+   "gold_passage": "msq-02860",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "neptune",
+    "spacecraft"
+   ],
+   "linked_nodes": [
+    "neptune",
+    "nasa"
+   ]
+  },
+  {
+   "question_id": "2hop__32254_84601",
+   "question": "When did the spacecraft that detected storms on Neptune leave our solar system?",
+   "type": "2hop",
+   "gold_passage": "msq-02862",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "neptune",
+    "spacecraft"
+   ],
+   "linked_nodes": [
+    "neptune",
+    "nasa"
+   ]
+  },
+  {
+   "question_id": "3hop1__801799_547811_80702",
+   "question": "What is the name of the famous bridge in the place of birth of the composer of La fida ninfa?",
+   "type": "3hop1",
+   "gold_passage": "msq-00208",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "la fida ninfa",
+    "composer of la fida ninfa",
+    "place of birth of the composer of la fida ninfa"
+   ],
+   "linked_nodes": [
+    "la fida ninfa",
+    "la fida ninfa",
+    "la fida ninfa"
+   ]
+  },
+  {
+   "question_id": "4hop1__88342_49853_128008_89859",
+   "question": "When does the regular season of the league where the team with the most titles from the series after which the MLB MVP award is given out plays?",
+   "type": "4hop1",
+   "gold_passage": "msq-01100",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "mlb",
+    "mvp award",
+    "league",
+    "series"
+   ],
+   "linked_nodes": [
+    "mlb",
+    "mvp",
+    "league",
+    "book series"
+   ]
+  },
+  {
+   "question_id": "4hop1__88342_49853_128008_89859",
+   "question": "When does the regular season of the league where the team with the most titles from the series after which the MLB MVP award is given out plays?",
+   "type": "4hop1",
+   "gold_passage": "msq-00359",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "mlb",
+    "mvp award",
+    "league",
+    "series"
+   ],
+   "linked_nodes": [
+    "mlb",
+    "mvp",
+    "league",
+    "book series"
+   ]
+  },
+  {
+   "question_id": "4hop1__88342_49853_128008_89859",
+   "question": "When does the regular season of the league where the team with the most titles from the series after which the MLB MVP award is given out plays?",
+   "type": "4hop1",
+   "gold_passage": "msq-02923",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "mlb",
+    "mvp award",
+    "league",
+    "series"
+   ],
+   "linked_nodes": [
+    "mlb",
+    "mvp",
+    "league",
+    "book series"
+   ]
+  },
+  {
+   "question_id": "4hop1__163763_49925_13759_736921",
+   "question": "Where is the district that the person who wanted to reform and address Jesus Varela's religion preached a sermon on Marian devotion before his death located?",
+   "type": "4hop1",
+   "gold_passage": "msq-02704",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 18,
+   "query_entities": [
+    "jesus varela",
+    "marian"
+   ],
+   "linked_nodes": [
+    "jesus y  varela",
+    "marian congresses"
+   ]
+  },
+  {
+   "question_id": "4hop1__163763_49925_13759_736921",
+   "question": "Where is the district that the person who wanted to reform and address Jesus Varela's religion preached a sermon on Marian devotion before his death located?",
+   "type": "4hop1",
+   "gold_passage": "msq-02706",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "jesus varela",
+    "marian"
+   ],
+   "linked_nodes": [
+    "jesus y  varela",
+    "marian congresses"
+   ]
+  },
+  {
+   "question_id": "2hop__744055_408817",
+   "question": "Who is the lead singer of the band performing Bang Bang Rock & Roll?",
+   "type": "2hop",
+   "gold_passage": "msq-02956",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 4,
+   "query_entities": [
+    "the strokes"
+   ],
+   "linked_nodes": [
+    "the swing"
+   ]
+  },
+  {
+   "question_id": "2hop__744055_408817",
+   "question": "Who is the lead singer of the band performing Bang Bang Rock & Roll?",
+   "type": "2hop",
+   "gold_passage": "msq-02961",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "the strokes"
+   ],
+   "linked_nodes": [
+    "the swing"
+   ]
+  },
+  {
+   "question_id": "3hop1__106239_650651_7262",
+   "question": "Who was a prominent figure at the radio division of the broadcast company that created the version of The Biggest Loser set in the country where Kelupis originated?",
+   "type": "3hop1",
+   "gold_passage": "msq-03042",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 22,
+   "query_entities": [
+    "the biggest loser",
+    "kelupis"
+   ],
+   "linked_nodes": [
+    "the biggest loser",
+    "kelupis"
+   ]
+  },
+  {
+   "question_id": "3hop1__106239_650651_7262",
+   "question": "Who was a prominent figure at the radio division of the broadcast company that created the version of The Biggest Loser set in the country where Kelupis originated?",
+   "type": "3hop1",
+   "gold_passage": "msq-03049",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "the biggest loser",
+    "kelupis"
+   ],
+   "linked_nodes": [
+    "the biggest loser",
+    "kelupis"
+   ]
+  },
+  {
+   "question_id": "3hop1__617062_127905_46894",
+   "question": "Who has the lowest batting average in the league that Jim Wilson's team plays for?",
+   "type": "3hop1",
+   "gold_passage": "msq-00367",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 24,
+   "query_entities": [
+    "jim wilson",
+    "league"
+   ],
+   "linked_nodes": [
+    "jim wilson",
+    "league"
+   ]
+  },
+  {
+   "question_id": "3hop1__617062_127905_46894",
+   "question": "Who has the lowest batting average in the league that Jim Wilson's team plays for?",
+   "type": "3hop1",
+   "gold_passage": "msq-00887",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "jim wilson",
+    "league"
+   ],
+   "linked_nodes": [
+    "jim wilson",
+    "league"
+   ]
+  },
+  {
+   "question_id": "4hop2__160585_39078_8987_8974",
+   "question": "Hana Mandlikova was born in Country A that invaded Country B because the military branch that helped Old West's local police was unprepared. Country B was the only communist country to have an embassy where?",
+   "type": "4hop2",
+   "gold_passage": "msq-01413",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "hana mandlikova",
+    "country a",
+    "country b",
+    "old west",
+    "military branch",
+    "embassy location unknown  not specified in the text"
+   ],
+   "linked_nodes": [
+    "hana mandl kov",
+    "country",
+    "b side",
+    "american old west",
+    "branch of armed forces",
+    "unknown location"
+   ]
+  },
+  {
+   "question_id": "4hop2__160585_39078_8987_8974",
+   "question": "Hana Mandlikova was born in Country A that invaded Country B because the military branch that helped Old West's local police was unprepared. Country B was the only communist country to have an embassy where?",
+   "type": "4hop2",
+   "gold_passage": "msq-01411",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "hana mandlikova",
+    "country a",
+    "country b",
+    "old west",
+    "military branch",
+    "embassy location unknown  not specified in the text"
+   ],
+   "linked_nodes": [
+    "hana mandl kov",
+    "country",
+    "b side",
+    "american old west",
+    "branch of armed forces",
+    "unknown location"
+   ]
+  },
+  {
+   "question_id": "2hop__13731_801817",
+   "question": "Where was Mary's betrothed born?",
+   "type": "2hop",
+   "gold_passage": "msq-03098",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "mary",
+    "mary s betrothed"
+   ],
+   "linked_nodes": [
+    "mary",
+    "zachariah to betroth mary to a widower"
+   ]
+  },
+  {
+   "question_id": "4hop1__46196_497223_15840_36014",
+   "question": "What was Nintendo's limit on games per developer per year for the platform supporting the video game named after the sports organisation in charge of the Super Bowl halftime show?",
+   "type": "4hop1",
+   "gold_passage": "msq-02400",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "nintendo",
+    "super bowl"
+   ],
+   "linked_nodes": [
+    "nintendo",
+    "super bowl"
+   ]
+  },
+  {
+   "question_id": "4hop1__46196_497223_15840_36014",
+   "question": "What was Nintendo's limit on games per developer per year for the platform supporting the video game named after the sports organisation in charge of the Super Bowl halftime show?",
+   "type": "4hop1",
+   "gold_passage": "msq-02825",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": false,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "nintendo",
+    "super bowl"
+   ],
+   "linked_nodes": [
+    "nintendo",
+    "super bowl"
+   ]
+  },
+  {
+   "question_id": "4hop1__46196_497223_15840_36014",
+   "question": "What was Nintendo's limit on games per developer per year for the platform supporting the video game named after the sports organisation in charge of the Super Bowl halftime show?",
+   "type": "4hop1",
+   "gold_passage": "msq-02819",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "nintendo",
+    "super bowl"
+   ],
+   "linked_nodes": [
+    "nintendo",
+    "super bowl"
+   ]
+  },
+  {
+   "question_id": "4hop1__46196_497223_15840_36014",
+   "question": "What was Nintendo's limit on games per developer per year for the platform supporting the video game named after the sports organisation in charge of the Super Bowl halftime show?",
+   "type": "4hop1",
+   "gold_passage": "msq-02401",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "nintendo",
+    "super bowl"
+   ],
+   "linked_nodes": [
+    "nintendo",
+    "super bowl"
+   ]
+  },
+  {
+   "question_id": "2hop__157376_643670",
+   "question": "Of which watercourse is the river the Willemsbrug crosses over the mouth?",
+   "type": "2hop",
+   "gold_passage": "msq-03163",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "willemsbrug",
+    "river"
+   ],
+   "linked_nodes": [
+    "willemsbrug",
+    "rivers"
+   ]
+  },
+  {
+   "question_id": "3hop1__462125_538202_84283",
+   "question": "Who is the owner of the record label that the performer of Days of Our Lives is on?",
+   "type": "3hop1",
+   "gold_passage": "msq-02140",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "days of our lives",
+    "performer"
+   ],
+   "linked_nodes": [
+    "days of our lives",
+    "comedic performances"
+   ]
+  },
+  {
+   "question_id": "2hop__273020_57594",
+   "question": "What gun was used by Pollack's director in Westworld?",
+   "type": "2hop",
+   "gold_passage": "msq-03212",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "westworld",
+    "pollack s director"
+   ],
+   "linked_nodes": [
+    "westworld",
+    "sydney pollack"
+   ]
+  },
+  {
+   "question_id": "2hop__273020_57594",
+   "question": "What gun was used by Pollack's director in Westworld?",
+   "type": "2hop",
+   "gold_passage": "msq-03226",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "westworld",
+    "pollack s director"
+   ],
+   "linked_nodes": [
+    "westworld",
+    "sydney pollack"
+   ]
+  },
+  {
+   "question_id": "2hop__66708_573255",
+   "question": "Who was the spouse of the person the Bible says was the first king of Israel?",
+   "type": "2hop",
+   "gold_passage": "msq-03233",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "israel",
+    "bible"
+   ],
+   "linked_nodes": [
+    "israel",
+    "bible"
+   ]
+  },
+  {
+   "question_id": "2hop__66708_573255",
+   "question": "Who was the spouse of the person the Bible says was the first king of Israel?",
+   "type": "2hop",
+   "gold_passage": "msq-03243",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "israel",
+    "bible"
+   ],
+   "linked_nodes": [
+    "israel",
+    "bible"
+   ]
+  },
+  {
+   "question_id": "4hop3__316459_41402_146281_13584",
+   "question": "A country gained control of Florida after the war in which Charles Edmund Nugent saw action. Besides their locations in that country, what other differences are there between Real Madrid and the football team from the city where Aleran died?",
+   "type": "4hop3",
+   "gold_passage": "msq-02277",
+   "label": "seed_in_passage",
+   "baseline_found_it": false,
+   "n_passage_nodes": 21,
+   "query_entities": [
+    "florida",
+    "charles edmund nugent",
+    "real madrid",
+    "aleran"
+   ],
+   "linked_nodes": [
+    "florida",
+    "charles edmund nugent",
+    "real madrid",
+    "aleran"
+   ]
+  },
+  {
+   "question_id": "4hop3__316459_41402_146281_13584",
+   "question": "A country gained control of Florida after the war in which Charles Edmund Nugent saw action. Besides their locations in that country, what other differences are there between Real Madrid and the football team from the city where Aleran died?",
+   "type": "4hop3",
+   "gold_passage": "msq-02292",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "florida",
+    "charles edmund nugent",
+    "real madrid",
+    "aleran"
+   ],
+   "linked_nodes": [
+    "florida",
+    "charles edmund nugent",
+    "real madrid",
+    "aleran"
+   ]
+  }
+ ],
+ "2wikimultihopqa": [
+  {
+   "question_id": "0dc9691b087911ebbd67ac1f6bf848b6",
+   "question": "Which film has the director born later, Arrête Ton Cinéma or Agni (2004 Film)?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00099",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "agnis  2004 film",
+    "arr te ton cin ma"
+   ],
+   "linked_nodes": [
+    "2004 film",
+    "arr te ton cin ma"
+   ]
+  },
+  {
+   "question_id": "0dc9691b087911ebbd67ac1f6bf848b6",
+   "question": "Which film has the director born later, Arrête Ton Cinéma or Agni (2004 Film)?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00100",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "agnis  2004 film",
+    "arr te ton cin ma"
+   ],
+   "linked_nodes": [
+    "2004 film",
+    "arr te ton cin ma"
+   ]
+  },
+  {
+   "question_id": "b642318c0bdd11eba7f7acde48001122",
+   "question": "Where was the place of death of Abdul-Aziz Bin Muhammad's father?",
+   "type": "compositional",
+   "gold_passage": "2wk-00107",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "abdul aziz bin muhammad",
+    "muhammad"
+   ],
+   "linked_nodes": [
+    "abdul aziz bin muhammad",
+    "muhammad"
+   ]
+  },
+  {
+   "question_id": "0ce9a92008ed11ebbda7ac1f6bf848b6",
+   "question": "Did the movies Inside The Room and Crude Set Drama, originate from the same country?",
+   "type": "comparison",
+   "gold_passage": "2wk-00139",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 13,
+   "query_entities": [
+    "inside the room",
+    "crude",
+    "drama"
+   ],
+   "linked_nodes": [
+    "inside the room",
+    "oil and gas",
+    "drama thriller"
+   ]
+  },
+  {
+   "question_id": "bb97d66208ba11ebbd88ac1f6bf848b6",
+   "question": "Which film has the director who died later, 45 Calibre Echo or Bons Baisers De Hong Kong?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00169",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "45 calibre echo",
+    "bons baisers de hong kong"
+   ],
+   "linked_nodes": [
+    "45 calibre echo",
+    "bons baisers de hong kong"
+   ]
+  },
+  {
+   "question_id": "421d07aa0bb011ebab90acde48001122",
+   "question": "Who is Marianus V Of Arborea's mother?",
+   "type": "inference",
+   "gold_passage": "2wk-00194",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 16,
+   "query_entities": [
+    "marianus v of arborea"
+   ],
+   "linked_nodes": [
+    "marianus i of arborea"
+   ]
+  },
+  {
+   "question_id": "421d07aa0bb011ebab90acde48001122",
+   "question": "Who is Marianus V Of Arborea's mother?",
+   "type": "inference",
+   "gold_passage": "2wk-00196",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 23,
+   "query_entities": [
+    "marianus v of arborea"
+   ],
+   "linked_nodes": [
+    "marianus i of arborea"
+   ]
+  },
+  {
+   "question_id": "81e0d683087c11ebbd6aac1f6bf848b6",
+   "question": "Which film has the director who was born earlier, César And Rosalie or Beatrice (1987 Film)?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00214",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "c sar and rosalie",
+    "beatrice  1987 film"
+   ],
+   "linked_nodes": [
+    "c sar and rosalie",
+    "1987 film"
+   ]
+  },
+  {
+   "question_id": "81e0d683087c11ebbd6aac1f6bf848b6",
+   "question": "Which film has the director who was born earlier, César And Rosalie or Beatrice (1987 Film)?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00215",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "c sar and rosalie",
+    "beatrice  1987 film"
+   ],
+   "linked_nodes": [
+    "c sar and rosalie",
+    "1987 film"
+   ]
+  },
+  {
+   "question_id": "5cbb015f087511ebbd67ac1f6bf848b6",
+   "question": "Which film has the director died later, The Glass Wall or Where Does It Hurt??",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00230",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "the glass wall",
+    "where does it hurt"
+   ],
+   "linked_nodes": [
+    "the glass wall",
+    "where does it hurt"
+   ]
+  },
+  {
+   "question_id": "965e667e0bdd11eba7f7acde48001122",
+   "question": "When is Napier Sturt, 3Rd Baron Alington's father's birthday?",
+   "type": "compositional",
+   "gold_passage": "2wk-00239",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "napier sturt  3rd baron alington"
+   ],
+   "linked_nodes": [
+    "humphrey napier sturt  2nd baron alington"
+   ]
+  },
+  {
+   "question_id": "c531e7560baf11ebab90acde48001122",
+   "question": "Who is Marie Zéphyrine Of France's paternal grandmother?",
+   "type": "inference",
+   "gold_passage": "2wk-00282",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 12,
+   "query_entities": [
+    "marie z phyrine of france",
+    "france"
+   ],
+   "linked_nodes": [
+    "marie z phyrine",
+    "france"
+   ]
+  },
+  {
+   "question_id": "6ee6201a0bdc11eba7f7acde48001122",
+   "question": "Where was the place of death of Humphrey Stafford, Earl Of Stafford's father?",
+   "type": "compositional",
+   "gold_passage": "2wk-00304",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 5,
+   "query_entities": [
+    "humphrey stafford  earl of stafford",
+    "stafford"
+   ],
+   "linked_nodes": [
+    "humphrey stafford",
+    "stafford"
+   ]
+  },
+  {
+   "question_id": "095c87880bdd11eba7f7acde48001122",
+   "question": "Which country Al-Mu'Tasim's father is from?",
+   "type": "compositional",
+   "gold_passage": "2wk-00313",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "al mu tasim"
+   ],
+   "linked_nodes": [
+    "al  mu tasim"
+   ]
+  },
+  {
+   "question_id": "095c87880bdd11eba7f7acde48001122",
+   "question": "Which country Al-Mu'Tasim's father is from?",
+   "type": "compositional",
+   "gold_passage": "2wk-00316",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 18,
+   "query_entities": [
+    "al mu tasim"
+   ],
+   "linked_nodes": [
+    "al  mu tasim"
+   ]
+  },
+  {
+   "question_id": "6a419ba2087611ebbd67ac1f6bf848b6",
+   "question": "Which film has the director who is older than the other, Ven Mi Corazón Te Llama or Waking The Dead (Film)? ",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00409",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 4,
+   "query_entities": [
+    "ven mi coraz n te llama",
+    "waking the dead  film"
+   ],
+   "linked_nodes": [
+    "ven     mi coraz n te llama",
+    "waking the dead"
+   ]
+  },
+  {
+   "question_id": "752f84c60bdb11eba7f7acde48001122",
+   "question": "Where did Hasan Ibn Hasan's father die?",
+   "type": "compositional",
+   "gold_passage": "2wk-00528",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "hasan ibn hasan"
+   ],
+   "linked_nodes": [
+    "hasan ibn hasan"
+   ]
+  },
+  {
+   "question_id": "d88af85e085a11ebbd5cac1f6bf848b6",
+   "question": "Which film has the director who died first, Everybody'S Hobby or One Sunday Afternoon (1948 Film)?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00541",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "everybody s hobby",
+    "one sunday afternoon  1948 film"
+   ],
+   "linked_nodes": [
+    "everybody s hobby",
+    "one sunday afternoon"
+   ]
+  },
+  {
+   "question_id": "d88af85e085a11ebbd5cac1f6bf848b6",
+   "question": "Which film has the director who died first, Everybody'S Hobby or One Sunday Afternoon (1948 Film)?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00542",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 16,
+   "query_entities": [
+    "everybody s hobby",
+    "one sunday afternoon  1948 film"
+   ],
+   "linked_nodes": [
+    "everybody s hobby",
+    "one sunday afternoon"
+   ]
+  },
+  {
+   "question_id": "d58ede7c086e11ebbd62ac1f6bf848b6",
+   "question": "Which film has the director who was born first, The Parson And The Outlaw or The Black Marble?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00555",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 15,
+   "query_entities": [
+    "the parson and the outlaw",
+    "the black marble"
+   ],
+   "linked_nodes": [
+    "the parson and the outlaw",
+    "the black marble"
+   ]
+  },
+  {
+   "question_id": "43c910980bde11eba7f7acde48001122",
+   "question": "When is Prince Raphael Rainer Of Thurn And Taxis's mother's birthday?",
+   "type": "compositional",
+   "gold_passage": "2wk-00596",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "prince raphael rainer of thurn and taxis"
+   ],
+   "linked_nodes": [
+    "prince raphael rainer of thurn and taxis"
+   ]
+  },
+  {
+   "question_id": "375e7e4408c611ebbd90ac1f6bf848b6",
+   "question": "Which film has the director born later, Way...Way Out or The Biggest Show On Earth?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00615",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 4,
+   "query_entities": [
+    "way   way out",
+    "the biggest show on earth"
+   ],
+   "linked_nodes": [
+    "way   way out",
+    "the biggest show on earth"
+   ]
+  },
+  {
+   "question_id": "896795760bb011ebab90acde48001122",
+   "question": "Who is Tlilpotoncatzin's uncle?",
+   "type": "inference",
+   "gold_passage": "2wk-00621",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 19,
+   "query_entities": [
+    "tlilpotoncatzin"
+   ],
+   "linked_nodes": [
+    "tlilpotoncatzin"
+   ]
+  },
+  {
+   "question_id": "fcd3ff500baf11ebab90acde48001122",
+   "question": "Who is Teriimaevarua Iii's paternal grandmother?",
+   "type": "inference",
+   "gold_passage": "2wk-00725",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 10,
+   "query_entities": [
+    "teriimaevarua iii"
+   ],
+   "linked_nodes": [
+    "ari i otare terii maeva rua iii pomare"
+   ]
+  },
+  {
+   "question_id": "583a6e45085c11ebbd5cac1f6bf848b6",
+   "question": "Are both directors of films The Pit And The Pendulum (1913 Film) and How Sweet It Is! from the same country?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00735",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "the pit and the pendulum  1913 film",
+    "how sweet it is"
+   ],
+   "linked_nodes": [
+    "the pit and the pendulum",
+    "how sweet it is"
+   ]
+  },
+  {
+   "question_id": "583a6e45085c11ebbd5cac1f6bf848b6",
+   "question": "Are both directors of films The Pit And The Pendulum (1913 Film) and How Sweet It Is! from the same country?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00774",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 18,
+   "query_entities": [
+    "the pit and the pendulum  1913 film",
+    "how sweet it is"
+   ],
+   "linked_nodes": [
+    "the pit and the pendulum",
+    "how sweet it is"
+   ]
+  },
+  {
+   "question_id": "ec5882f008bb11ebbd88ac1f6bf848b6",
+   "question": "Which film has the director who was born later, The Devil And Miss Jones or The Man In The Funny Suit?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-00908",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "the devil and miss jones",
+    "the man in the funny suit"
+   ],
+   "linked_nodes": [
+    "the devil and miss jones",
+    "the man in the funny suit"
+   ]
+  },
+  {
+   "question_id": "1691ef940bdb11eba7f7acde48001122",
+   "question": "Which country Benjamin Pierce Cheney Jr.'s wife is from?",
+   "type": "compositional",
+   "gold_passage": "2wk-00985",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "benjamin pierce cheney jr",
+    "country of his wife  not specified"
+   ],
+   "linked_nodes": [
+    "benjamin pierce cheney jr",
+    "wife"
+   ]
+  },
+  {
+   "question_id": "5a34b04e0bd911eba7f7acde48001122",
+   "question": "What nationality is Matilda Of Frisia's husband?",
+   "type": "compositional",
+   "gold_passage": "2wk-00997",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "matilda of frisia",
+    "frisia"
+   ],
+   "linked_nodes": [
+    "matilda of frisia",
+    "frisia"
+   ]
+  },
+  {
+   "question_id": "5bdd3aec087d11ebbd6aac1f6bf848b6",
+   "question": "Which film whose director was born first, Return To Return To Nuke 'Em High Aka Volume 2 or Zameen (2003 Film)?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-01062",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "return to return to nuke  em high aka volume 2",
+    "zameen  2003 film"
+   ],
+   "linked_nodes": [
+    "return to return to nuke  em high aka volume 2",
+    "zameen"
+   ]
+  },
+  {
+   "question_id": "2dd3bff80bda11eba7f7acde48001122",
+   "question": "When was Godfrey I, Count Of Verdun's mother born?",
+   "type": "compositional",
+   "gold_passage": "2wk-01105",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "godfrey i  count of verdun"
+   ],
+   "linked_nodes": [
+    "godfrey i  count of verdun"
+   ]
+  },
+  {
+   "question_id": "2dd3bff80bda11eba7f7acde48001122",
+   "question": "When was Godfrey I, Count Of Verdun's mother born?",
+   "type": "compositional",
+   "gold_passage": "2wk-01113",
+   "label": "query_entity_in_text_not_node",
+   "baseline_found_it": true,
+   "n_passage_nodes": 14,
+   "query_entities": [
+    "godfrey i  count of verdun"
+   ],
+   "linked_nodes": [
+    "godfrey i  count of verdun"
+   ]
+  },
+  {
+   "question_id": "f48d94d00bd911eba7f7acde48001122",
+   "question": "When did Marzuban Ibn Muhammad's father die?",
+   "type": "compositional",
+   "gold_passage": "2wk-01130",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 9,
+   "query_entities": [
+    "marzuban ibn muhammad"
+   ],
+   "linked_nodes": [
+    "marzuban ibn muhammad"
+   ]
+  },
+  {
+   "question_id": "74df4c060bde11eba7f7acde48001122",
+   "question": "What nationality is the director of film A Dog'S Purpose (Film)?",
+   "type": "compositional",
+   "gold_passage": "2wk-01209",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 11,
+   "query_entities": [
+    "a dog s purpose  film"
+   ],
+   "linked_nodes": [
+    "a dog s purpose"
+   ]
+  },
+  {
+   "question_id": "a85c9b480bdd11eba7f7acde48001122",
+   "question": "Where did Sigrid Sture's father die?",
+   "type": "compositional",
+   "gold_passage": "2wk-01216",
+   "label": "second_hop",
+   "baseline_found_it": true,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "sigrid sture"
+   ],
+   "linked_nodes": [
+    "sigrid svantesdotter sture"
+   ]
+  },
+  {
+   "question_id": "29b6ef140bdd11eba7f7acde48001122",
+   "question": "What is the place of birth of the director of film God Of War (Film)?",
+   "type": "compositional",
+   "gold_passage": "2wk-01271",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 16,
+   "query_entities": [
+    "god of war  film"
+   ],
+   "linked_nodes": [
+    "god of war"
+   ]
+  },
+  {
+   "question_id": "7d55f0e008d411ebbd96ac1f6bf848b6",
+   "question": "Are both Cunaú River and Rio Verde (Mato Grosso Do Sul) located in the same country?",
+   "type": "comparison",
+   "gold_passage": "2wk-01327",
+   "label": "seed_in_passage",
+   "baseline_found_it": true,
+   "n_passage_nodes": 6,
+   "query_entities": [
+    "cuna  river",
+    "rio verde  mato grosso do sul"
+   ],
+   "linked_nodes": [
+    "cuna  river",
+    "mato grosso do sul"
+   ]
+  },
+  {
+   "question_id": "2bd4454c0bda11eba7f7acde48001122",
+   "question": "Where did the composer of film Before Sunset study?",
+   "type": "compositional",
+   "gold_passage": "2wk-01364",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 17,
+   "query_entities": [
+    "before sunset",
+    "composer"
+   ],
+   "linked_nodes": [
+    "before sunset",
+    "composer"
+   ]
+  },
+  {
+   "question_id": "272062fc088c11ebbd6fac1f6bf848b6",
+   "question": "Which film has the director who is older than the other, The Inside Man (Film) or Dog'S Heart? ",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-01382",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 7,
+   "query_entities": [
+    "the inside man  film",
+    "dog s heart"
+   ],
+   "linked_nodes": [
+    "inside man",
+    "dog s heart"
+   ]
+  },
+  {
+   "question_id": "dd7bd1a6085c11ebbd5cac1f6bf848b6",
+   "question": "Are the directors of both films Pretty Foe and Goin' Coconuts from the same country?",
+   "type": "bridge_comparison",
+   "gold_passage": "2wk-01401",
+   "label": "second_hop",
+   "baseline_found_it": false,
+   "n_passage_nodes": 8,
+   "query_entities": [
+    "pretty foe",
+    "goin  coconuts"
+   ],
+   "linked_nodes": [
+    "pretty foe",
+    "goin  coconuts"
+   ]
+  }
+ ]
+}

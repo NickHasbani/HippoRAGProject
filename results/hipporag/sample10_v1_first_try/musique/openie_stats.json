@@ -1,0 +1,37 @@
+{
+ "openie_file": "openie_musique_s10_results_ner_llama3.1_8b_194.json",
+ "passages": 194,
+ "passages_with_no_entities": 0,
+ "passages_with_no_triples": 0,
+ "triples_total": 2242,
+ "triples_not_length_3": 93,
+ "mean_triples_per_passage": 11.557,
+ "mean_entities_per_passage": 8.351,
+ "llm": {
+  "fallback_empty": 0,
+  "ner_passage": {
+   "calls": 195,
+   "first_attempts": 194,
+   "retries": 1,
+   "invalid": 1,
+   "first_attempt_invalid": 1,
+   "prompt_tokens": 56844,
+   "completion_tokens": 10226,
+   "latency_s": 255.656,
+   "fills_context": 0,
+   "hit_max_tokens": 0
+  },
+  "openie": {
+   "calls": 195,
+   "first_attempts": 194,
+   "retries": 1,
+   "invalid": 1,
+   "first_attempt_invalid": 1,
+   "prompt_tokens": 121575,
+   "completion_tokens": 44848,
+   "latency_s": 1042.895,
+   "fills_context": 1,
+   "hit_max_tokens": 1
+  }
+ }
+}

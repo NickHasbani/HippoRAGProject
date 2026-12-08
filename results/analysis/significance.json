@@ -1,0 +1,167 @@
+{
+ "config": {
+  "comparison": "HippoRAG (legacy, local) minus flat baseline (rerank)",
+  "bootstrap_resamples": 10000,
+  "permutation_resamples": 10000,
+  "seed": 0,
+  "multiple_testing": "Holm over all 8 tests"
+ },
+ "tests": [
+  {
+   "dataset": "musique",
+   "metric": "em",
+   "n_questions": 200,
+   "baseline": 0.265,
+   "hipporag": 0.225,
+   "difference": -0.04,
+   "ci95_bootstrap": [
+    -0.105,
+    0.025
+   ],
+   "n_hipporag_better": 18,
+   "n_baseline_better": 26,
+   "n_tied": 156,
+   "test": "McNemar exact (two-sided)",
+   "only_hipporag_right": 18,
+   "only_baseline_right": 26,
+   "p_value": 0.29122,
+   "p_holm": 0.29122,
+   "significant_at_0.05_holm": false
+  },
+  {
+   "dataset": "musique",
+   "metric": "f1",
+   "n_questions": 200,
+   "baseline": 0.3799,
+   "hipporag": 0.312,
+   "difference": -0.0679,
+   "ci95_bootstrap": [
+    -0.1323,
+    -0.0024
+   ],
+   "n_hipporag_better": 35,
+   "n_baseline_better": 59,
+   "n_tied": 106,
+   "test": "paired permutation, sign-flip (two-sided)",
+   "p_value": 0.0419,
+   "p_holm": 0.12569,
+   "significant_at_0.05_holm": false
+  },
+  {
+   "dataset": "musique",
+   "metric": "recall@2",
+   "n_questions": 200,
+   "baseline": 0.5146,
+   "hipporag": 0.4221,
+   "difference": -0.0925,
+   "ci95_bootstrap": [
+    -0.1417,
+    -0.0429
+   ],
+   "n_hipporag_better": 33,
+   "n_baseline_better": 76,
+   "n_tied": 91,
+   "test": "paired permutation, sign-flip (two-sided)",
+   "p_value": 0.0002,
+   "p_holm": 0.001,
+   "significant_at_0.05_holm": true
+  },
+  {
+   "dataset": "musique",
+   "metric": "recall@5",
+   "n_questions": 200,
+   "baseline": 0.6613,
+   "hipporag": 0.5917,
+   "difference": -0.0696,
+   "ci95_bootstrap": [
+    -0.1221,
+    -0.0183
+   ],
+   "n_hipporag_better": 45,
+   "n_baseline_better": 69,
+   "n_tied": 86,
+   "test": "paired permutation, sign-flip (two-sided)",
+   "p_value": 0.0104,
+   "p_holm": 0.0416,
+   "significant_at_0.05_holm": true
+  },
+  {
+   "dataset": "2wikimultihopqa",
+   "metric": "em",
+   "n_questions": 200,
+   "baseline": 0.455,
+   "hipporag": 0.605,
+   "difference": 0.15,
+   "ci95_bootstrap": [
+    0.08,
+    0.22
+   ],
+   "n_hipporag_better": 43,
+   "n_baseline_better": 13,
+   "n_tied": 144,
+   "test": "McNemar exact (two-sided)",
+   "only_hipporag_right": 43,
+   "only_baseline_right": 13,
+   "p_value": 7e-05,
+   "p_holm": 0.00059,
+   "significant_at_0.05_holm": true
+  },
+  {
+   "dataset": "2wikimultihopqa",
+   "metric": "f1",
+   "n_questions": 200,
+   "baseline": 0.4878,
+   "hipporag": 0.6652,
+   "difference": 0.1774,
+   "ci95_bootstrap": [
+    0.1034,
+    0.2503
+   ],
+   "n_hipporag_better": 62,
+   "n_baseline_better": 20,
+   "n_tied": 118,
+   "test": "paired permutation, sign-flip (two-sided)",
+   "p_value": 0.0001,
+   "p_holm": 0.0007,
+   "significant_at_0.05_holm": true
+  },
+  {
+   "dataset": "2wikimultihopqa",
+   "metric": "recall@2",
+   "n_questions": 200,
+   "baseline": 0.695,
+   "hipporag": 0.7325,
+   "difference": 0.0375,
+   "ci95_bootstrap": [
+    -0.0013,
+    0.0775
+   ],
+   "n_hipporag_better": 40,
+   "n_baseline_better": 27,
+   "n_tied": 133,
+   "test": "paired permutation, sign-flip (two-sided)",
+   "p_value": 0.07319,
+   "p_holm": 0.14639,
+   "significant_at_0.05_holm": false
+  },
+  {
+   "dataset": "2wikimultihopqa",
+   "metric": "recall@5",
+   "n_questions": 200,
+   "baseline": 0.7438,
+   "hipporag": 0.9213,
+   "difference": 0.1775,
+   "ci95_bootstrap": [
+    0.1363,
+    0.2188
+   ],
+   "n_hipporag_better": 94,
+   "n_baseline_better": 12,
+   "n_tied": 94,
+   "test": "paired permutation, sign-flip (two-sided)",
+   "p_value": 0.0001,
+   "p_holm": 0.0007,
+   "significant_at_0.05_holm": true
+  }
+ ]
+}

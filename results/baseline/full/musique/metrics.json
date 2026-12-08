@@ -1,0 +1,17 @@
+{
+ "n_questions": 200,
+ "recall@2_bm25": 0.3362,
+ "recall@5_bm25": 0.4454,
+ "recall@2_dense": 0.3908,
+ "recall@5_dense": 0.5479,
+ "recall@2_rrf": 0.3996,
+ "recall@5_rrf": 0.5321,
+ "recall@2_rerank": 0.5146,
+ "recall@5_rerank": 0.6613,
+ "em": 0.265,
+ "f1": 0.3799,
+ "n_answer_parse_failures": 37,
+ "n_hit_max_tokens": 36,
+ "n_possibly_truncated_prompts": 0,
+ "n_answers_from_cache": 200
+}

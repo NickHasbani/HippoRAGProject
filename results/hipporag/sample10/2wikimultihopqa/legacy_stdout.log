@@ -1,0 +1,125 @@
+
+$ /home/nicolas/venvs/hipporag/bin/python src/openie_with_retrieval_option_parallel.py --dataset 2wikimultihopqa_s10 --llm ollama_openai --model_name llama3.1_8b --run_ner --num_passages all --num_processes 1
+ner_llama3.1_8b_99
+  0%|          | 0/99 [00:00<?, ?it/s]100%|██████████| 99/99 [00:00<00:00, 1584870.60it/s]
+/home/nicolas/venvs/hipporag/lib/python3.9/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+/home/nicolas/venvs/hipporag/lib/python3.9/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+OpenIE saved to output/openie_2wikimultihopqa_s10_results_ner_llama3.1_8b_99.json
+
+$ /home/nicolas/venvs/hipporag/bin/python src/named_entity_extraction_parallel.py --dataset 2wikimultihopqa_s10 --llm ollama_openai --model_name llama3.1_8b --num_processes 1
+Passage NER already saved to output/2wikimultihopqa_s10_queries.named_entity_output.tsv
+
+$ /home/nicolas/venvs/hipporag/bin/python src/create_graph.py --dataset 2wikimultihopqa_s10 --model_name facebook/contriever --extraction_model llama3.1_8b --threshold 0.8 --extraction_type ner --cosine_sim_edges
+  0%|          | 0/99 [00:00<?, ?it/s]100%|██████████| 99/99 [00:00<00:00, 38734.71it/s]
+Correct Wiki Format: 0 out of 99
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 66682.10it/s]
+
+$ /home/nicolas/venvs/hipporag/bin/python src/RetrievalModule.py --retriever_name facebook/contriever --string_filename output/query_to_kb.tsv
+/home/nicolas/venvs/hipporag/lib/python3.9/site-packages/huggingface_hub/file_download.py:1132: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+No Pre-Computed Vectors. Confirming PLM Model.
+Loading PLM Vectors.
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 19.78it/s]
+  0%|          | 0/664 [00:00<?, ?it/s]100%|██████████| 664/664 [00:00<00:00, 4521132.88it/s]
+Populating Vector Dict
+  0%|          | 0/664 [00:00<?, ?it/s]100%|██████████| 664/664 [00:00<00:00, 44054.89it/s]
+Vectors Loaded.
+Chunking
+Building Index
+Running Index Part 0
+
+  0%|          | 0/100 [00:00<?, ?it/s] 42%|████▏     | 42/100 [00:00<00:00, 415.07it/s] 84%|████████▍ | 84/100 [00:00<00:00, 369.46it/s]100%|██████████| 100/100 [00:00<00:00, 442.51it/s]
+Running Index Part 1
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 13968.44it/s]
+Running Index Part 2
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 40701.64it/s]
+Running Index Part 3
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 21425.75it/s]
+Combining Index Chunks
+0it [00:00, ?it/s]19it [00:00, 26968.45it/s]
+0it [00:00, ?it/s]19it [00:00, 8542.37it/s]
+
+$ /home/nicolas/venvs/hipporag/bin/python src/RetrievalModule.py --retriever_name facebook/contriever --string_filename output/kb_to_kb.tsv
+/home/nicolas/venvs/hipporag/lib/python3.9/site-packages/huggingface_hub/file_download.py:1132: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+No Pre-Computed Vectors. Confirming PLM Model.
+Loading PLM Vectors.
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 26.44it/s]
+  0%|          | 0/1290 [00:00<?, ?it/s]100%|██████████| 1290/1290 [00:00<00:00, 5309766.59it/s]
+Populating Vector Dict
+  0%|          | 0/1290 [00:00<?, ?it/s]100%|██████████| 1290/1290 [00:00<00:00, 48198.80it/s]
+Vectors Loaded.
+Chunking
+Building Index
+Running Index Part 0
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 8498.75it/s]
+Running Index Part 1
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 8029.83it/s]
+Running Index Part 2
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 8463.25it/s]
+Running Index Part 3
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 8092.11it/s]
+Combining Index Chunks
+0it [00:00, ?it/s]645it [00:00, 26313.33it/s]
+0it [00:00, ?it/s]645it [00:00, 8339.06it/s]
+
+$ /home/nicolas/venvs/hipporag/bin/python src/RetrievalModule.py --retriever_name facebook/contriever --string_filename output/rel_kb_to_kb.tsv
+/home/nicolas/venvs/hipporag/lib/python3.9/site-packages/huggingface_hub/file_download.py:1132: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+No Pre-Computed Vectors. Confirming PLM Model.
+Loading PLM Vectors.
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 15.71it/s]
+  0%|          | 0/530 [00:00<?, ?it/s]100%|██████████| 530/530 [00:00<00:00, 4186405.12it/s]
+Populating Vector Dict
+  0%|          | 0/530 [00:00<?, ?it/s]100%|██████████| 530/530 [00:00<00:00, 46918.13it/s]
+Vectors Loaded.
+Chunking
+Building Index
+Running Index Part 0
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 21206.92it/s]
+Running Index Part 1
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 26180.04it/s]
+Running Index Part 2
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 23490.92it/s]
+Running Index Part 3
+
+  0%|          | 0/100 [00:00<?, ?it/s]100%|██████████| 100/100 [00:00<00:00, 26037.02it/s]
+Combining Index Chunks
+0it [00:00, ?it/s]265it [00:00, 30076.05it/s]
+0it [00:00, ?it/s]265it [00:00, 9579.59it/s]
+
+$ /home/nicolas/venvs/hipporag/bin/python src/create_graph.py --dataset 2wikimultihopqa_s10 --model_name facebook/contriever --extraction_model llama3.1_8b --threshold 0.8 --create_graph --extraction_type ner --cosine_sim_edges
+  0%|          | 0/99 [00:00<?, ?it/s]100%|██████████| 99/99 [00:00<00:00, 34218.05it/s]
+Correct Wiki Format: 0 out of 99
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 65948.18it/s]
+Creating Graph
+  0%|          | 0/99 [00:00<?, ?it/s]100%|██████████| 99/99 [00:00<00:00, 30413.54it/s]
+Loading Vectors
+Augmenting Graph from Similarity
+  0%|          | 0/645 [00:00<?, ?it/s]100%|██████████| 645/645 [00:00<00:00, 188131.16it/s]
+Saving Graph
+                                                       1
+0                                                       
+Total Phrases                                       2007
+Unique Phrases                                       645
+Number of Individual Triples                         669
+Number of Incorrectly Formatted Triples (ChatGP...    54
+Number of Triples w/o NER Entities (ChatGPT Error)     7
+Number of Unique Individual Triples                  668
+Number of Entities                                  1338
+Number of Relations                                  804
+Number of Unique Entities                            645
+Number of Synonymy Edges                             176
+Number of Unique Relations                           265
